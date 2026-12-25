@@ -17,16 +17,16 @@
         "xsojs"
     ],
     "dependencies": {
-        "@xso/com": "link:..\\..\\com",
-        "@xso/css": "link:..\\..\\css",
-        "@xso/router": "link:..\\..\\router",
-        "@xso/trigger": "link:..\\..\\trigger",
+        "@xso/com": "link:../../com",
+        "@xso/css": "link:../../css",
+        "@xso/router": "link:../../router",
+        "@xso/trigger": "link:../../trigger",
         "@xso/ui": "link:..",
         "@xso/ui-test": "file:",
-        "highlight.js": "^11.11.1"
+        "highlight.js": "^11.13.0"
     },
     "devDependencies": {
-        "vite": "^4.5.5"
+        "vite": "^8.4.6"
     },
     "files": [
         "src"
