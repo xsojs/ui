@@ -8,13 +8,19 @@ import Heading from './Heading';
 
 const Alert = com(function Alert(props) {
     const {
-        mode,
+        theme = null,
+        mode = null,
         dismissible = false,
+        instant = false,
         _
     } = props;
+    const variant = theme || mode;
     let cssClass = 'alert';
-    if (mode) {
-        cssClass += ` alert-${mode}`;
+    if (variant) {
+        cssClass += ` theme-${variant}`;
+    }
+    if (instant) {
+        cssClass += ' alert-instant';
     }
     let __ = [];
     if (_) {
@@ -25,10 +31,9 @@ const Alert = com(function Alert(props) {
         }
     }
     if (dismissible) {
-        cssClass += ` alert-dismissible`;
         __.push({ button: {
             type: 'button',
-            class: 'btn-close',
+            class: 'btn-close ms-auto',
             'data-bs-dismiss': 'alert',
             'aria-label': 'Close',
             onClick: () => isFunction(props.onClose) && props.onClose()

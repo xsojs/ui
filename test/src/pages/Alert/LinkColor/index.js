@@ -1,107 +1,42 @@
 import com from '@xso/com';
-
-import {Alert, Badge} from '@xso/ui';
-
 import ExampleBlock from "../../../components/ExampleBlock/index.js";
+import {Alert} from "@xso/ui";
+import {themeColors} from "../helpers";
 
 function LinkColor() {
     this.view(() => [
-        { h3: { _: 'LinkColor' } },
-        { p: { _: 'Use the .alert-link utility class to quickly provide matching colored links within any alert.' } },
+        { h3: { _: 'Link color' } },
+        { p: { _: 'Use Alert.Link inside an Alert to render a link with the matching .alert-link color.' } },
         { [ExampleBlock]: {
-            example: [
-                { [Alert]: { mode: 'primary', _: [
-                    'A simple primary alert with ',
-                    { [Alert.Link]: { href: '#', _: 'an example link' } },
-                    '. Give it a click if you like.',
-                ] } },
-                { [Alert]: { mode: 'secondary', _: [
-                    'A simple secondary alert with ',
-                    { [Alert.Link]: { href: '#', _: 'an example link' } },
-                    '. Give it a click if you like.',
-                ] } },
-                { [Alert]: { mode: 'success', _: [
-                    'A simple success alert with ',
-                    { [Alert.Link]: { href: '#', _: 'an example link' } },
-                    '. Give it a click if you like.',
-                ] } },
-                { [Alert]: { mode: 'danger', _: [
-                    'A simple danger alert with ',
-                    { [Alert.Link]: { href: '#', _: 'an example link' } },
-                    '. Give it a click if you like.',
-                ] } },
-                { [Alert]: { mode: 'warning', _: [
-                    'A simple warning alert with ',
-                    { [Alert.Link]: { href: '#', _: 'an example link' } },
-                    '. Give it a click if you like.',
-                ] } },
-                { [Alert]: { mode: 'info', _: [
-                    'A simple info alert with ',
-                    { [Alert.Link]: { href: '#', _: 'an example link' } },
-                    '. Give it a click if you like.',
-                ] } },
-                { [Alert]: { mode: 'light', _: [
-                    'A simple light alert with ',
-                    { [Alert.Link]: { href: '#', _: 'an example link' } },
-                    '. Give it a click if you like.',
-                ] } },
-                { [Alert]: { mode: 'dark', _: [
-                    'A simple dark alert with ',
-                    { [Alert.Link]: { href: '#', _: 'an example link' } },
-                    '. Give it a click if you like.',
-                ] } },
-            ],
+            example: themeColors.map(({ theme, label }) => ({
+                [Alert]: {
+                    theme,
+                    _: { p: { _: [
+                        `A simple ${label.toLowerCase()} alert with `,
+                        { [Alert.Link]: { href: '#', _: 'an example link' } },
+                        '. Give it a click if you like.',
+                    ] } },
+                },
+            })),
             code: `
                 import com from "@xso/com";
-                
+
                 import {Alert} from "@xso/ui";
-                
-                function AlertsExample() { 
+
+                function AlertLinkExample() {
                     this.view(() => [
-                        { [Alert]: { mode: 'primary', _: [
-                            'A simple primary alert with ',
-                            { [Alert.Link]: { href: '#', _: 'an example link' } },
-                            '. Give it a click if you like.',
-                        ] } },
-                        { [Alert]: { mode: 'secondary', _: [
-                            'A simple secondary alert with ',
-                            { [Alert.Link]: { href: '#', _: 'an example link' } },
-                            '. Give it a click if you like.',
-                        ] } },
-                        { [Alert]: { mode: 'success', _: [
-                            'A simple success alert with ',
-                            { [Alert.Link]: { href: '#', _: 'an example link' } },
-                            '. Give it a click if you like.',
-                        ] } },
-                        { [Alert]: { mode: 'danger', _: [
-                            'A simple danger alert with ',
-                            { [Alert.Link]: { href: '#', _: 'an example link' } },
-                            '. Give it a click if you like.',
-                        ] } },
-                        { [Alert]: { mode: 'warning', _: [
-                            'A simple warning alert with ',
-                            { [Alert.Link]: { href: '#', _: 'an example link' } },
-                            '. Give it a click if you like.',
-                        ] } },
-                        { [Alert]: { mode: 'info', _: [
-                            'A simple info alert with ',
-                            { [Alert.Link]: { href: '#', _: 'an example link' } },
-                            '. Give it a click if you like.',
-                        ] } },
-                        { [Alert]: { mode: 'light', _: [
-                            'A simple light alert with ',
-                            { [Alert.Link]: { href: '#', _: 'an example link' } },
-                            '. Give it a click if you like.',
-                        ] } },
-                        { [Alert]: { mode: 'dark', _: [
-                            'A simple dark alert with ',
-                            { [Alert.Link]: { href: '#', _: 'an example link' } },
-                            '. Give it a click if you like.',
-                        ] } },
+                        { [Alert]: {
+                            theme: 'primary',
+                            _: { p: { _: [
+                                'A simple primary alert with ',
+                                { [Alert.Link]: { href: '#', _: 'an example link' } },
+                                '. Give it a click if you like.',
+                            ] } },
+                        } },
                     ]);
                 }
-                
-                export default com(AlertsExample);
+
+                export default com(AlertLinkExample);
             `
         } },
     ]);

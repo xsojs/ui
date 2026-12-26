@@ -3,10 +3,10 @@ import com from "@xso/com";
 import baseProps from "../utils/baseProps";
 
 function Heading(props) {
-    const { _ } = props;
+    const { tag = 'h4', _ } = props;
     let cssClass = 'alert-heading';
     this.view(()=> [
-        { h4: {
+        { [tag]: {
             ...baseProps(props, { class: cssClass }),
             _
         } }

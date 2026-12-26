@@ -1,22 +1,28 @@
 import com from '@xso/com';
 
-import Examples from "./Examples";
+import DefaultAlert from "./DefaultAlert";
+import Variants from "./Variants";
 import LiveExample from "./LiveExample";
 import LinkColor from "./LinkColor";
-import AdditionalContent from "./AdditionalContent";
 import Icons from "./Icons";
-import Dismissing from "./Dismissing";
+import Dismiss from "./Dismiss";
+import AdditionalContent from "./AdditionalContent";
+import Css from "./Css";
+import Usage from "./Usage";
 
 function AlertPage() {
     this.view(() => [
         { h1: { _: 'Alert' } },
-        { p: { _: 'Provide contextual feedback messages for typical user actions with the handful of available and flexible alert messages.' } },
-        { [Examples]: {} },
+        { p: { _: 'Use Alert to show contextual feedback messages. Set theme for color, dismissible for a close button, and use Alert.Heading and Alert.Link for additional content.' } },
+        { [DefaultAlert]: {} },
+        { [Variants]: {} },
         { [LiveExample]: {} },
         { [LinkColor]: {} },
-        { [AdditionalContent]: {} },
         { [Icons]: {} },
-        { [Dismissing]: {} },
+        { [Dismiss]: {} },
+        { [AdditionalContent]: {} },
+        { [Css]: {} },
+        { [Usage]: {} },
     ]);
 }
 
