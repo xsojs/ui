@@ -1,7 +1,6 @@
 import com from "@xso/com";
 
 import baseProps from "../utils/baseProps";
-
 import gridCSSClass from "../utils/gridCSSClass";
 
 function Row(props) {
@@ -12,16 +11,10 @@ function Row(props) {
         noGutters = false, _
     } = props;
     let cssClass = 'row';
-    if (alignItems) {
-        cssClass += ` align-items-${alignItems}`;
-    }
-    if (alignSelf) {
-        cssClass += ` align-self-${alignSelf}`;
-    }
-    if (justifyContent) {
-        cssClass += ` justify-content-${justifyContent}`;
-    }
     cssClass += gridCSSClass.loadDataConfigs([
+        {class: 'align-items', data: alignItems},
+        {class: 'align-self', data: alignSelf},
+        {class: 'justify-content', data: justifyContent},
         {class: 'row-cols', data: cols},
         {class: 'g', data: gutters},
         {class: 'gx', data: guttersX},
