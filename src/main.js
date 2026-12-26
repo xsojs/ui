@@ -4,12 +4,6 @@ export { default as Col } from "./grid/Col";
 
 export { default as Abbr } from "./typography/Abbr";
 export { default as Blockquote } from "./typography/Blockquote";
-export { default as Display1 } from "./typography/Display1";
-export { default as Display2 } from "./typography/Display2";
-export { default as Display3 } from "./typography/Display3";
-export { default as Display4 } from "./typography/Display4";
-export { default as Display5 } from "./typography/Display5";
-export { default as Display6 } from "./typography/Display6";
 export { default as H1 } from "./typography/H1";
 export { default as H2 } from "./typography/H2";
 export { default as H3 } from "./typography/H3";
@@ -17,7 +11,6 @@ export { default as H4 } from "./typography/H4";
 export { default as H5 } from "./typography/H5";
 export { default as H6 } from "./typography/H6";
 export { default as Lead } from "./typography/Lead";
-export { default as Small } from "./typography/Small";
 export { default as List } from "./typography/List";
 
 export { default as Figure } from "./figure/Figure";

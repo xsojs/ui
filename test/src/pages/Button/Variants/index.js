@@ -8,23 +8,23 @@ function Variants() {
         { p: { _: 'Bootstrap includes several button variants, each serving its own semantic purpose, with a few extras thrown in for more control.' } },
         { [ExampleBlock]: {
             example: [
-                { [Button]: { mode: 'primary', _: 'Primary' } },
+                { [Button]: { theme: 'primary', _: 'Primary' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'secondary', _: 'Secondary' } },
+                { [Button]: { theme: 'secondary', _: 'Secondary' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'success', _: 'Success' } },
+                { [Button]: { theme: 'success', _: 'Success' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'danger', _: 'Danger' } },
+                { [Button]: { theme: 'danger', _: 'Danger' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'warning', _: 'Warning' } },
+                { [Button]: { theme: 'warning', _: 'Warning' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'info', _: 'Info' } },
+                { [Button]: { theme: 'info', _: 'Info' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'light', _: 'Light' } },
+                { [Button]: { theme: 'light', _: 'Light' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'dark', _: 'Dark' } },
+                { [Button]: { theme: 'dark', _: 'Dark' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'link', _: 'Link' } },
+                { [Button]: { theme: 'link', _: 'Link' } },
             ],
             code: `
                 import com from "@xso/com";
@@ -33,15 +33,15 @@ function Variants() {
                 
                 function ButtonExample() { 
                     this.view(() => [
-                        { [Button]: { mode: 'primary', _: 'Primary' } },
-                        { [Button]: { mode: 'secondary', _: 'Secondary' } },
-                        { [Button]: { mode: 'success', _: 'Success' } },
-                        { [Button]: { mode: 'danger', _: 'Danger' } },
-                        { [Button]: { mode: 'warning', _: 'Warning' } },
-                        { [Button]: { mode: 'info', _: 'Info' } },
-                        { [Button]: { mode: 'light', _: 'Light' } },
-                        { [Button]: { mode: 'dark', _: 'Dark' } },
-                        { [Button]: { mode: 'link', _: 'Link' } },
+                        { [Button]: { theme: 'primary', _: 'Primary' } },
+                        { [Button]: { theme: 'secondary', _: 'Secondary' } },
+                        { [Button]: { theme: 'success', _: 'Success' } },
+                        { [Button]: { theme: 'danger', _: 'Danger' } },
+                        { [Button]: { theme: 'warning', _: 'Warning' } },
+                        { [Button]: { theme: 'info', _: 'Info' } },
+                        { [Button]: { theme: 'light', _: 'Light' } },
+                        { [Button]: { theme: 'dark', _: 'Dark' } },
+                        { [Button]: { theme: 'link', _: 'Link' } },
                     ]);
                 }
                 

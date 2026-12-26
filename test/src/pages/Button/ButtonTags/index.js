@@ -8,15 +8,15 @@ function ButtonTags() {
         { p: { _: 'The .btn classes are designed to be used with the <button> element. However, you can also use these classes on <a> or <input> elements (though some browsers may apply a slightly different rendering).' } },
         { [ExampleBlock]: {
             example: [
-                { [Button]: { tag: 'a', mode: 'primary', href: '#', _: 'Link' } },
+                { [Button]: { tag: 'a', theme: 'primary', href: '#', _: 'Link' } },
                 { span: { _: ' ' }},
-                { [Button]: { type: 'submit', mode: 'primary', _: 'Button' } },
+                { [Button]: { type: 'submit', theme: 'primary', _: 'Button' } },
                 { span: { _: ' ' }},
-                { [Button]: { tag: 'input', type: 'button', mode: 'primary', value: 'Input' } },
+                { [Button]: { tag: 'input', type: 'button', theme: 'primary', value: 'Input' } },
                 { span: { _: ' ' }},
-                { [Button]: { tag: 'input', type: 'submit', mode: 'primary', value: 'Submit' } },
+                { [Button]: { tag: 'input', type: 'submit', theme: 'primary', value: 'Submit' } },
                 { span: { _: ' ' }},
-                { [Button]: { tag: 'input', type: 'reset', mode: 'primary', value: 'Reset' } },
+                { [Button]: { tag: 'input', type: 'reset', theme: 'primary', value: 'Reset' } },
             ],
             code: `
             import com from "@xso/com";
@@ -25,15 +25,15 @@ function ButtonTags() {
             
             function ButtonExample() { 
                 this.view(() => [
-                    { [Button]: { tag: 'a', mode: 'primary', href: '#', _: 'Link' } },
+                    { [Button]: { tag: 'a', theme: 'primary', href: '#', _: 'Link' } },
                     { span: { _: ' ' }},
-                    { [Button]: { type: 'submit', mode: 'primary', _: 'Button' } },
+                    { [Button]: { type: 'submit', theme: 'primary', _: 'Button' } },
                     { span: { _: ' ' }},
-                    { [Button]: { tag: 'input', type: 'button', mode: 'primary', value: 'Input' } },
+                    { [Button]: { tag: 'input', type: 'button', theme: 'primary', value: 'Input' } },
                     { span: { _: ' ' }},
-                    { [Button]: { tag: 'input', type: 'submit', mode: 'primary', value: 'Submit' } },
+                    { [Button]: { tag: 'input', type: 'submit', theme: 'primary', value: 'Submit' } },
                     { span: { _: ' ' }},
-                    { [Button]: { tag: 'input', type: 'reset', mode: 'primary', value: 'Reset' } },
+                    { [Button]: { tag: 'input', type: 'reset', theme: 'primary', value: 'Reset' } },
                 ]);
             }
             

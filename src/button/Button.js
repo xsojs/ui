@@ -7,25 +7,27 @@ function Button(props) {
         tag = 'button',
         type = 'button',
         role = 'button',
-        mode,
-        outline = false,
+        mode = 'solid',
+        theme,
         size,
         block = false,
         disabled = false,
-        dropdownToggle,
-        autoClose = null,
+        toggle,
+        target,
         ariaExpanded,
         _
     } = props;
-    let cssClass = 'btn';
-    if (mode) {
-        cssClass += ` btn${outline ? '-outline' : ''}-${mode}`;
+    let cssClass = `btn-${mode}`;
+    if (theme) {
+        cssClass += ` theme-${theme}`;
     }
     if (size) {
-        if (size === 'lg' || size === 'large') {
+        if (size === 'lg') {
             cssClass += ' btn-lg';
-        } else if (size === 'sm' || size === 'small') {
+        } else if (size === 'sm') {
             cssClass += ' btn-sm';
+        } else if (size === 'xs') {
+            cssClass += ' btn-xs';
         }
     }
     if (block) {
@@ -41,15 +43,11 @@ function Button(props) {
     const extraProps = {
         role
     };
-    if (dropdownToggle) {
-        cssClass += ' dropdown-toggle';
-        extraProps['data-bs-toggle'] = 'dropdown';
-        if (dropdownToggle === 'split') {
-            cssClass += ' dropdown-toggle-split';
-        }
+    if (toggle) {
+        extraProps['data-bs-toggle'] = toggle;
     }
-    if (autoClose !== null) {
-        extraProps['data-bs-auto-close'] = autoClose;
+    if (target) {
+        extraProps['data-bs-target'] = target;
     }
     if (ariaExpanded === true) {
         extraProps['aria-expanded'] = 'true';

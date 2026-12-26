@@ -6,8 +6,8 @@ function Group(props) {
     const {
         role = 'group',
         size,
+        divider = false,
         vertical = false,
-        drop,
         ariaLabel = null,
         _
     } = props;
@@ -15,22 +15,16 @@ function Group(props) {
     if (vertical) {
         cssClass = 'btn-group-vertical';
     }
-    if (drop) {
-        if (drop === 'start') {
-            cssClass += ' dropstart';
-        } else if (drop === 'end') {
-            cssClass += ' dropend';
-        } else if (drop === 'up') {
-            cssClass += ' dropup';
-        } else if (drop === 'up-center') {
-            cssClass += ' dropup dropup-center';
-        }
+    if (divider) {
+        cssClass = 'btn-group-divider';
     }
     if (size) {
-        if (size === 'lg' || size === 'large') {
+        if (size === 'lg') {
             cssClass += ' btn-group-lg';
-        } else if (size === 'sm' || size === 'small') {
+        } else if (size === 'sm') {
             cssClass += ' btn-group-sm';
+        } else if (size === 'xs') {
+            cssClass += ' btn-group-xs';
         }
     }
     const extraProps = {

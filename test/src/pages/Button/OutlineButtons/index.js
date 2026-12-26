@@ -8,21 +8,21 @@ function OutlineButtons() {
         { p: { _: 'The .btn classes are designed to be used with the <button> element. However, you can also use these classes on <a> or <input> elements (though some browsers may apply a slightly different rendering).' } },
         { [ExampleBlock]: {
             example: [
-                { [Button]: { mode: 'primary', outline: true, _: 'Primary' } },
+                { [Button]: { mode: 'outline', theme: 'primary', _: 'Primary' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'secondary', outline: true, _: 'Secondary' } },
+                { [Button]: { mode: 'outline', theme: 'secondary', _: 'Secondary' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'success', outline: true, _: 'Success' } },
+                { [Button]: { mode: 'outline', theme: 'success', _: 'Success' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'danger', outline: true, _: 'Danger' } },
+                { [Button]: { mode: 'outline', theme: 'danger', _: 'Danger' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'warning', outline: true, _: 'Warning' } },
+                { [Button]: { mode: 'outline', theme: 'warning', _: 'Warning' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'info', outline: true, _: 'Info' } },
+                { [Button]: { mode: 'outline', theme: 'info', _: 'Info' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'light', outline: true, _: 'Light' } },
+                { [Button]: { mode: 'outline', theme: 'light', _: 'Light' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'dark', outline: true, _: 'Dark' } },
+                { [Button]: { mode: 'outline', theme: 'dark', _: 'Dark' } },
             ],
             code: `
             import com from "@xso/com";
@@ -31,14 +31,14 @@ function OutlineButtons() {
             
             function ButtonExample() { 
                 this.view(() => [
-                    { [Button]: { mode: 'primary', outline: true, _: 'Primary' } },
-                    { [Button]: { mode: 'secondary', outline: true, _: 'Secondary' } },
-                    { [Button]: { mode: 'success', outline: true, _: 'Success' } },
-                    { [Button]: { mode: 'danger', outline: true, _: 'Danger' } },
-                    { [Button]: { mode: 'warning', outline: true, _: 'Warning' } },
-                    { [Button]: { mode: 'info', outline: true, _: 'Info' } },
-                    { [Button]: { mode: 'light', outline: true, _: 'Light' } },
-                    { [Button]: { mode: 'dark', outline: true, _: 'Dark' } },
+                    { [Button]: { mode: 'outline', theme: 'primary', _: 'Primary' } },
+                    { [Button]: { mode: 'outline', theme: 'secondary', _: 'Secondary' } },
+                    { [Button]: { mode: 'outline', theme: 'success', _: 'Success' } },
+                    { [Button]: { mode: 'outline', theme: 'danger', _: 'Danger' } },
+                    { [Button]: { mode: 'outline', theme: 'warning', _: 'Warning' } },
+                    { [Button]: { mode: 'outline', theme: 'info', _: 'Info' } },
+                    { [Button]: { mode: 'outline', theme: 'light', _: 'Light' } },
+                    { [Button]: { mode: 'outline', theme: 'dark', _: 'Dark' } },
                 ]);
             }
             

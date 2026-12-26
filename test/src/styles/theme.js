@@ -3,8 +3,7 @@ import "highlight.js/styles/github-dark.css";
 import vars from "./vars";
 
 css.def('*', {
-    fontFamily: 'Roboto',
-    fontSize: '20px'
+    fontFamily: 'Roboto'
 })
 
 const theme = {

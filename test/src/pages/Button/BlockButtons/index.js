@@ -11,8 +11,8 @@ function BlockButtons() {
                 { div: {
                     class: 'd-grid gap-2',
                     _: [
-                        { [Button]: { mode: 'primary', _: 'Button' } },
-                        { [Button]: { mode: 'primary', _: 'Button' } },
+                        { [Button]: { theme: 'primary', _: 'Button' } },
+                        { [Button]: { theme: 'primary', _: 'Button' } },
                     ],
                 } },
             ],
@@ -26,8 +26,8 @@ function BlockButtons() {
                     { div: {
                         class: 'd-grip gap-2',
                         _: [
-                            { [Button]: { mode: 'primary', _: 'Button' } },
-                            { [Button]: { mode: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
                         ],
                     } },
                 ]);
@@ -42,9 +42,9 @@ function BlockButtons() {
                 { div: {
                         class: 'd-grid gap-2 d-md-block',
                         _: [
-                            { [Button]: { mode: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
                             ' ',
-                            { [Button]: { mode: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
                         ],
                     } },
             ],
@@ -58,9 +58,9 @@ function BlockButtons() {
                     { div: {
                         class: 'd-grip gap-2 d-md-block',
                         _: [
-                            { [Button]: { mode: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
                             ' ',
-                            { [Button]: { mode: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
                         ],
                     } },
                 ]);
@@ -75,8 +75,8 @@ function BlockButtons() {
                 { div: {
                         class: 'd-grid gap-2 col-6 mx-auto',
                         _: [
-                            { [Button]: { mode: 'primary', _: 'Button' } },
-                            { [Button]: { mode: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
                         ],
                     } },
             ],
@@ -90,8 +90,8 @@ function BlockButtons() {
                     { div: {
                         class: 'd-grip gap-2 col-6 mx-auto',
                         _: [
-                            { [Button]: { mode: 'primary', _: 'Button' } },
-                            { [Button]: { mode: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
                         ],
                     } },
                 ]);
@@ -106,8 +106,8 @@ function BlockButtons() {
                 { div: {
                         class: 'd-grid gap-2 d-md-flex justify-content-md-end',
                         _: [
-                            { [Button]: { mode: 'primary', _: 'Button' } },
-                            { [Button]: { mode: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
                         ],
                     } },
             ],
@@ -121,8 +121,8 @@ function BlockButtons() {
                     { div: {
                         class: 'd-grip gap-2 d-md-flex justify-content-md-end',
                         _: [
-                            { [Button]: { mode: 'primary', _: 'Button' } },
-                            { [Button]: { mode: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
+                            { [Button]: { theme: 'primary', _: 'Button' } },
                         ],
                     } },
                 ]);

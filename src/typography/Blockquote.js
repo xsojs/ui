@@ -13,18 +13,17 @@ const Blockquote = com(function Blockquote(props) {
                 } }
             ];
         }
-        let cssClass = '';
+        let cssClass = 'blockquote';
         if (align === 'center') {
-            cssClass = 'text-center';
+            cssClass += ' text-center';
         } else if (align === 'end') {
-            cssClass = 'text-end';
+            cssClass += ' align-items-end';
         }
         return [
             { figure: {
                 ...baseProps(props, { class: cssClass }),
                 _: [
                     { blockquote: {
-                        class: 'blockquote',
                         _
                     } },
                     footer ? { figcaption: {

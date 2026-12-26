@@ -1,6 +1,6 @@
 import com from '@xso/com';
 import Headings from "./Headings";
-import DisplayHeadings from "./DisplayHeadings";
+import DisplayHeadings from "./GlobalFontSizes";
 import Abbreviations from "./Abbreviations";
 import Blockquotes from "./Blockquotes";
 import Lists from "./Lists";

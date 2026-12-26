@@ -8,11 +8,11 @@ function Sizes() {
         { p: { _: 'Fancy larger or smaller buttons? Add .btn-lg or .btn-sm for additional sizes.' } },
         { [ExampleBlock]: {
             example: [
-                { [Button]: { mode: 'primary', size: 'lg', _: 'Large Button' } },
+                { [Button]: { theme: 'primary', size: 'lg', _: 'Large Button' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'primary', size: 'large', _: 'Large Button' } },
+                { [Button]: { theme: 'primary', size: 'large', _: 'Large Button' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'secondary', _: 'Normal Button' } },
+                { [Button]: { theme: 'secondary', _: 'Normal Button' } },
             ],
             code: `
             import com from "@xso/com";
@@ -21,9 +21,9 @@ function Sizes() {
             
             function ButtonExample() { 
                 this.view(() => [
-                    { [Button]: { mode: 'primary', size: 'lg', _: 'Large Button' } },
-                    { [Button]: { mode: 'primary', size: 'large', _: 'Large Button' } },
-                    { [Button]: { mode: 'secondary', _: 'Normal Button' } },
+                    { [Button]: { theme: 'primary', size: 'lg', _: 'Large Button' } },
+                    { [Button]: { theme: 'primary', size: 'large', _: 'Large Button' } },
+                    { [Button]: { theme: 'secondary', _: 'Normal Button' } },
                 ]);
             }
             
@@ -32,11 +32,11 @@ function Sizes() {
         } },
         { [ExampleBlock]: {
             example: [
-                { [Button]: { mode: 'primary', size: 'sm', _: 'Small Button' } },
+                { [Button]: { theme: 'primary', size: 'sm', _: 'Small Button' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'primary', size: 'small', _: 'Small Button' } },
+                { [Button]: { theme: 'primary', size: 'small', _: 'Small Button' } },
                 { span: { _: ' ' }},
-                { [Button]: { mode: 'secondary', _: 'Normal Button' } },
+                { [Button]: { theme: 'secondary', _: 'Normal Button' } },
             ],
             code: `
             import com from "@xso/com";
@@ -45,9 +45,9 @@ function Sizes() {
             
             function ButtonExample() { 
                 this.view(() => [
-                    { [Button]: { mode: 'primary', size: 'sm', _: 'Small Button' } },
-                    { [Button]: { mode: 'primary', size: 'small', _: 'Small Button' } },
-                    { [Button]: { mode: 'secondary', _: 'Normal Button' } },
+                    { [Button]: { theme: 'primary', size: 'sm', _: 'Small Button' } },
+                    { [Button]: { theme: 'primary', size: 'small', _: 'Small Button' } },
+                    { [Button]: { theme: 'secondary', _: 'Normal Button' } },
                 ]);
             }
             
@@ -58,14 +58,14 @@ function Sizes() {
         { [ExampleBlock]: {
             example: [
                 { [Button]: {
-                        mode: 'primary',
-                        style: {
-                            '--bs-btn-padding-y': '.10rem',
-                            '--bs-btn-padding-x': '.25rem',
-                            '--bs-btn-font-size': '.75rem',
-                        },
-                        _: 'Custom Button'
-                    } },
+                    theme: 'primary',
+                    style: {
+                        '--bs-btn-padding-y': '.10rem',
+                        '--bs-btn-padding-x': '.25rem',
+                        '--bs-btn-font-size': '.75rem',
+                    },
+                    _: 'Custom Button'
+                } },
             ],
             code: `
             import com from "@xso/com";
@@ -75,7 +75,7 @@ function Sizes() {
             function ButtonExample() { 
                 this.view(() => [
                     { [Button]: {
-                        mode: 'primary',
+                        theme: 'primary',
                         style: {
                             '--bs-btn-padding-y': '.10rem',
                             '--bs-btn-padding-x': '.25rem',
