@@ -34,32 +34,32 @@ function SideMenu() {
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/containers',
-                            onClick: (e)=> { navLinkClick(e, '/containers'); },
+                            href: '/layout/containers',
+                            onClick: (e)=> { navLinkClick(e, '/layout/containers'); },
                             _: 'Containers',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/grid',
-                            onClick: (e)=> { navLinkClick(e, '/grid'); },
+                            href: '/layout/grid',
+                            onClick: (e)=> { navLinkClick(e, '/layout/grid'); },
                             _: 'Grid',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/columns',
-                            onClick: (e)=> { navLinkClick(e, '/columns'); },
+                            href: '/layout/columns',
+                            onClick: (e)=> { navLinkClick(e, '/layout/columns'); },
                             _: 'Columns',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/gutters',
-                            onClick: (e)=> { navLinkClick(e, '/gutters'); },
+                            href: '/layout/gutters',
+                            onClick: (e)=> { navLinkClick(e, '/layout/gutters'); },
                             _: 'Gutters',
                         } } // Nav.Link
                     } }, // Nav.Item
@@ -72,23 +72,24 @@ function SideMenu() {
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/typography',
+                            href: '/content/typography',
+                            onClick: (e)=> { navLinkClick(e, '/content/typography'); },
                             _: 'Typography',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/images',
-                            onClick: (e)=> { navLinkClick(e, '/images'); },
+                            href: '/content/images',
+                            onClick: (e)=> { navLinkClick(e, '/content/images'); },
                             _: 'Images',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/tables',
-                            onClick: (e)=> { navLinkClick(e, '/tables'); },
+                            href: '/content/tables',
+                            onClick: (e)=> { navLinkClick(e, '/content/tables'); },
                             _: 'Tables',
                         } } // Nav.Link
                     } }, // Nav.Item
@@ -101,64 +102,64 @@ function SideMenu() {
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/form-control',
-                            onClick: (e)=> { navLinkClick(e, '/form-control'); },
+                            href: '/forms/form-control',
+                            onClick: (e)=> { navLinkClick(e, '/forms/form-control'); },
                             _: 'Form control',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/select',
-                            onClick: (e)=> { navLinkClick(e, '/select'); },
+                            href: '/forms/select',
+                            onClick: (e)=> { navLinkClick(e, '/forms/select'); },
                             _: 'Select',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/checks-radios',
-                            onClick: (e)=> { navLinkClick(e, '/checks-radios'); },
+                            href: '/forms/checks-radios',
+                            onClick: (e)=> { navLinkClick(e, '/forms/checks-radios'); },
                             _: 'Checks & radios',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/range',
-                            onClick: (e)=> { navLinkClick(e, '/range'); },
+                            href: '/forms/range',
+                            onClick: (e)=> { navLinkClick(e, '/forms/range'); },
                             _: 'Range',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/input-group',
-                            onClick: (e)=> { navLinkClick(e, '/input-group'); },
+                            href: '/forms/input-group',
+                            onClick: (e)=> { navLinkClick(e, '/forms/input-group'); },
                             _: 'Input group',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/floating-labels',
-                            onClick: (e)=> { navLinkClick(e, '/floating-labels'); },
+                            href: '/forms/floating-labels',
+                            onClick: (e)=> { navLinkClick(e, '/forms/floating-labels'); },
                             _: 'Floating labels',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/form-layout',
-                            onClick: (e)=> { navLinkClick(e, '/form-layout'); },
+                            href: '/forms/form-layout',
+                            onClick: (e)=> { navLinkClick(e, '/forms/form-layout'); },
                             _: 'Form layout',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/form-validation',
-                            onClick: (e)=> { navLinkClick(e, '/form-validation'); },
+                            href: '/forms/form-validation',
+                            onClick: (e)=> { navLinkClick(e, '/forms/form-validation'); },
                             _: 'Form validation',
                         } } // Nav.Link
                     } }, // Nav.Item
@@ -171,40 +172,40 @@ function SideMenu() {
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/alert',
-                            onClick: (e)=> { navLinkClick(e, '/alert'); },
+                            href: '/components/alert',
+                            onClick: (e)=> { navLinkClick(e, '/components/alert'); },
                             _: 'Alert',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/badge',
-                            onClick: (e)=> { navLinkClick(e, '/badge'); },
+                            href: '/components/badge',
+                            onClick: (e)=> { navLinkClick(e, '/components/badge'); },
                             _: 'Badge',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                                 class: classNavLink,
-                                href: '/breadcrumb',
-                                onClick: (e)=> { navLinkClick(e, '/breadcrumb'); },
+                                href: '/components/breadcrumb',
+                                onClick: (e)=> { navLinkClick(e, '/components/breadcrumb'); },
                                 _: 'Breadcrumb',
                             } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
-                            href: '/button',
-                            onClick: (e)=> { navLinkClick(e, '/button'); },
+                            href: '/components/button',
+                            onClick: (e)=> { navLinkClick(e, '/components/button'); },
                             _: 'Button',
                         } } // Nav.Link
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                                 class: classNavLink,
-                                href: '/menu',
-                                onClick: (e)=> { navLinkClick(e, '/menu'); },
+                                href: '/components/menu',
+                                onClick: (e)=> { navLinkClick(e, '/components/menu'); },
                                 _: 'Menu',
                             } } // Nav.Link
                     } }, // Nav.Item

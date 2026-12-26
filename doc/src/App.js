@@ -7,32 +7,32 @@ import {Route, Router} from "../../../router/src/main.js";
 import Home from "./pages/Home";
 
 // LAYOUT
-import Containers from "./pages/Containers";
-import Grid from "./pages/Grid";
-import Columns from "./pages/Columns";
-import Gutters from "./pages/Gutters";
+import Containers from "./pages/layout/Containers";
+import Grid from "./pages/layout/Grid";
+import Columns from "./pages/layout/Columns";
+import Gutters from "./pages/layout/Gutters";
 
 // CONTENT
-import Typography from "./pages/Typography";
-import Images from "./pages/Images";
-import Tables from "./pages/Tables";
+import Typography from "./pages/content/Typography";
+import Images from "./pages/content/Images";
+import Tables from "./pages/content/Tables";
 
 // FORMS
-import FormControl from "./pages/FormControl";
-import Select from "./pages/Select";
-import ChecksRadios from "./pages/ChecksRadios";
-import Range from "./pages/Range";
-import InputGroup from "./pages/InputGroup";
-import FloatingLabels from "./pages/FloatingLabels";
-import FormLayout from "./pages/FormLayout";
-import FormValidation from "./pages/FormValidation";
+import FormControl from "./pages/forms/FormControl";
+import Select from "./pages/forms/Select";
+import ChecksRadios from "./pages/forms/ChecksRadios";
+import Range from "./pages/forms/Range";
+import InputGroup from "./pages/forms/InputGroup";
+import FloatingLabels from "./pages/forms/FloatingLabels";
+import FormLayout from "./pages/forms/FormLayout";
+import FormValidation from "./pages/forms/FormValidation";
 
 // COMPONENTS
-import Alert from "./pages/Alert";
-import Badge from "./pages/Badge";
-import Breadcrumb from "./pages/Breadcrumb";
-import Button from "./pages/Button";
-import Menu from "./pages/Menu";
+import Alert from "./pages/components/Alert";
+import Badge from "./pages/components/Badge";
+import Breadcrumb from "./pages/components/Breadcrumb";
+import Button from "./pages/components/Button";
+import Menu from "./pages/components/Menu";
 
 function App() {
     this.view(() => [
@@ -50,19 +50,19 @@ function App() {
                          * LAYOUT
                          */
                         { [Route]: {
-                            path: '/containers',
+                            path: '/layout/containers',
                             component: Containers
                         } }, // Route
                         { [Route]: {
-                            path: '/grid',
+                            path: '/layout/grid',
                             component: Grid
                         } }, // Route
                         { [Route]: {
-                            path: '/columns',
+                            path: '/layout/columns',
                             component: Columns
                         } }, // Route
                         { [Route]: {
-                            path: '/gutters',
+                            path: '/layout/gutters',
                             component: Gutters
                         } }, // Route
 
@@ -70,15 +70,15 @@ function App() {
                          * CONTENT
                          */
                         { [Route]: {
-                            path: '/typography',
+                            path: '/content/typography',
                             component: Typography
                         } }, // Route
                         { [Route]: {
-                            path: '/images',
+                            path: '/content/images',
                             component: Images
                         } }, // Route
                         { [Route]: {
-                            path: '/tables',
+                            path: '/content/tables',
                             component: Tables
                         } }, // Route
 
@@ -86,35 +86,35 @@ function App() {
                          * FORMS
                          */
                         { [Route]: {
-                            path: '/form-control',
+                            path: '/forms/form-control',
                             component: FormControl
                         } }, // Route
                         { [Route]: {
-                            path: '/select',
+                            path: '/forms/select',
                             component: Select
                         } }, // Route
                         { [Route]: {
-                            path: '/checks-radios',
+                            path: '/forms/checks-radios',
                             component: ChecksRadios
                         } }, // Route
                         { [Route]: {
-                            path: '/range',
+                            path: '/forms/range',
                             component: Range
                         } }, // Route
                         { [Route]: {
-                            path: '/input-group',
+                            path: '/forms/input-group',
                             component: InputGroup
                         } }, // Route
                         { [Route]: {
-                            path: '/floating-labels',
+                            path: '/forms/floating-labels',
                             component: FloatingLabels
                         } }, // Route
                         { [Route]: {
-                            path: '/form-layout',
+                            path: '/forms/form-layout',
                             component: FormLayout
                         } }, // Route
                         { [Route]: {
-                            path: '/form-validation',
+                            path: '/forms/form-validation',
                             component: FormValidation
                         } }, // Route
 
@@ -122,23 +122,23 @@ function App() {
                          * COMPONENTS
                          */
                         { [Route]: {
-                            path: '/alert',
+                            path: '/components/alert',
                             component: Alert
                         } }, // Route
                         { [Route]: {
-                            path: '/badge',
+                            path: '/components/badge',
                             component: Badge
                         } }, // Route
                         { [Route]: {
-                            path: '/breadcrumb',
+                            path: '/components/breadcrumb',
                             component: Breadcrumb
                         } }, // Route
                         { [Route]: {
-                            path: '/button',
+                            path: '/components/button',
                             component: Button
                         } }, // Route
                         { [Route]: {
-                            path: '/menu',
+                            path: '/components/menu',
                             component: Menu
                         } }, // Route
                     ]
