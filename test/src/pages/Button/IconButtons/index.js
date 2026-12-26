@@ -1,6 +1,6 @@
 import com from '@xso/com';
 import ExampleBlock from "../../../components/ExampleBlock/index.js";
-import {Button, icon} from "@xso/ui";
+import {Button, Icon} from "@xso/ui";
 
 function IconButtons() {
     this.view(() => [
@@ -11,24 +11,32 @@ function IconButtons() {
                 { div: {
                     class: 'd-flex flex-wrap align-items-center gap-2',
                     _: [
-                        { [Button]: { icon: true, ariaLabel: 'Magic', _: icon('magic') } },
-                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, ariaLabel: 'Confirm', _: icon('check2') } },
-                        { [Button]: { mode: 'outline', theme: 'secondary', icon: true, ariaLabel: 'Auto theme', _: icon('circle-half') } },
-                        { [Button]: { mode: 'subtle', theme: 'warning', icon: true, ariaLabel: 'Light theme', _: icon('sun-fill') } },
+                        { [Button]: { icon: true, ariaLabel: 'Magic', _: { [Icon]: { key: 'magic'} } } },
+                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, ariaLabel: 'Confirm', _: { [Icon]: { key: 'check2'} } } },
+                        { [Button]: { mode: 'outline', theme: 'secondary', icon: true, ariaLabel: 'Auto theme', _: { [Icon]: { key: 'circle-half'} } } },
+                        { [Button]: { mode: 'subtle', theme: 'warning', icon: true, ariaLabel: 'Light theme', _: { [Icon]: { key: 'sun-fill'} } } },
                     ],
                 } },
             ],
             code: `
                 import com from "@xso/com";
 
-                import {Button, icon} from "@xso/ui";
+                import {Button, Icon} from "@xso/ui";
 
                 function ButtonExample() {
                     this.view(() => [
-                        { [Button]: { icon: true, ariaLabel: 'Magic', _: icon('magic') } },
-                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, ariaLabel: 'Confirm', _: icon('check2') } },
-                        { [Button]: { mode: 'outline', theme: 'secondary', icon: true, ariaLabel: 'Auto theme', _: icon('circle-half') } },
-                        { [Button]: { mode: 'subtle', theme: 'warning', icon: true, ariaLabel: 'Light theme', _: icon('sun-fill') } },
+                        { [Button]: { icon: true, ariaLabel: 'Magic', _: {
+                            [Icon]: { key: 'magic'}
+                        } } },
+                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, ariaLabel: 'Confirm', _: {
+                            [Icon]: { key: 'check2'}
+                        } } },
+                        { [Button]: { mode: 'outline', theme: 'secondary', icon: true, ariaLabel: 'Auto theme', _: {
+                            [Icon]: { key: 'circle-half'}
+                        } } },
+                        { [Button]: { mode: 'subtle', theme: 'warning', icon: true, ariaLabel: 'Light theme', _: {
+                            [Icon]: { key: 'sun-fill'}
+                        } } },
                     ]);
                 }
 
@@ -41,24 +49,32 @@ function IconButtons() {
                 { div: {
                     class: 'd-flex flex-wrap align-items-center gap-2',
                     _: [
-                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'xs', ariaLabel: 'Confirm', _: icon('check2', 12) } },
-                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'sm', ariaLabel: 'Confirm', _: icon('check2', 14) } },
-                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, ariaLabel: 'Confirm', _: icon('check2', 16) } },
-                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'lg', ariaLabel: 'Confirm', _: icon('check2', 20) } },
+                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'xs', ariaLabel: 'Confirm', _: { [Icon]: { key: 'check2', size: 12 } } } },
+                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'sm', ariaLabel: 'Confirm', _: { [Icon]: { key: 'check2', size: 14 } } } },
+                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, ariaLabel: 'Confirm', _: { [Icon]: { key: 'check2', size: 16 } } } },
+                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'lg', ariaLabel: 'Confirm', _: { [Icon]: { key: 'check2', size: 20 } } } },
                     ],
                 } },
             ],
             code: `
                 import com from "@xso/com";
 
-                import {Button, icon} from "@xso/ui";
+                import {Button, Icon} from "@xso/ui";
 
                 function ButtonExample() {
                     this.view(() => [
-                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'xs', ariaLabel: 'Confirm', _: icon('check2', 12) } },
-                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'sm', ariaLabel: 'Confirm', _: icon('check2', 14) } },
-                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, ariaLabel: 'Confirm', _: icon('check2', 16) } },
-                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'lg', ariaLabel: 'Confirm', _: icon('check2', 20) } },
+                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'xs', ariaLabel: 'Confirm', _: {
+                            [Icon]: { key: 'check2', size: 12 }
+                        } } },
+                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'sm', ariaLabel: 'Confirm', _: {
+                            [Icon]: { key: 'check2', size: 14 }
+                        } } },
+                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, ariaLabel: 'Confirm', _: {
+                            [Icon]: { key: 'check2', size: 16 }
+                        } } },
+                        { [Button]: { mode: 'solid', theme: 'primary', icon: true, size: 'lg', ariaLabel: 'Confirm', _: {
+                            [Icon]: { key: 'check2', size: 20 }
+                        } } },
                     ]);
                 }
 

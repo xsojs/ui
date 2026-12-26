@@ -1,6 +1,6 @@
 import com from '@xso/com';
 import ExampleBlock from "../../../components/ExampleBlock/index.js";
-import { Button, icon } from "@xso/ui";
+import { Button, Icon } from "@xso/ui";
 
 const colorOptions = [
   { value: 'primary', label: 'Primary' },
@@ -169,7 +169,7 @@ function Playground() {
                   {
                     [Button]: {
                       ...buttonProps, _: [
-                        icon('arrow-left'),
+                        { [Icon]: { key: 'arrow-left'} },
                         'Left icon',
                       ]
                     }
@@ -178,11 +178,11 @@ function Playground() {
                     [Button]: {
                       ...buttonProps, _: [
                         'Right icon',
-                        icon('arrow-right'),
+                        { [Icon]: { key: 'arrow-right'} },
                       ]
                     }
                   },
-                  { [Button]: { ...buttonProps, icon: true, ariaLabel: 'Icon only', _: icon('plus-lg') } },
+                  { [Button]: { ...buttonProps, icon: true, ariaLabel: 'Icon only', _: { [Icon]: { key: 'plus-lg'} }, } },
                 ]
               }
             },
@@ -190,14 +190,22 @@ function Playground() {
           code: `
               import com from "@xso/com";
 
-              import {Button, icon} from "@xso/ui";
+              import {Button, Icon} from "@xso/ui";
 
               function ButtonPlaygroundExample() {
                   this.view(() => [
                       { [Button]: { ${exampleButtonsProps + '_: \'Button\''} } },
-                      { [Button]: { ${exampleButtonsProps + `_: [icon('arrow-left'), 'Left icon']`} } },
-                      { [Button]: { ${exampleButtonsProps + `_: ['Right icon', icon('arrow-right')]`} } },
-                      { [Button]: { ${exampleButtonsProps + `icon: true, ariaLabel: 'Icon only', _: icon('plus-lg')`} } } },
+                      { [Button]: { ${exampleButtonsProps + `_: [
+                          { [Icon]: { key: 'arrow-left'} },
+                          'Left icon'
+                      ]`} } },
+                      { [Button]: { ${exampleButtonsProps + `_: [
+                          'Right icon',
+                          { [Icon]: { key: 'arrow-right'} }
+                      ]`} } },
+                      { [Button]: { ${exampleButtonsProps + `icon: true, ariaLabel: 'Icon only', _: {
+                          [Icon]: { key: 'plus-lg'} }`}
+                      } } },
                   ]);
               }
 

@@ -46,6 +46,6 @@ export { default as Nav } from "./nav/Nav";
 
 export { default as Menu } from "./menu/Menu";
 
-export { default as icon } from "./utils/icon";
+export { default as Icon } from "./icon/Icon";
 
 //export { default as Modal } from "./modal/Modal";
