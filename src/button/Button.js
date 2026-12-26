@@ -6,25 +6,47 @@ function Button(props) {
     const {
         tag = 'button',
         type = 'button',
-        role = 'button',
-        mode = 'solid',
+        role,
+        mode,
         theme,
         size,
         block = false,
         disabled = false,
         toggle,
         target,
+        active = false,
+        styled = false,
+        icon = false,
+        ariaLabel,
+        ariaPressed,
         ariaExpanded,
         _
     } = props;
-    let cssClass = `btn-${mode}`;
+    let cssClass = 'btn';
+    if (mode) {
+        if (mode === 'link') {
+            cssClass = 'btn btn-link';
+        } else if (mode === 'base') {
+            cssClass = 'btn';
+        } else {
+            cssClass = `btn-${mode}`;
+        }
+    } else if (icon) {
+        cssClass = 'btn-icon';
+    }
+    if (styled) {
+        cssClass += ' btn-styled';
+    }
     if (theme) {
         cssClass += ` theme-${theme}`;
     }
+    if (icon && mode) {
+        cssClass += ' btn-icon';
+    }
     if (size) {
-        if (size === 'lg') {
+        if (size === 'lg' || size === 'large') {
             cssClass += ' btn-lg';
-        } else if (size === 'sm') {
+        } else if (size === 'sm' || size === 'small') {
             cssClass += ' btn-sm';
         } else if (size === 'xs') {
             cssClass += ' btn-xs';
@@ -33,16 +55,33 @@ function Button(props) {
     if (block) {
         cssClass += ' btn-block';
     }
+    if (active) {
+        cssClass += ' active';
+    }
+    const extraProps = {};
+    if (role !== null && role !== undefined) {
+        extraProps.role = role;
+    } else if (tag === 'a') {
+        extraProps.role = 'button';
+    }
+    if (ariaLabel) {
+        extraProps['aria-label'] = ariaLabel;
+    }
+    if (ariaPressed !== undefined && ariaPressed !== null) {
+        extraProps['aria-pressed'] = ariaPressed === true ? 'true' : ariaPressed === false ? 'false' : String(ariaPressed);
+    }
     const disabledProps = {};
     if (disabled === true) {
-        cssClass += ' disabled';
-        disabledProps.disabled = true;
-        disabledProps['aria-disabled'] = 'true';
-        disabledProps.tabindex = '-1';
+        if (tag === 'a') {
+            cssClass += ' disabled';
+            extraProps['aria-disabled'] = 'true';
+            if (props.href) {
+                extraProps.tabindex = '-1';
+            }
+        } else {
+            disabledProps.disabled = true;
+        }
     }
-    const extraProps = {
-        role
-    };
     if (toggle) {
         extraProps['data-bs-toggle'] = toggle;
     }
