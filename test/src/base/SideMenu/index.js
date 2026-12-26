@@ -34,6 +34,14 @@ function SideMenu() {
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
+                            href: '/containers',
+                            onClick: (e)=> { navLinkClick(e, '/containers'); },
+                            _: 'Containers',
+                        } } // Nav.Link
+                    } }, // Nav.Item
+                    { [Nav.Item]: {
+                        _: { [Nav.Link]: {
+                            class: classNavLink,
                             href: '/grid',
                             onClick: (e)=> { navLinkClick(e, '/grid'); },
                             _: 'Grid',

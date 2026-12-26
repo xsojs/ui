@@ -7,6 +7,7 @@ import {Route, Router} from "../../../router/src/main.js";
 import Home from "./pages/Home";
 
 // LAYOUT
+import Containers from "./pages/Containers";
 import Grid from "./pages/Grid";
 import Columns from "./pages/Columns";
 import Gutters from "./pages/Gutters";
@@ -48,6 +49,10 @@ function App() {
                         /**
                          * LAYOUT
                          */
+                        { [Route]: {
+                            path: '/containers',
+                            component: Containers
+                        } }, // Route
                         { [Route]: {
                             path: '/grid',
                             component: Grid

@@ -7,7 +7,7 @@ import VariableWidthContent from "./VariableWidthContent";
 function AutoLayoutColumns() {
     this.view(() => [
         { h3: { _: 'Auto-layout columns' } },
-        { p: { _: 'Utilize breakpoint-specific column classes for easy column sizing without an explicit numbered class like .col-sm-6.' } },
+        { p: { _: 'Use responsive props on Col to size columns without a fixed base class. Omit sizing props and Col shares the remaining width.' } },
         { [EqualWidth]: {} },
         { [SettingOneColumnWidth]: {} },
         { [VariableWidthContent]: {} },

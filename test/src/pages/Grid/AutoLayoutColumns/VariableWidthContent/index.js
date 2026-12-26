@@ -1,86 +1,67 @@
 import com from '@xso/com';
-import css from '@xso/css';
 import ExampleBlock from "../../../../components/ExampleBlock/index.js";
 import {Container, Row, Col} from "@xso/ui";
 
 function VariableWidthContent() {
     this.view(() => [
         { h5: { _: 'Variable width content' } },
-        { p: { _: 'Use col-{breakpoint}-auto classes to size columns based on the natural width of their content.' } },
+        { p: { _: 'Use span: { md: "auto" } to size a column by its content from md up. Use span: { default: true, lg: 2 } for a base .col that becomes a two-column span at lg.' } },
         { [ExampleBlock]: {
             example: [
                 { [Container]: {
-                    class: 'text-center '+ css({
-                        '>div.row': {
-                            margin: '5px',
-                            border: '1px solid #2f2',
-                            '>div.col': {
-                                border: '1px solid #2f2',
-                                background: '#141',
-                            }
-                        }
-                    }),
+                    class: 'text-center',
                     _: [
                         { [Row]: {
-                            justifyContent: 'md-center',
+                            class: 'border',
+                            justifyContent: { md: 'center' },
                             _: [
-                                {[Col] : { span: {lg: 2}, _: '1 of 3' }},
-                                {[Col] : { span: {md: 'auto'}, _: 'Variable width content' }},
-                                {[Col] : { span: {lg: 2}, _: '3 of 3' }},
-                            ]
+                                { [Col]: { span: { default: true, lg: 2 }, class: 'border p-2', _: '1 of 3' } },
+                                { [Col]: { span: { md: 'auto' }, class: 'border p-2', _: 'Variable width content' } },
+                                { [Col]: { span: { default: true, lg: 2 }, class: 'border p-2', _: '3 of 3' } },
+                            ],
                         } },
                         { [Row]: {
+                            class: 'border',
                             _: [
-                                {[Col] : { _: '1 of 3' }},
-                                {[Col] : { span: {md: 'auto'}, _: 'Variable width content' }},
-                                {[Col] : { span: {lg: 2}, _: '3 of 3' }},
-                            ]
+                                { [Col]: { class: 'border p-2', _: '1 of 3' } },
+                                { [Col]: { span: { md: 'auto' }, class: 'border p-2', _: 'Variable width content' } },
+                                { [Col]: { span: { default: true, lg: 2 }, class: 'border p-2', _: '3 of 3' } },
+                            ],
                         } },
                     ],
                 } },
             ],
             code: `
-            import com from "@xso/com";
-            import css from "@xso/css";
-            
-            import {Container, Row, Col} from "@xso/ui";
-            
-            function VariableWidthContent() { 
-                this.view(() => [
-                    { [Container]: {
-                        class: 'text-center '+ css({
-                            '>div.row': {
-                                margin: '5px',
-                                border: '1px solid #2f2',
-                                '>div.col': {
-                                    border: '1px solid #2f2',
-                                    background: '#141',
-                                }
-                            }
-                        }),
-                        _: [
-                            { [Row]: {
-                                justifyContent: 'md-center',
-                                _: [
-                                    {[Col] : { span: {lg: 2}, _: '1 of 3' }},
-                                    {[Col] : { span: {md: 'auto'}, _: 'Variable width content' }},
-                                    {[Col] : { span: {lg: 2}, _: '3 of 3' }},
-                                ]
-                            } },
-                            { [Row]: {
-                                _: [
-                                    {[Col] : { _: '1 of 3' }},
-                                    {[Col] : { span: {md: 'auto'}, _: 'Variable width content' }},
-                                    {[Col] : { span: {lg: 2}, _: '3 of 3' }},
-                                ]
-                            } },
-                        ],
-                    } },
-                ]);
-            }
-            
-            export default com(VariableWidthContent);
-        `
+                import com from "@xso/com";
+
+                import {Container, Row, Col} from "@xso/ui";
+
+                function VariableWidthContent() {
+                    this.view(() => [
+                        { [Container]: {
+                            _: [
+                                { [Row]: {
+                                    justifyContent: { md: 'center' },
+                                    _: [
+                                        { [Col]: { span: { default: true, lg: 2 }, _: '1 of 3' } },
+                                        { [Col]: { span: { md: 'auto' }, _: 'Variable width content' } },
+                                        { [Col]: { span: { default: true, lg: 2 }, _: '3 of 3' } },
+                                    ],
+                                } },
+                                { [Row]: {
+                                    _: [
+                                        { [Col]: { _: '1 of 3' } },
+                                        { [Col]: { span: { md: 'auto' }, _: 'Variable width content' } },
+                                        { [Col]: { span: { default: true, lg: 2 }, _: '3 of 3' } },
+                                    ],
+                                } },
+                            ],
+                        } },
+                    ]);
+                }
+
+                export default com(VariableWidthContent);
+            `
         } },
     ]);
 }

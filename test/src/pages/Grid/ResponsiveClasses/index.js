@@ -8,7 +8,7 @@ import RowColumns from "./RowColumns";
 function ResponsiveClasses() {
     this.view(() => [
         { h3: { _: 'Responsive classes' } },
-        { p: { _: 'Bootstrap’s grid includes six tiers of predefined classes for building complex responsive layouts. Customize the size of your columns on extra small, small, medium, large, or extra large devices however you see fit.' } },
+        { p: { _: 'Use responsive props on Col to change column widths at sm, md, lg, xl, and 2xl. Combine a base span with responsive props for layouts that change across breakpoints.' } },
         { [AllBreakpoints]: {} },
         { [StackedToHorizontal]: {} },
         { [MixAndMatch]: {} },

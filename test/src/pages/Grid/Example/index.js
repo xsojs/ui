@@ -1,70 +1,48 @@
 import com from '@xso/com';
-import css from '@xso/css';
 import ExampleBlock from "../../../components/ExampleBlock/index.js";
 import {Container, Row, Col} from "@xso/ui";
 
 function Example() {
     this.view(() => [
         { h3: { _: 'Example' } },
-        { p: { _: 'Bootstrap\'s grid system uses a series of containers, rows, and columns to layout and align content. It’s built with flexbox and is fully responsive. Below is an example and an in-depth explanation for how the grid system comes together.' } },
+        { p: { _: 'Place Row inside Container and add Col components for each column. Col components without sizing props share the available width equally.' } },
         { [ExampleBlock]: {
             example: [
                 { [Container]: {
-                    class: 'text-center '+ css({
-                        '>div.row': {
-                            margin: '5px',
-                            border: '1px solid #ff2',
-                            '>div.col': {
-                                border: '1px solid #ff2',
-                                background: '#441',
-                            }
-                        }
-                    }),
-                    _: [
-                        { [Row]: {
-                            _: [
-                                {[Col] : { _: 'Column 1' }},
-                                {[Col] : { _: 'Column 2' }},
-                            ]
-                        } },
-                    ],
+                    class: 'text-center',
+                    _: { [Row]: {
+                        class: 'border',
+                        _: [
+                            { [Col]: { class: 'border p-2', _: 'Column' } },
+                            { [Col]: { class: 'border p-2', _: 'Column' } },
+                            { [Col]: { class: 'border p-2', _: 'Column' } },
+                        ],
+                    } },
                 } },
             ],
             code: `
-            import com from "@xso/com";
-            import css from "@xso/css";
-            
-            import {Container, Row, Col} from "@xso/ui";
-            
-            function GridExample() { 
-                this.view(() => [
-                    { [Container]: {
-                        class: 'text-center '+ css({
-                            '>div.row': {
-                                margin: '5px',
-                                border: '1px solid #ff2',
-                                '>div.col': {
-                                    border: '1px solid #ff2',
-                                    background: '#441',
-                                }
-                            }
-                        }),
-                        _: [
-                            { [Row]: {
+                import com from "@xso/com";
+
+                import {Container, Row, Col} from "@xso/ui";
+
+                function GridExample() {
+                    this.view(() => [
+                        { [Container]: {
+                            _: { [Row]: {
                                 _: [
-                                    {[Col] : { _: 'Column 1' }},
-                                    {[Col] : { _: 'Column 2' }},
-                                ]
+                                    { [Col]: { _: 'Column' } },
+                                    { [Col]: { _: 'Column' } },
+                                    { [Col]: { _: 'Column' } },
+                                ],
                             } },
-                        ],
-                    } },
-                ]);
-            }
-            
-            export default com(GridExample);
-        `
+                        } },
+                    ]);
+                }
+
+                export default com(GridExample);
+            `
         } },
-        { p: { _: 'The above example creates three equal-width columns across all devices and viewports using our predefined grid classes. Those columns are centered in the page with the parent .container.' } },
+        { p: { _: 'This creates three equal-width columns at every breakpoint. Wrap the Row in Container to center and horizontally pad the grid.' } },
     ]);
 }
 
