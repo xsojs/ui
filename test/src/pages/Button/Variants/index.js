@@ -19,7 +19,7 @@ const modes = ['solid', 'outline', 'subtle', 'text'];
 function Variants() {
     this.view(() => [
         { h3: { _: 'Variants' } },
-        { p: { _: 'Compare all button variants and styles at once:' } },
+        { p: { _: 'Use mode to choose solid, outline, subtle, or text, and theme to choose the color. The mode classes work without requiring the base .btn class.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -78,8 +78,8 @@ function Variants() {
             `
         } },
         { div: { class: 'alert theme-info', role: 'alert', _: [
-            { strong: { _: 'Accessibility Tip: Using color to convey meaning' } },
-            { p: { class: 'mb-0', _: 'Using color to add meaning only provides a visual indication, which will not be conveyed to users of assistive technologies like screen readers. Please ensure the meaning is obvious from the content itself (e.g., the visible text with a sufficient color contrast) or is included through alternative means, such as additional text hidden with the .visually-hidden class.' } },
+            { strong: { _: 'Accessibility tip: Using color to convey meaning' } },
+            { p: { class: 'mb-0', _: 'Color is visual only. Make sure the button’s meaning is clear from its text, or add hidden text with .visually-hidden when needed.' } },
         ] } },
     ]);
 }

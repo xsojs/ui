@@ -5,8 +5,8 @@ import {Button} from "@xso/ui";
 function ButtonTags() {
     this.view(() => [
         { h3: { _: 'Button tags' } },
-        { p: { _: 'The .btn classes are designed to be used with the <button> element. However, you can also use these classes on <a> or <input> elements (though some browsers may apply a slightly different rendering).' } },
-        { p: { _: 'When using button classes on <a> elements that are used to trigger in-page functionality (like collapsing content), rather than linking to new pages or sections within the current page, these links should be given a role="button" to appropriately convey their purpose to assistive technologies such as screen readers.' } },
+        { p: { _: 'Button renders a <button> element by default. Use tag to render an <a> or <input> instead.' } },
+        { p: { _: 'When tag is a, Button adds role="button" automatically. Set role explicitly if you need a different role.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {

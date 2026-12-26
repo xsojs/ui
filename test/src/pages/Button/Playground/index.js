@@ -114,7 +114,7 @@ function Playground() {
     }, '');
     return [
       { h3: { _: 'Playground' } },
-      { p: { _: 'Bootstrap includes several button variants, each serving its own semantic purpose, with a few extras thrown in for more control. Combined with our utilities, you have a very powerful set of defaults to choose from.' } },
+        { p: { _: 'Use the controls to preview how Button props combine. Choose a color, mode, size, and border radius to see the result.' } },
       {
         [ExampleBlock]: {
           example: [

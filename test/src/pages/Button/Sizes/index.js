@@ -5,7 +5,7 @@ import {Button} from "@xso/ui";
 function Sizes() {
     this.view(() => [
         { h3: { _: 'Sizes' } },
-        { p: { _: 'Fancy larger or smaller buttons? Add .btn-lg or .btn-sm for additional sizes.' } },
+        { p: { _: 'Use size with lg, sm, or xs to change the button size.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -81,7 +81,7 @@ function Sizes() {
                 export default com(ButtonExample);
             `
         } },
-        { p: { _: 'You can even roll your own custom sizing with CSS variables:' } },
+        { p: { _: 'You can also set custom sizing through CSS variables on style:' } },
         { [ExampleBlock]: {
             example: [
                 { [Button]: {

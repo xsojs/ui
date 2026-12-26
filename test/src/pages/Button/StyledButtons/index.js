@@ -27,7 +27,7 @@ const styledVariables = [
 function StyledButtons() {
     this.view(() => [
         { h3: { _: 'Styled buttons' } },
-        { p: { _: 'Add visual depth to solid buttons with gradients and shadows using the .btn-styled modifier class. This provides a more three-dimensional appearance that can be customized further with CSS variables.' } },
+        { p: { _: 'Add styled to a solid button to render .btn-styled with a gradient and shadow for a more three-dimensional appearance.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -77,7 +77,7 @@ function StyledButtons() {
                 export default com(ButtonExample);
             `
         } },
-        { p: { _: 'The gradient and shadow can be customized via CSS variables:' } },
+        { p: { _: 'Customize the gradient and shadow with these CSS variables:' } },
         { table: {
             class: 'table',
             _: [

@@ -5,7 +5,7 @@ import {Button} from "@xso/ui";
 function Base() {
     this.view(() => [
         { h3: { _: 'Base class' } },
-        { p: { _: 'Buttons have a standard .btn class that sets up basic styles such as padding and content alignment, along with fallback visual styles for basic accessibility. Change this class to another button class to apply different visual styles for a specific button variant and theme.' } },
+        { p: { _: 'Use Button without a mode to render Bootstrap’s base .btn class, which provides the shared button structure, padding, and alignment.' } },
         { [ExampleBlock]: {
             example: [
                 { [Button]: { _: 'Base class' } },
@@ -24,7 +24,7 @@ function Base() {
                 export default com(ButtonExample);
             `
         } },
-        { p: { _: 'The .btn class is intended to be a starting point for your own custom button styles, while our provided button variants can be used alongside .theme-* classes or as a basis for your own custom styles.' } },
+        { p: { _: 'Use the base class as a starting point, or combine mode and theme to apply one of Bootstrap’s button variants.' } },
     ]);
 }
 

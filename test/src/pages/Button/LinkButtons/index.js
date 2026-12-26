@@ -16,7 +16,7 @@ const themeColors = [
 function LinkButtons() {
     this.view(() => [
         { h3: { _: 'Link buttons' } },
-        { p: { _: 'Use the .btn-link class to create a button that looks like a link.' } },
+        { p: { _: 'Set mode to link to render a button with the .btn-link class.' } },
         { [ExampleBlock]: {
             example: [
                 { [Button]: { mode: 'link', _: 'Link' } },
@@ -35,7 +35,7 @@ function LinkButtons() {
                 export default com(ButtonExample);
             `
         } },
-        { p: { _: 'Link buttons can also be styled with the theme colors.' } },
+        { p: { _: 'Combine mode link with theme to color the link button.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {

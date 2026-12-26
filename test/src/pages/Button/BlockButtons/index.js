@@ -5,7 +5,7 @@ import {Button} from "@xso/ui";
 function BlockButtons() {
     this.view(() => [
         { h3: { _: 'Block buttons' } },
-        { p: { _: 'Use the .d-grid utility to create responsive stacks of full-width “block buttons”. Space them out with gap utilities.' } },
+        { p: { _: 'Wrap Button components in a .d-grid container with gap utilities to stack full-width buttons.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -36,7 +36,7 @@ function BlockButtons() {
                 export default com(ButtonExample);
             `
         } },
-        { p: { _: 'Here we create a responsive variation, starting with vertically stacked buttons until the md breakpoint, where .md:d-block replaces the .d-grid class, thus nullifying the gap-2 utility. Resize your browser to see them change.' } },
+        { p: { _: 'Add .md:d-block to stack buttons on small screens and display them inline from the md breakpoint up.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -67,7 +67,7 @@ function BlockButtons() {
                 export default com(ButtonExample);
             `
         } },
-        { p: { _: 'You can adjust the width of your block buttons with grid column width classes. For example, for a half-width “block button”, use .col-6. Center it horizontally with .mx-auto, too.' } },
+        { p: { _: 'Use column utility classes such as .col-6 to control the width, and .mx-auto to center the stack.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -98,7 +98,7 @@ function BlockButtons() {
                 export default com(ButtonExample);
             `
         } },
-        { p: { _: 'Additional utilities can be used to adjust the alignment of buttons when horizontal. Here we’ve taken our previous responsive example and added some flex utilities and a margin utility on the button to right-align the buttons when they’re no longer stacked.' } },
+        { p: { _: 'Add flex alignment utilities to position the buttons horizontally, and margin utilities such as .md:me-2 to space them.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {

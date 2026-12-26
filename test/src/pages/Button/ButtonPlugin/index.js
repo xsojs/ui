@@ -5,10 +5,10 @@ import {Button} from "@xso/ui";
 function ButtonPlugin() {
     this.view(() => [
         { h3: { _: 'Button plugin' } },
-        { p: { _: 'The button plugin allows you to create simple on/off toggle buttons.' } },
-        { div: { class: 'alert theme-info', role: 'alert', _: 'Visually, these toggle buttons are identical to our input toggle buttons, but are conveyed differently by assistive technologies. Checkbox toggles will be announced by screen readers as "checked"/"not checked" as they are checkboxes under the hood. The JavaScript toggle buttons are announced as "button"/"button pressed". It’s up to you to decide which approach makes more sense for your use case.' } },
+        { p: { _: 'Use toggle to create on/off buttons controlled by Bootstrap’s button plugin.' } },
+        { div: { class: 'alert theme-info', role: 'alert', _: 'These buttons are announced as buttons with a pressed state, unlike checkbox-based toggle buttons.' } },
         { h4: { _: 'Toggle states' } },
-        { p: { _: 'Add data-bs-toggle="button" to toggle a button’s active state. Also add aria-pressed so assistive technologies announce the control as a toggle button. Use aria-pressed="false" for the default state. If you’re pre-toggling a button, add the .active class and aria-pressed="true".' } },
+        { p: { _: 'Set toggle to button to add data-bs-toggle="button". Set ariaPressed to true or false, and use active to start in the pressed state.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -153,7 +153,7 @@ function ButtonPlugin() {
                 export default com(ButtonExample);
             `
         } },
-        { div: { class: 'alert theme-warning', role: 'alert', _: 'aria-pressed has no default value. A button without it is announced as a plain button, not as a toggle. As a safety net, Bootstrap adds the missing attribute to every [data-bs-toggle="button"] on DOMContentLoaded, using the .active class to pick the value. Write it in your markup anyway, so the state is correct before our JavaScript runs.' } },
+        { div: { class: 'alert theme-warning', role: 'alert', _: 'Always set ariaPressed. Bootstrap adds a missing aria-pressed attribute when the page loads, but setting it explicitly keeps the initial state correct.' } },
         { h4: { _: 'Via data attributes' } },
         { table: {
             class: 'table',
@@ -169,7 +169,7 @@ function ButtonPlugin() {
             ],
         } },
         { h4: { _: 'Methods' } },
-        { p: { _: 'You can create a button instance with the button constructor, for example:' } },
+        { p: { _: 'Create a button instance with the Bootstrap button constructor, for example:' } },
         { pre: { _: { code: { _: "const bsButton = new bootstrap.Button('#myButton')" } } } },
         { table: {
             class: 'table',

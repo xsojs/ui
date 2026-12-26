@@ -5,7 +5,7 @@ import {Button, icon} from "@xso/ui";
 function IconButtons() {
     this.view(() => [
         { h3: { _: 'Icon buttons' } },
-        { p: { _: 'Use .btn-icon for square buttons that contain only an icon. This class sets aspect-ratio: 1 and removes padding, making the button perfectly square based on its min-height. Always include an aria-label attribute on icon-only buttons to ensure they are accessible to screen reader users.' } },
+        { p: { _: 'Add icon to make the button square and remove its padding. Set ariaLabel on icon-only buttons so screen readers can identify them.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -35,7 +35,7 @@ function IconButtons() {
                 export default com(ButtonExample);
             `
         } },
-        { p: { _: 'Combine with size classes for different icon button sizes:' } },
+        { p: { _: 'Combine icon with size to render different icon button sizes.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {

@@ -5,7 +5,7 @@ import {Button} from "@xso/ui";
 function DisabledState() {
     this.view(() => [
         { h3: { _: 'Disabled state' } },
-        { p: { _: 'Make buttons look inactive by adding the disabled boolean attribute to any <button> element. Disabled buttons have pointer-events: none, preventing hover and active states from triggering, and some additional styling to indicate the disabled state.' } },
+        { p: { _: 'Set disabled to true to disable a Button. Native buttons and inputs receive the disabled attribute.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -35,7 +35,7 @@ function DisabledState() {
                 export default com(ButtonExample);
             `
         } },
-        { p: { _: 'Disabled buttons using the <a> element behave a bit different. Use the .disabled class instead of the attribute on <a> elements to make them visually appear disabled. If you need to keep the href attribute, you may need additional HTML to fully disable the link functionality.' } },
+        { p: { _: 'For links, disabled adds the .disabled class and aria-disabled="true". If href is present, Button also adds tabindex="-1".' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -61,7 +61,7 @@ function DisabledState() {
                 export default com(ButtonExample);
             `
         } },
-        { p: { _: 'If there’s an href attribute, add tabindex="-1" and aria-disabled="true" to prevent keyboard focus and assistive technologies from interacting with the link.' } },
+        { p: { _: 'This is the markup generated for a disabled link with href.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -87,7 +87,7 @@ function DisabledState() {
                 export default com(ButtonExample);
             `
         } },
-        { p: { _: 'You may also want to use custom JavaScript to disable the link functionality altogether.' } },
+        { p: { _: 'Use custom JavaScript if you also need to prevent the link from navigating.' } },
     ]);
 }
 

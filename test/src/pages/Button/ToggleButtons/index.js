@@ -4,10 +4,10 @@ import ExampleBlock from "../../../components/ExampleBlock/index.js";
 function ToggleButtons() {
     this.view(() => [
         { h3: { _: 'Toggle buttons' } },
-        { p: { _: 'Create button-like checkboxes and radio buttons by adding .btn-check to a <label> element with button classes, with a checkbox or radio input nested inside. The input is visually hidden while the label provides the button appearance. These toggle buttons can further be grouped in a button group if needed.' } },
-        { div: { class: 'alert theme-info', role: 'alert', _: 'Visually, these toggle buttons are identical to our JavaScript toggle buttons, but are conveyed differently by assistive technologies. Checkbox toggles will be announced by screen readers as "checked"/"not checked" as they are checkboxes under the hood. The JavaScript toggle buttons are announced as "button"/"button pressed". It’s up to you to decide which approach makes more sense for your use case.' } },
+        { p: { _: 'Use a label with .btn-check and button classes, with a native checkbox or radio input inside. The input stays hidden while the label renders the button.' } },
+        { div: { class: 'alert theme-info', role: 'alert', _: 'Because these are real inputs, screen readers announce the checked state. Use them when the control behaves like a checkbox or radio rather than a plain button.' } },
         { h4: { _: 'Checkboxes' } },
-        { p: { _: 'Checkboxes can be checked, unchecked, or disabled. Checkbox-based toggle buttons only toggle a single button’s state.' } },
+        { p: { _: 'Use checked, disabled, and autocomplete directly on the nested checkbox input.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
@@ -75,7 +75,7 @@ function ToggleButtons() {
             `
         } },
         { h4: { _: 'Radios' } },
-        { p: { _: 'Radios can be checked, unchecked, or disabled. Use radio-based toggle buttons to toggle states between a set of buttons that include input elements with the same name attribute value.' } },
+        { p: { _: 'Set the same name on radio inputs to let them toggle between each other. checked and disabled work the same way.' } },
         { [ExampleBlock]: {
             example: [
                 { div: {
