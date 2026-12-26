@@ -23,9 +23,7 @@ function Variants() {
         { [ExampleBlock]: {
             example: [
                 { div: {
-                    class: css({
-                        justifyContent: 'start',
-                        gap: '.5rem',
+                    class: 'gap-2 '+ css({
                         display: 'grid',
                         gridTemplateColumns: 'repeat(4, 1fr)',
                         '@media only screen and (max-width: 1200px)': {
@@ -62,7 +60,13 @@ function Variants() {
                 function ButtonExample() {
                     this.view(() => [
                         { div: {
-                            class: 'd-flex flex-wrap gap-2',
+                            class: 'gap-2 '+ css({
+                                display: 'grid',
+                                gridTemplateColumns: 'repeat(4, 1fr)',
+                                '@media only screen and (max-width: 1200px)': {
+                                    gridTemplateColumns: 'repeat(2, 1fr)',
+                                }
+                            }),
                             _: themes.map(({ theme, label }) => modes.map((mode) => ({
                                 [Button]: {
                                     mode,
