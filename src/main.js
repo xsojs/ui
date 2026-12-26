@@ -44,7 +44,7 @@ export { default as ButtonToolbar } from "./button/Toolbar";
 export { default as Navbar } from "./nav/Bar";
 export { default as Nav } from "./nav/Nav";
 
-export { default as Dropdown } from "./dropdown/Dropdown";
+export { default as Menu } from "./menu/Menu";
 
 export { default as icon } from "./utils/icon";
 

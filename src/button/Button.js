@@ -14,6 +14,11 @@ function Button(props) {
         disabled = false,
         toggle,
         target,
+        placement,
+        offset,
+        reference,
+        autoClose,
+        menuToggleSplit = false,
         active = false,
         styled = false,
         icon = false,
@@ -58,6 +63,9 @@ function Button(props) {
     if (active) {
         cssClass += ' active';
     }
+    if (menuToggleSplit) {
+        cssClass += ' menu-toggle-split';
+    }
     const extraProps = {};
     if (role !== null && role !== undefined) {
         extraProps.role = role;
@@ -87,6 +95,18 @@ function Button(props) {
     }
     if (target) {
         extraProps['data-bs-target'] = target;
+    }
+    if (placement) {
+        extraProps['data-bs-placement'] = placement;
+    }
+    if (offset !== undefined && offset !== null) {
+        extraProps['data-bs-offset'] = Array.isArray(offset) ? offset.join(',') : String(offset);
+    }
+    if (reference) {
+        extraProps['data-bs-reference'] = reference;
+    }
+    if (autoClose !== undefined && autoClose !== null) {
+        extraProps['data-bs-auto-close'] = autoClose === true ? 'true' : autoClose === false ? 'false' : String(autoClose);
     }
     if (ariaExpanded === true) {
         extraProps['aria-expanded'] = 'true';

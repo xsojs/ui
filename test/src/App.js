@@ -32,7 +32,7 @@ import Alert from "./pages/Alert";
 import Badge from "./pages/Badge";
 import Breadcrumb from "./pages/Breadcrumb";
 import Button from "./pages/Button";
-import Dropdown from "./pages/Dropdown";
+import Menu from "./pages/Menu";
 
 function App() {
     this.view(() => [
@@ -138,8 +138,8 @@ function App() {
                             component: Button
                         } }, // Route
                         { [Route]: {
-                            path: '/dropdown',
-                            component: Dropdown
+                            path: '/menu',
+                            component: Menu
                         } }, // Route
                     ]
                 } }, // Router

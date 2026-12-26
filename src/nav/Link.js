@@ -8,7 +8,7 @@ function Link(props) {
         href,
         active = false,
         disabled = false,
-        dropdownToggle = false,
+        menuToggle = false,
         ariaCurrent,
         ariaExpanded,
         _
@@ -33,9 +33,11 @@ function Link(props) {
     if (ariaExpanded === false) {
         extraProps['aria-expanded'] = 'false';
     }
-    if (dropdownToggle === true) {
-        cssClass += ' dropdown-toggle';
-        extraProps['data-bs-toggle'] = 'dropdown';
+    if (menuToggle === true) {
+        extraProps['data-bs-toggle'] = 'menu';
+        if (ariaExpanded !== true && ariaExpanded !== false) {
+            extraProps['aria-expanded'] = 'false';
+        }
     }
     if (href) {
         extraProps['href'] = href;

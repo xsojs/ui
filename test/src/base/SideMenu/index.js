@@ -203,9 +203,9 @@ function SideMenu() {
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                                 class: classNavLink,
-                                href: '/dropdown',
-                                onClick: (e)=> { navLinkClick(e, '/dropdown'); },
-                                _: 'Dropdown',
+                                href: '/menu',
+                                onClick: (e)=> { navLinkClick(e, '/menu'); },
+                                _: 'Menu',
                             } } // Nav.Link
                     } }, // Nav.Item
                 ]
