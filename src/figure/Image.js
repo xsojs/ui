@@ -1,14 +1,14 @@
 import com from "@xso/com";
 
-import baseProps from "../utils/baseProps";
-
 import Image from "../image/Image";
 
 const FigImage = com(function FigImage(props) {
     const { _ } = props;
+    const className = props.class ? `figure-image ${props.class}` : 'figure-image';
     this.view(()=> [
         { [Image]: {
-            ...baseProps(props, { class: 'figure-image' }),
+            ...props,
+            class: className,
             _
         } }
     ]);

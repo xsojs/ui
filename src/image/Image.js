@@ -1,4 +1,5 @@
 import com from "@xso/com";
+import {isNumber, isString} from "@xso/utils";
 
 import baseProps from "../utils/baseProps";
 
@@ -6,6 +7,7 @@ function Image(props) {
     const {
         src, alt, width, height, fluid = false,
         thumbnail = false, rounded = false,
+        floatStart = false, floatEnd = false,
         floatLeft = false, floatRight = false,
         marginAuto = false, block = false,
         _
@@ -18,13 +20,17 @@ function Image(props) {
         cssClass += ' img-thumbnail';
     }
     if (rounded) {
-        cssClass += ' rounded';
+        if (isNumber(rounded) || isString(rounded)) {
+            cssClass += ` rounded-${rounded}`;
+        } else {
+            cssClass += ' rounded';
+        }
     }
-    if (floatLeft) {
-        cssClass += ' float-left';
+    if (floatStart || floatLeft) {
+        cssClass += ' float-start';
     }
-    if (floatRight) {
-        cssClass += ' float-right';
+    if (floatEnd || floatRight) {
+        cssClass += ' float-end';
     }
     if (marginAuto) {
         cssClass += ' mx-auto';

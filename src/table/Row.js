@@ -1,30 +1,13 @@
 import com from "@xso/com";
 
 import baseProps from "../utils/baseProps";
+import {tableCellClass} from "./tableClasses";
 
 function Row(props) {
-    const {
-        mode, active,
-        alignMiddle = false, alignTop = false, alignBottom = false,
-        _
-    } = props;
-    let cssClass = '';
-    if (mode) {
-        cssClass = `table-${mode}`;
-    }
-    if (active) {
-        cssClass += ' table-active';
-    }
-    if (alignMiddle) {
-        cssClass += ' align-middle';
-    } else if (alignTop) {
-        cssClass += ' align-top';
-    } else if (alignBottom) {
-        cssClass += ' align-bottom';
-    }
+    const { _ } = props;
     this.view(()=> [
         { tr: {
-            ...baseProps(props, { class: cssClass }),
+            ...baseProps(props, { class: tableCellClass(props) }),
             _
         } }
     ]);

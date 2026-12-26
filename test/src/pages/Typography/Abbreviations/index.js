@@ -5,43 +5,30 @@ import {Abbr} from "@xso/ui";
 function Abbreviations() {
     this.view(() => [
         { h3: { _: 'Abbreviations' } },
-        { p: { _: 'Stylized implementation of HTML\'s <abbr> element for abbreviations and acronyms to show the expanded version on hover. Abbreviations have a default underline and gain a help cursor to provide additional context on hover and to users of assistive technologies.' } },
-        { p: { _: 'Add .initialism to an abbreviation for a slightly smaller font-size.' } },
+        { p: { _: 'Use Abbr with a title to show the expanded version on hover. Set initialism to true for a smaller uppercase style.' } },
         { [ExampleBlock]: {
             example: [
-                { p: {
-                    _: {[Abbr]: {title: 'attribute', _: 'attr'}},
-                } },
-                { p: {
-                    _: { [Abbr]: {
-                        title: 'HyperText Markup Language',
-                        initialism: true,
-                        _: 'HTML'
-                    } }
-                } },
+                { p: { _: { [Abbr]: { title: 'attribute', _: 'attr' } } } },
+                { p: { _: { [Abbr]: { title: 'HyperText Markup Language', initialism: true, _: 'HTML' } } } },
             ],
             code: `
-            import com from "@xso/com";
-            
-            import {Abbr} from "@xso/ui";
-            
-            function AbbrExample() { 
-                this.view(() => [
-                    { p: {
-                        _: {[Abbr]: {title: 'attribute', _: 'attr'}},
-                    } },
-                    { p: {
-                        _: { [Abbr]: {
+                import com from "@xso/com";
+
+                import {Abbr} from "@xso/ui";
+
+                function AbbrExample() {
+                    this.view(() => [
+                        { p: { _: { [Abbr]: { title: 'attribute', _: 'attr' } } } },
+                        { p: { _: { [Abbr]: {
                             title: 'HyperText Markup Language',
                             initialism: true,
-                            _: 'HTML'
-                        } }
-                    } },
-                ]);
-            }
-            
-            export default com(AbbrExample);
-        `
+                            _: 'HTML',
+                        } } } },
+                    ]);
+                }
+
+                export default com(AbbrExample);
+            `
         } },
     ]);
 }

@@ -14,6 +14,7 @@ export { default as Lead } from "./typography/Lead";
 export { default as List } from "./typography/List";
 
 export { default as Figure } from "./figure/Figure";
+export { default as Image } from "./image/Image";
 
 export { default as Code } from "./code/Code";
 export { default as Kbd } from "./code/Kbd";

@@ -11,17 +11,18 @@ const List = com(function List(props) {
             cssClass = ' list-unstyled';
         }
         if (inline === true) {
-            cssClass = ' list-inline';
+            cssClass = 'list-inline';
+            const setInline = (item)=> {
+                if (isObject(item) && com.isSameType(item, ListItem)) {
+                    com.props(item).inline = true;
+                }
+            };
             if (isArray(_)) {
                 for (const i of _) {
-                    if (com.isSameType(i, ListItem)) {
-                        com.props(i).inline = true;
-                    }
+                    setInline(i);
                 }
-            } else if (isObject(_) && com.is(_)) {
-                if (com.isSameType(_, ListItem)) {
-                    com.props(_).inline = true;
-                }
+            } else {
+                setInline(_);
             }
         }
         return [

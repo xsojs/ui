@@ -1,30 +1,27 @@
 import com from "@xso/com";
 
 import baseProps from "../utils/baseProps";
+import {tableCellClass} from "./tableClasses";
 
 function DataCell(props) {
     const {
-        mode, active,
-        alignMiddle = false, alignTop = false, alignBottom = false,
+        dataCell, colSpan, rowSpan,
         _
     } = props;
-    let cssClass = '';
-    if (mode) {
-        cssClass = `table-${mode}`;
+    const extraProps = {};
+    if (dataCell !== undefined && dataCell !== null) {
+        extraProps['data-cell'] = dataCell;
     }
-    if (active) {
-        cssClass += ' table-active';
+    if (colSpan !== undefined && colSpan !== null) {
+        extraProps.colspan = colSpan;
     }
-    if (alignMiddle) {
-        cssClass += ' align-middle';
-    } else if (alignTop) {
-        cssClass += ' align-top';
-    } else if (alignBottom) {
-        cssClass += ' align-bottom';
+    if (rowSpan !== undefined && rowSpan !== null) {
+        extraProps.rowspan = rowSpan;
     }
     this.view(()=> [
         { td: {
-            ...baseProps(props, { class: cssClass }),
+            ...extraProps,
+            ...baseProps(props, { class: tableCellClass(props) }),
             _
         } }
     ]);

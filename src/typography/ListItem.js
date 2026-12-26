@@ -1,4 +1,4 @@
-import com from "../../../com/src/main";
+import com from "@xso/com";
 import baseProps from "../utils/baseProps";
 
 const ListItem = com(function ListItem(props) {
