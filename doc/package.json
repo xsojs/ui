@@ -26,6 +26,7 @@
         "highlight.js": "^11.13.0"
     },
     "devDependencies": {
+        "bootstrap": "^6.0.0-alpha.2",
         "vite": "^8.4.6"
     },
     "files": [
