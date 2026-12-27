@@ -1,6 +1,6 @@
 import com from '@xso/com';
 import ExampleBlock from "../../../components/ExampleBlock/index.js";
-import {Floating, Label, Input, Select, InputGroup, Row, Col, Validity} from "@xso/ui";
+import {Floating, Label, Input, Select, Row, Col, Validity} from "@xso/ui";
 
 function FloatingLabelsPage() {
     this.view(() => [
@@ -156,11 +156,11 @@ function FloatingLabelsPage() {
             `
         } },
         { h3: { _: 'Input groups and layout' } },
-        { p: { _: 'Floating works inside InputGroup and inside grid columns.' } },
+        { p: { _: 'Floating works inside Input.Group and inside grid columns.' } },
         { [ExampleBlock]: {
             example: [
-                { [InputGroup]: { _: [
-                    { [InputGroup.Text]: { _: '@' } },
+                { [Input.Group]: { _: [
+                    { [Input.Group.Text]: { _: '@' } },
                     { [Floating]: { _: [
                         { [Label]: { for: 'floatingInputGroup1', floating: true, _: 'Username' } },
                         { [Input]: { id: 'floatingInputGroup1', placeholder: 'Username' } },
@@ -182,12 +182,12 @@ function FloatingLabelsPage() {
             code: `
                 import com from "@xso/com";
 
-                import {InputGroup, Floating, Label, Input, Row, Col, Select} from "@xso/ui";
+                import {Floating, Label, Input, Row, Col, Select} from "@xso/ui";
 
                 function FloatingLayoutExample() {
                     this.view(() => [
-                        { [InputGroup]: { _: [
-                            { [InputGroup.Text]: { _: '@' } },
+                        { [Input.Group]: { _: [
+                            { [Input.Group.Text]: { _: '@' } },
                             { [Floating]: { _: [
                                 { [Label]: { for: 'floatingInputGroup1', floating: true, _: 'Username' } },
                                 { [Input]: { id: 'floatingInputGroup1', placeholder: 'Username' } },

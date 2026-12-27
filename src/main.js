@@ -32,7 +32,6 @@ export { default as Range } from "./form/Range";
 export { default as Text } from "./form/Text";
 export { default as Select } from "./form/select/Select";
 export { default as Floating } from "./form/Floating";
-export { default as InputGroup } from "./form/InputGroup";
 export { default as Validity } from "./form/Validity";
 
 export { default as Alert } from "./alert/Alert";

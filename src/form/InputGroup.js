@@ -2,7 +2,7 @@ import com from "@xso/com";
 
 import baseProps from "../utils/baseProps";
 
-const InputGroup = com(function InputGroup(props) {
+const Group = com(function Group(props) {
     const {
         size = null,
         _
@@ -36,6 +36,6 @@ const Text = com(function Text(props) {
     ]);
 });
 
-InputGroup.Text = Text;
+Group.Text = Text;
 
-export default InputGroup;
+export default Group;

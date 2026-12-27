@@ -2,6 +2,7 @@ import com from "@xso/com";
 
 import baseProps from "../utils/baseProps";
 import generateID from "../utils/generateID";
+import Group from "./InputGroup";
 
 const Input = com(function Input(props) {
     const {
@@ -138,5 +139,7 @@ const Input = com(function Input(props) {
         } };
     });
 });
+
+Input.Group = Group;
 
 export default Input;

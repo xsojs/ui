@@ -1,6 +1,6 @@
 import com from '@xso/com';
 import ExampleBlock from "../../../components/ExampleBlock/index.js";
-import {Field, Input, Label, Row, Col, InputGroup, Select, Checkbox, Radio, Button} from "@xso/ui";
+import {Field, Input, Label, Row, Col, Select, Checkbox, Radio, Button} from "@xso/ui";
 
 function FormLayoutPage() {
     this.view(() => [
@@ -163,8 +163,8 @@ function FormLayoutPage() {
             example: [
                 { [Row]: { class: 'gy-2 gx-3 align-items-center', _: [
                     { [Col]: { auto: true, _: { [Input]: { placeholder: 'Jane Doe', ariaLabel: 'Name' } } } },
-                    { [Col]: { auto: true, _: { [InputGroup]: { _: [
-                        { [InputGroup.Text]: { _: '@' } },
+                    { [Col]: { auto: true, _: { [Input.Group]: { _: [
+                        { [Input.Group.Text]: { _: '@' } },
                         { [Input]: { placeholder: 'Username', ariaLabel: 'Username' } },
                     ] } } } },
                     { [Col]: { auto: true, _: { [Select]: { _: [
@@ -180,14 +180,14 @@ function FormLayoutPage() {
             code: `
                 import com from "@xso/com";
 
-                import {Row, Col, Input, InputGroup, Select, Field, Checkbox} from "@xso/ui";
+                import {Row, Col, Input, Select, Field, Checkbox} from "@xso/ui";
 
                 function AutoSizingExample() {
                     this.view(() => [
                         { [Row]: { class: 'gy-2 gx-3 align-items-center', _: [
                             { [Col]: { auto: true, _: { [Input]: { placeholder: 'Jane Doe' } } } },
-                            { [Col]: { auto: true, _: { [InputGroup]: { _: [
-                                { [InputGroup.Text]: { _: '@' } },
+                            { [Col]: { auto: true, _: { [Input.Group]: { _: [
+                                { [Input.Group.Text]: { _: '@' } },
                                 { [Input]: { placeholder: 'Username' } },
                             ] } } } },
                         ] } },

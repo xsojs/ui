@@ -1,6 +1,6 @@
 import com from '@xso/com';
 import ExampleBlock from "../../../../components/ExampleBlock/index.js";
-import {Button, InputGroup, Input} from "@xso/ui";
+import {Button, Input} from "@xso/ui";
 
 function Toolbar() {
     this.view(() => [
@@ -47,7 +47,7 @@ function Toolbar() {
                 export default com(ToolbarExample);
             `
         } },
-        { p: { _: 'InputGroup components can be mixed with Button.Group in a toolbar. Use flex utilities such as justify-content-between for spacing.' } },
+        { p: { _: 'Input.Group components can be mixed with Button.Group in a toolbar. Use flex utilities such as justify-content-between for spacing.' } },
         { [ExampleBlock]: {
             example: [
                 { div: { class: 'd-flex gap-3 flex-column', _: [
@@ -58,8 +58,8 @@ function Toolbar() {
                             { [Button]: { mode: 'outline', theme: 'secondary', _: '3' } },
                             { [Button]: { mode: 'outline', theme: 'secondary', _: '4' } },
                         ] } },
-                        { [InputGroup]: { _: [
-                            { [InputGroup.Text]: { id: 'btnGroupAddon', _: '@' } },
+                        { [Input.Group]: { _: [
+                            { [Input.Group.Text]: { id: 'btnGroupAddon', _: '@' } },
                             { [Input]: { placeholder: 'Input group example', ariaLabel: 'Input group example', ariaDescribedBy: 'btnGroupAddon' } },
                         ] } },
                     ] } },
@@ -70,8 +70,8 @@ function Toolbar() {
                             { [Button]: { mode: 'outline', theme: 'secondary', _: '3' } },
                             { [Button]: { mode: 'outline', theme: 'secondary', _: '4' } },
                         ] } },
-                        { [InputGroup]: { _: [
-                            { [InputGroup.Text]: { id: 'btnGroupAddon2', _: '@' } },
+                        { [Input.Group]: { _: [
+                            { [Input.Group.Text]: { id: 'btnGroupAddon2', _: '@' } },
                             { [Input]: { placeholder: 'Input group example', ariaLabel: 'Input group example', ariaDescribedBy: 'btnGroupAddon2' } },
                         ] } },
                     ] } },
@@ -80,7 +80,7 @@ function Toolbar() {
             code: `
                 import com from "@xso/com";
 
-                import {Button, InputGroup, Input} from "@xso/ui";
+                import {Button, Input} from "@xso/ui";
 
                 function ToolbarInputGroupExample() {
                     this.view(() => [
@@ -89,8 +89,8 @@ function Toolbar() {
                                 { [Button]: { mode: 'outline', theme: 'secondary', _: '1' } },
                                 { [Button]: { mode: 'outline', theme: 'secondary', _: '2' } },
                             ] } },
-                            { [InputGroup]: { _: [
-                                { [InputGroup.Text]: { _: '@' } },
+                            { [Input.Group]: { _: [
+                                { [Input.Group.Text]: { _: '@' } },
                                 { [Input]: { placeholder: 'Input group example' } },
                             ] } },
                         ] } },
