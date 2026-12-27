@@ -203,6 +203,14 @@ function SideMenu() {
                     } }, // Nav.Item
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
+                            class: classNavLink,
+                            href: '/components/button-group',
+                            onClick: (e)=> { navLinkClick(e, '/components/button-group'); },
+                            _: 'Button group',
+                        } } // Nav.Link
+                    } }, // Nav.Item
+                    { [Nav.Item]: {
+                        _: { [Nav.Link]: {
                                 class: classNavLink,
                                 href: '/components/menu',
                                 onClick: (e)=> { navLinkClick(e, '/components/menu'); },

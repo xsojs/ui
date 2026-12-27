@@ -1,12 +1,12 @@
 import com from '@xso/com';
 import ExampleBlock from "../../../../components/ExampleBlock/index.js";
-import {Button, ButtonGroup, Menu} from "@xso/ui";
+import {Button, Menu} from "@xso/ui";
 import {anchorItems} from "../helpers.js";
 
 function Examples() {
     this.view(() => [
         { h3: { _: 'Examples' } },
-        { p: { _: 'Use Button for menu toggles. When using an anchor as the toggle, set role to button and bind the same toggle props. Use ButtonGroup with menuToggleSplit for split menus.' } },
+        { p: { _: 'Use Button for menu toggles. When using an anchor as the toggle, set role to button and bind the same toggle props. Use Button.Group with menuToggleSplit for split menus.' } },
         { [ExampleBlock]: {
             example: [
                 { [Button]: {
@@ -54,7 +54,7 @@ function Examples() {
         { p: { _: 'Split menus place the menu toggle in a secondary button next to the primary action.' } },
         { [ExampleBlock]: {
             example: [
-                { [ButtonGroup]: { _: [
+                { [Button.Group]: { _: [
                     { [Button]: {
                         mode: 'solid',
                         theme: 'secondary',
@@ -87,11 +87,11 @@ function Examples() {
             code: `
                 import com from "@xso/com";
 
-                import {Button, ButtonGroup, Menu} from "@xso/ui";
+                import {Button, Menu} from "@xso/ui";
 
                 function SplitMenuExample() {
                     this.view(() => [
-                        { [ButtonGroup]: { _: [
+                        { [Button.Group]: { _: [
                             { [Button]: { mode: 'solid', theme: 'secondary', _: 'Split' } },
                             { [Button]: {
                                 mode: 'solid',

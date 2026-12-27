@@ -1,8 +1,10 @@
 import com from "@xso/com";
 
+import Group from "./Group";
+import Toolbar from "./Toolbar";
 import baseProps from "../utils/baseProps";
 
-function Button(props) {
+const Button = com(function Button(props) {
     const {
         tag = 'button',
         type = 'button',
@@ -25,6 +27,7 @@ function Button(props) {
         ariaLabel,
         ariaPressed,
         ariaExpanded,
+        ariaCurrent,
         _
     } = props;
     let cssClass = 'btn';
@@ -77,6 +80,9 @@ function Button(props) {
     }
     if (ariaPressed !== undefined && ariaPressed !== null) {
         extraProps['aria-pressed'] = ariaPressed === true ? 'true' : ariaPressed === false ? 'false' : String(ariaPressed);
+    }
+    if (ariaCurrent !== undefined && ariaCurrent !== null) {
+        extraProps['aria-current'] = ariaCurrent === true ? 'page' : ariaCurrent === false ? 'false' : String(ariaCurrent);
     }
     const disabledProps = {};
     if (disabled === true) {
@@ -154,6 +160,9 @@ function Button(props) {
             } }
         ];
     });
-}
+});
 
-export default com(Button);
+Button.Group = Group;
+Button.Toolbar = Toolbar;
+
+export default Button;

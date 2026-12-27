@@ -32,6 +32,7 @@ import Alert from "./pages/components/Alert";
 import Badge from "./pages/components/Badge";
 import Breadcrumb from "./pages/components/Breadcrumb";
 import Button from "./pages/components/Button";
+import ButtonGroup from "./pages/components/ButtonGroup";
 import Menu from "./pages/components/Menu";
 
 function App() {
@@ -136,6 +137,10 @@ function App() {
                         { [Route]: {
                             path: '/components/button',
                             component: Button
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components/button-group',
+                            component: ButtonGroup
                         } }, // Route
                         { [Route]: {
                             path: '/components/menu',

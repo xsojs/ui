@@ -1,6 +1,6 @@
 import com from '@xso/com';
 import ExampleBlock from "../../../../components/ExampleBlock/index.js";
-import {Button, ButtonGroup, Menu} from "@xso/ui";
+import {Button, Menu} from "@xso/ui";
 import {anchorItems} from "../helpers.js";
 
 const autoCloseValues = [
@@ -36,7 +36,7 @@ function MenuOptions() {
                         } },
                         { [Menu]: { _: anchorItems() } },
                     ] } },
-                    { [ButtonGroup]: { _: [
+                    { [Button.Group]: { _: [
                         { [Button]: { mode: 'solid', theme: 'secondary', _: 'Reference' } },
                         { [Button]: {
                             mode: 'solid',
@@ -93,7 +93,7 @@ function MenuOptions() {
         { [ExampleBlock]: {
             example: [
                 { div: { class: 'd-flex flex-wrap gap-2', _: autoCloseValues.map(({ value, label }) => (
-                    { [ButtonGroup]: { _: [
+                    { [Button.Group]: { _: [
                         { [Button]: {
                             mode: 'solid',
                             theme: 'secondary',

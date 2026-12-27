@@ -6,6 +6,7 @@ function Toolbar(props) {
     const {
         role = 'toolbar',
         ariaLabel = null,
+        ariaLabelledBy = null,
         _
     } = props;
     let cssClass = 'btn-toolbar';
@@ -14,6 +15,9 @@ function Toolbar(props) {
     };
     if (ariaLabel) {
         extraProps['aria-label'] = ariaLabel;
+    }
+    if (ariaLabelledBy) {
+        extraProps['aria-labelledby'] = ariaLabelledBy;
     }
     this.view(()=> {
         return [

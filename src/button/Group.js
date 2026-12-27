@@ -9,6 +9,7 @@ function Group(props) {
         divider = false,
         vertical = false,
         ariaLabel = null,
+        ariaLabelledBy = null,
         _
     } = props;
     let cssClass = 'btn-group';
@@ -16,7 +17,7 @@ function Group(props) {
         cssClass = 'btn-group-vertical';
     }
     if (divider) {
-        cssClass = 'btn-group-divider';
+        cssClass += ' btn-group-divider';
     }
     if (size) {
         if (size === 'lg') {
@@ -32,6 +33,9 @@ function Group(props) {
     };
     if (ariaLabel) {
         extraProps['aria-label'] = ariaLabel;
+    }
+    if (ariaLabelledBy) {
+        extraProps['aria-labelledby'] = ariaLabelledBy;
     }
     this.view(()=> {
         return [
