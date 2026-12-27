@@ -1,5 +1,5 @@
 import com from "@xso/com";
-
+import { Range as BootstrapRange } from "bootstrap";
 import Input from "./Input";
 
 const Range = com(function Range(props) {
@@ -31,11 +31,18 @@ const Range = com(function Range(props) {
         type: 'range',
         class: inputClass,
     } };
+    const ref = this.ref();
+    this.changes([ref], () => {
+        new BootstrapRange(ref.current, {
+            bubble: true,
+            formatter: value => `${value}%`
+        })
+    });
     this.view(()=> [
-        { div: {
+        ref.set({ div: {
             ...wrapperProps,
             _: input,
-        } }
+        } })
     ]);
 });
 
