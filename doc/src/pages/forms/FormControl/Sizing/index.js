@@ -1,56 +1,50 @@
 import com from '@xso/com';
 import ExampleBlock from "../../../../components/ExampleBlock/index.js";
-import {Label, Input} from "@xso/ui";
+import {Field, Input} from "@xso/ui";
 
 function Sizing() {
     this.view(() => [
         { h3: { _: 'Sizing' } },
-        { p: { _: 'Set heights using classes like .form-control-lg and .form-control-sm.' } },
+        { p: { _: 'Set size to sm or lg on Input and Select to apply form-control-sm or form-control-lg.' } },
         { [ExampleBlock]: {
             example: [
-                { [Input]: {
-                    size: 'lg',
-                    placeholder: '.form-control-lg',
-                    ariaLabel: '.form-control-lg example',
+                { [Field]: {
+                    label: 'Small input',
+                    input: { [Input]: { size: 'sm', placeholder: 'Small input' } },
                 } },
-                { [Input]: {
-                    placeholder: 'Default input',
-                    ariaLabel: 'default input example',
-                    style: { marginTop: '.5rem'},
+                { [Field]: {
+                    label: 'Default input',
+                    input: { [Input]: { placeholder: 'Default input' } },
                 } },
-                { [Input]: {
-                    size: 'sm',
-                    placeholder: '.form-control-sm',
-                    ariaLabel: '.form-control-sm example',
-                    style: { marginTop: '.5rem'},
+                { [Field]: {
+                    label: 'Large input',
+                    input: { [Input]: { size: 'lg', placeholder: 'Large input' } },
                 } },
             ],
             code: `
-            import com from "@xso/com";
-            
-            import {Input} from "@xso/ui";
-            
-            function SizingExample() { 
-                this.view(() => [
-                    { [Input]: {
-                        size: 'lg',
-                        placeholder: '.form-control-lg',
-                        ariaLabel: '.form-control-lg example',
-                    } },
-                    { [Input]: {
-                        placeholder: 'Default input',
-                        ariaLabel: 'default input example',
-                    } },
-                    { [Input]: {
-                        size: 'sm',
-                        placeholder: '.form-control-sm',
-                        ariaLabel: '.form-control-sm example',
-                    } },
-                ]);
-            }
-            
-            export default com(SizingExample);
-        `
+                import com from "@xso/com";
+
+                import {Field, Input} from "@xso/ui";
+
+                function SizingExample() {
+                    this.view(() => [
+                        { [Field]: {
+                            label: 'Small input',
+                            input: { [Input]: { size: 'sm', placeholder: 'Small input' } },
+                        } },
+                        { [Field]: {
+                            label: 'Default input',
+                            input: { [Input]: { placeholder: 'Default input' } },
+                        } },
+                        { [Field]: {
+                            label: 'Large input',
+                            input: { [Input]: { size: 'lg', placeholder: 'Large input' } },
+                        } },
+                    ]);
+                }
+
+                export default com(SizingExample);
+            `
         } },
     ]);
 }

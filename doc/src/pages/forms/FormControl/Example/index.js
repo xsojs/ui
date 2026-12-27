@@ -1,72 +1,98 @@
 import com from '@xso/com';
 import ExampleBlock from "../../../../components/ExampleBlock/index.js";
-import {Label, Input} from "@xso/ui";
+import {Field, Input} from "@xso/ui";
 
 function Example() {
     this.view(() => [
         { h3: { _: 'Example' } },
-        { p: { _: 'Form controls are styled with a mix of Sass and CSS variables, allowing them to adapt to color modes and support any customization method.' } },
+        { p: { _: 'Use Field to pair a Label, Input, and optional Text. Input renders .form-control by default.' } },
         { [ExampleBlock]: {
             example: [
-                { div: {
-                    class: 'mb-3',
-                    _: [
-                        { [Input]: {
-                            label: 'Email address',
-                            placeholder: 'name@example.com'
-                        } },
-                    ],
-                } },
-                { div: {
-                    class: 'mb-3',
-                    _: [
-                        { [Label]: {
-                            for: 'exampleFormControlTextarea1',
-                            _: 'Example textarea'
-                        } },
-                        { [Input]: {
-                            type: 'textarea',
-                            row: 3,
-                            id: 'exampleFormControlTextarea1'
-                        } },
-                    ],
+                { [Field]: {
+                    label: 'Email address',
+                    input: { [Input]: { type: 'email', placeholder: 'name@example.com' } },
                 } },
             ],
             code: `
-            import com from "@xso/com";
-            
-            import {Label, Input} from "@xso/ui";
-            
-            function FormControlsExample() { 
-                this.view(() => [
-                    { div: {
-                        class: 'mb-3',
-                        _: [
-                            { [Input]: {
-                                label: 'Email address',
-                                placeholder: 'name@example.com'
+                import com from "@xso/com";
+
+                import {Field, Input} from "@xso/ui";
+
+                function FormControlExample() {
+                    this.view(() => [
+                        { [Field]: {
+                            label: 'Email address',
+                            input: { [Input]: {
+                                type: 'email',
+                                placeholder: 'name@example.com',
                             } },
-                        ],
-                    } },
-                    { div: {
-                        class: 'mb-3',
-                        _: [
-                            { [Label]: {
-                                for: 'exampleFormControlTextarea1',
-                                _: 'Example textarea'
-                            } },
-                            { [Input]: {
-                                type: 'textarea',
-                                row: 3,
-                                id: 'exampleFormControlTextarea1'
-                            } },
-                        ],
-                    } },
-                ]);
-            }
-            
-            export default com(FormControlsExample);
-        `
+                        } },
+                    ]);
+                }
+
+                export default com(FormControlExample);
+            `
+        } },
+        { p: { _: 'Use Field with text to add helper content and link it with aria-describedby.' } },
+        { [ExampleBlock]: {
+            example: [
+                { [Field]: {
+                    label: 'Email address',
+                    input: { [Input]: { type: 'email', placeholder: 'name@example.com' } },
+                    text: 'We’ll never share your email with anyone else.',
+                } },
+            ],
+            code: `
+                import com from "@xso/com";
+
+                import {Field, Input} from "@xso/ui";
+
+                function FormFieldExample() {
+                    this.view(() => [
+                        { [Field]: {
+                            label: 'Email address',
+                            input: { [Input]: { type: 'email', placeholder: 'name@example.com' } },
+                            text: 'We’ll never share your email with anyone else.',
+                        } },
+                    ]);
+                }
+
+                export default com(FormFieldExample);
+            `
+        } },
+        { h4: { _: 'Textarea' } },
+        { p: { _: 'Use Input with type textarea. Set rows to change the height.' } },
+        { [ExampleBlock]: {
+            example: [
+                { [Field]: {
+                    label: 'Example textarea',
+                    input: { [Input]: { type: 'textarea' } },
+                } },
+                { [Field]: {
+                    label: 'Taller textarea',
+                    input: { [Input]: { type: 'textarea', rows: 4 } },
+                } },
+            ],
+            code: `
+                import com from "@xso/com";
+
+                import {Field, Input} from "@xso/ui";
+
+                function TextareaExample() {
+                    this.view(() => [
+                        { [Field]: {
+                            label: 'Example textarea',
+                            input: { [Input]: { type: 'textarea' } },
+                        } },
+                        { [Field]: {
+                            label: 'Taller textarea',
+                            input: { [Input]: { type: 'textarea', rows: 4 } },
+                        } },
+                    ]);
+                }
+
+                export default com(TextareaExample);
+            `
         } },
     ]);
 }
