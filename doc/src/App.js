@@ -37,6 +37,7 @@ import Button from "./pages/components/Button";
 import ButtonGroup from "./pages/components/ButtonGroup";
 import Card from "./pages/components/Card";
 import Carousel from "./pages/components/Carousel";
+import Chips from "./pages/components/Chips";
 import Menu from "./pages/components/Menu";
 
 function App() {
@@ -161,6 +162,10 @@ function App() {
                         { [Route]: {
                             path: '/components/carousel',
                             component: Carousel
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components/chips',
+                            component: Chips
                         } }, // Route
                         { [Route]: {
                             path: '/components/menu',

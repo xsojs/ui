@@ -39,6 +39,8 @@ export { default as Accordion } from "./accordion/Accordion";
 export { default as Avatar } from "./avatar/Avatar";
 
 export { default as Badge } from "./badge/Badge";
+export { default as Chips } from "./chips/Chips";
+export { default as Chip } from "./chips/Chips";
 
 export { default as Breadcrumb } from "./breadcrumb/Breadcrumb";
 
