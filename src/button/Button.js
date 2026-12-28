@@ -2,6 +2,7 @@ import com from "@xso/com";
 
 import Group from "./Group";
 import Toolbar from "./Toolbar";
+import Close from "./Close";
 import baseProps from "../utils/baseProps";
 
 const Button = com(function Button(props) {
@@ -180,5 +181,6 @@ const Button = com(function Button(props) {
 
 Button.Group = Group;
 Button.Toolbar = Toolbar;
+Button.Close = Close;
 
 export default Button;
