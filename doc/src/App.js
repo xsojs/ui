@@ -30,6 +30,7 @@ import FormValidation from "./pages/forms/FormValidation";
 // COMPONENTS
 import Accordion from "./pages/components/Accordion";
 import Alert from "./pages/components/Alert";
+import Avatar from "./pages/components/Avatar";
 import Badge from "./pages/components/Badge";
 import Breadcrumb from "./pages/components/Breadcrumb";
 import Button from "./pages/components/Button";
@@ -130,6 +131,10 @@ function App() {
                         { [Route]: {
                             path: '/components/alert',
                             component: Alert
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components/avatar',
+                            component: Avatar
                         } }, // Route
                         { [Route]: {
                             path: '/components/badge',

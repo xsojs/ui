@@ -36,6 +36,7 @@ export { default as Validity } from "./form/Validity";
 
 export { default as Alert } from "./alert/Alert";
 export { default as Accordion } from "./accordion/Accordion";
+export { default as Avatar } from "./avatar/Avatar";
 
 export { default as Badge } from "./badge/Badge";
 

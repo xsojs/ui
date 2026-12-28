@@ -188,6 +188,14 @@ function SideMenu() {
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
+                            href: '/components/avatar',
+                            onClick: (e)=> { navLinkClick(e, '/components/avatar'); },
+                            _: 'Avatar',
+                        } } // Nav.Link
+                    } }, // Nav.Item
+                    { [Nav.Item]: {
+                        _: { [Nav.Link]: {
+                            class: classNavLink,
                             href: '/components/badge',
                             onClick: (e)=> { navLinkClick(e, '/components/badge'); },
                             _: 'Badge',
