@@ -51,7 +51,7 @@ export { default as Dialog } from "./dialog/Dialog";
 export { default as Drawer } from "./drawer/Drawer";
 export { default as ListGroup } from "./list-group/ListGroup";
 
-export { default as Navbar } from "./nav/Bar";
+export { default as Navbar } from "./navbar/Navbar";
 export { default as Nav } from "./nav/Nav";
 
 export { default as Menu } from "./menu/Menu";

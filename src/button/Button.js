@@ -35,6 +35,7 @@ const Button = com(function Button(props) {
         styled = false,
         icon = false,
         ariaLabel,
+        ariaControls,
         ariaPressed,
         ariaExpanded,
         ariaCurrent,
@@ -90,6 +91,9 @@ const Button = com(function Button(props) {
     }
     if (ariaLabel) {
         extraProps['aria-label'] = ariaLabel;
+    }
+    if (ariaControls) {
+        extraProps['aria-controls'] = ariaControls;
     }
     if (ariaPressed !== undefined && ariaPressed !== null) {
         extraProps['aria-pressed'] = ariaPressed === true ? 'true' : ariaPressed === false ? 'false' : String(ariaPressed);
