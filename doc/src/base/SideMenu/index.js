@@ -172,6 +172,14 @@ function SideMenu() {
                     { [Nav.Item]: {
                         _: { [Nav.Link]: {
                             class: classNavLink,
+                            href: '/components/accordion',
+                            onClick: (e)=> { navLinkClick(e, '/components/accordion'); },
+                            _: 'Accordion',
+                        } } // Nav.Link
+                    } }, // Nav.Item
+                    { [Nav.Item]: {
+                        _: { [Nav.Link]: {
+                            class: classNavLink,
                             href: '/components/alert',
                             onClick: (e)=> { navLinkClick(e, '/components/alert'); },
                             _: 'Alert',

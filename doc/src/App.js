@@ -28,6 +28,7 @@ import FormLayout from "./pages/forms/FormLayout";
 import FormValidation from "./pages/forms/FormValidation";
 
 // COMPONENTS
+import Accordion from "./pages/components/Accordion";
 import Alert from "./pages/components/Alert";
 import Badge from "./pages/components/Badge";
 import Breadcrumb from "./pages/components/Breadcrumb";
@@ -122,6 +123,10 @@ function App() {
                         /**
                          * COMPONENTS
                          */
+                        { [Route]: {
+                            path: '/components/accordion',
+                            component: Accordion
+                        } }, // Route
                         { [Route]: {
                             path: '/components/alert',
                             component: Alert
