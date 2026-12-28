@@ -3,17 +3,97 @@ import vars from "../../styles/vars.js";
 const style = {
     container: {
         position: "fixed",
-        overflow: "auto",
         top: vars.header.height,
-        borderRight: "2px solid #0E1116",
-        ...vars.aside,
+        left: "0",
+        width: vars.aside.width,
         height: `calc(100vh - ${vars.header.height})`,
+        overflowY: "auto",
+        padding: "1rem 0.75rem 1.5rem",
+        background: "linear-gradient(180deg, #13171D 0%, #0E1116 100%)",
+        borderRight: "1px solid rgba(174, 254, 208, 0.14)",
+        boxShadow: "4px 0 18px rgba(0, 0, 0, 0.25)",
+        scrollbarWidth: "thin",
+        scrollbarColor: "rgba(25, 209, 181, 0.35) transparent",
+        textAlign: "left",
     },
     nav: {
         "> li": {
             width: "100%",
-        }
-    }
-}
+            display: "flex",
+            justifyContent: "flex-start",
+        },
+    },
+    category: {
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "flex-start",
+        gap: "0.55rem",
+        margin: "1.2rem 0 0.45rem",
+        padding: "0 0.55rem",
+        color: "#8FA3B0",
+        fontSize: "0.7rem",
+        fontWeight: "700",
+        letterSpacing: "0.12em",
+        textTransform: "uppercase",
+        textAlign: "left",
+    },
+    categoryIcon: {
+        width: "1rem",
+        height: "1rem",
+        flexShrink: "0",
+        color: vars.tertiary,
+        opacity: "0.9",
+    },
+    categoryLabel: {
+        lineHeight: "1",
+    },
+    link: {
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "flex-start",
+        gap: "0.6rem",
+        width: "100%",
+        padding: "0.45rem 0.65rem",
+        color: "#C6D3D8",
+        fontSize: "0.875rem",
+        fontWeight: "400",
+        lineHeight: "1.35",
+        textAlign: "left",
+        textDecoration: "none",
+        border: "1px solid transparent",
+        borderRadius: "0.45rem",
+        transition: "background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease",
+        ":hover": {
+            color: vars.secondary,
+            backgroundColor: "rgba(25, 209, 181, 0.08)",
+            borderColor: "rgba(25, 209, 181, 0.18)",
+        },
+        ".active": {
+            color: vars.secondary,
+            backgroundColor: "rgba(25, 209, 181, 0.13)",
+            borderColor: "rgba(25, 209, 181, 0.35)",
+            fontWeight: "500",
+        },
+    },
+    linkBullet: {
+        width: "0.38rem",
+        height: "0.38rem",
+        flexShrink: "0",
+        borderRadius: "50%",
+        backgroundColor: "#40515C",
+        transition: "background-color 0.15s ease, box-shadow 0.15s ease",
+    },
+    linkBulletActive: {
+        backgroundColor: vars.tertiary,
+        boxShadow: "0 0 6px rgba(25, 209, 181, 0.55)",
+    },
+    linkLabel: {
+        display: "block",
+        textAlign: "left",
+        overflow: "hidden",
+        textOverflow: "ellipsis",
+        whiteSpace: "nowrap",
+    },
+};
 
 export default style;
