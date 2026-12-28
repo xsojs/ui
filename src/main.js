@@ -43,6 +43,7 @@ export { default as Badge } from "./badge/Badge";
 export { default as Breadcrumb } from "./breadcrumb/Breadcrumb";
 
 export { default as Button } from "./button/Button";
+export { default as Card } from "./card/Card";
 
 export { default as Navbar } from "./nav/Bar";
 export { default as Nav } from "./nav/Nav";
