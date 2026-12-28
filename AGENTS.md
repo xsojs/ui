@@ -20,3 +20,24 @@ Explanations need to be shorter, clearer, and focused on how to use the XSO/ui c
 Create or update the existing components to support all Bootstrap features in the XSO style, but don't erase any extra features built into the XSO UI.
 
 Be careful, this is not a React framework! It is an XSO framework! So, to return the component content, the `this.view(() => ...)` is used.
+
+Be aware that the Bootstrap component page has `Requires JS`, so the component requires a JavaScript implementation adapted to the reference and changes of the XSO:
+
+```js
+import com from "@xso/com";
+import {Component as ComponentBootstrap} from "bootstrap";
+
+const Component = com(function Component() {
+  const ref = this.ref();
+  this.changes([ref], () => {
+    new ComponentBootstrap(ref.current, {});
+  });
+  this.view(()=> [
+    ref.set({ div: {
+      _: "...",
+    } })
+  ]);
+});
+
+export default Component;
+```
