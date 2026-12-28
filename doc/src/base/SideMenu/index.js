@@ -78,6 +78,7 @@ const categories = [
             { label: 'Drawer', href: '/components/drawer' },
             { label: 'List group', href: '/components/list-group' },
             { label: 'Menu', href: '/components/menu' },
+            { label: 'Nav', href: '/components/nav' },
         ],
     },
 ];

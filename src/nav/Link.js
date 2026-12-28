@@ -4,48 +4,91 @@ import baseProps from "../utils/baseProps";
 
 function Link(props) {
     const {
+        tag = 'a',
+        type = 'button',
         role,
         href,
         active = false,
         disabled = false,
         menuToggle = false,
+        toggle = null,
+        target = null,
         ariaCurrent,
         ariaExpanded,
+        ariaHasPopup,
+        ariaControls,
+        ariaSelected,
+        ariaLabel,
         _
     } = props;
+    const tagName = tag || 'a';
     let cssClass = 'nav-link';
     if (active) {
         cssClass += ' active';
     }
-    if (disabled) {
-        cssClass += ' disabled';
-    }
-    const extraProps = { };
+    const extraProps = {};
     if (role) {
         extraProps.role = role;
     }
-    if (ariaCurrent) {
-        extraProps['aria-current'] = ariaCurrent;
+    if (ariaLabel) {
+        extraProps['aria-label'] = ariaLabel;
+    }
+    if (ariaCurrent !== undefined && ariaCurrent !== null && ariaCurrent !== false) {
+        extraProps['aria-current'] = ariaCurrent === true ? 'page' : String(ariaCurrent);
     }
     if (ariaExpanded === true) {
         extraProps['aria-expanded'] = 'true';
-    }
-    if (ariaExpanded === false) {
+    } else if (ariaExpanded === false) {
         extraProps['aria-expanded'] = 'false';
     }
-    if (menuToggle === true) {
-        extraProps['data-bs-toggle'] = 'menu';
-        if (ariaExpanded !== true && ariaExpanded !== false) {
-            extraProps['aria-expanded'] = 'false';
+    if (ariaHasPopup !== undefined && ariaHasPopup !== null) {
+        extraProps['aria-haspopup'] = ariaHasPopup === true ? 'true' : ariaHasPopup === false ? 'false' : String(ariaHasPopup);
+    }
+    if (ariaControls) {
+        extraProps['aria-controls'] = ariaControls;
+    }
+    if (ariaSelected !== undefined && ariaSelected !== null) {
+        extraProps['aria-selected'] = ariaSelected === true ? 'true' : ariaSelected === false ? 'false' : String(ariaSelected);
+    }
+    const toggleValue = toggle || (menuToggle === true ? 'menu' : null);
+    if (toggleValue) {
+        extraProps['data-bs-toggle'] = toggleValue;
+    }
+    if (target) {
+        extraProps['data-bs-target'] = target;
+    }
+    if (menuToggle === true && ariaExpanded !== true && ariaExpanded !== false) {
+        extraProps['aria-expanded'] = 'false';
+    }
+    const disabledProps = {};
+    if (tagName === 'button') {
+        extraProps.type = type;
+        if (disabled) {
+            disabledProps.disabled = true;
+        }
+    } else if (tagName === 'a') {
+        if (href) {
+            extraProps.href = href;
+        }
+        if (disabled) {
+            cssClass += ' disabled';
+            extraProps['aria-disabled'] = 'true';
+            extraProps.tabindex = -1;
+        }
+    } else {
+        if (href) {
+            extraProps.href = href;
+        }
+        if (disabled) {
+            cssClass += ' disabled';
+            extraProps['aria-disabled'] = 'true';
         }
     }
-    if (href) {
-        extraProps['href'] = href;
-    }
     this.view(()=> [
-        { a: {
+        { [tagName]: {
             ...extraProps,
             ...baseProps(props, { class: cssClass }),
+            ...disabledProps,
             _
         } }
     ]);

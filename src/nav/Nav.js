@@ -4,9 +4,22 @@ import baseProps from "../utils/baseProps";
 
 import Item from "./Item";
 import Link from "./Link";
+import Button from "./Button";
 
 const Nav = com(function Nav(props) {
-    const { bar, tabs, pills, underline, fill, justified, scroll, _ } = props;
+    const {
+        tag = 'ul',
+        bar = false,
+        tabs = false,
+        pills = false,
+        underline = false,
+        fill = false,
+        justified = false,
+        vertical = false,
+        scroll = false,
+        _
+    } = props;
+    const tagName = tag || 'ul';
     let cssClass = bar ? 'navbar-nav' : 'nav';
     if (tabs) {
         cssClass += ' nav-tabs';
@@ -23,11 +36,17 @@ const Nav = com(function Nav(props) {
     if (justified) {
         cssClass += ' nav-justified';
     }
+    if (vertical) {
+        cssClass += ' flex-column';
+        if (pills) {
+            cssClass += ' nav-pills-vertical';
+        }
+    }
     if (bar && scroll) {
         cssClass += ' navbar-nav-scroll';
     }
     this.view(()=> [
-        { ul: {
+        { [tagName]: {
             ...baseProps(props, { class: cssClass }),
             _
         } }
@@ -36,5 +55,6 @@ const Nav = com(function Nav(props) {
 
 Nav.Item = Item;
 Nav.Link = Link;
+Nav.Button = Button;
 
 export default Nav;

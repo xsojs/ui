@@ -43,6 +43,7 @@ import Dialog from "./pages/components/Dialog";
 import Drawer from "./pages/components/Drawer";
 import ListGroup from "./pages/components/ListGroup";
 import Menu from "./pages/components/Menu";
+import Nav from "./pages/components/Nav";
 
 function App() {
     this.view(() => [
@@ -190,6 +191,10 @@ function App() {
                         { [Route]: {
                             path: '/components/menu',
                             component: Menu
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components/nav',
+                            component: Nav
                         } }, // Route
                     ]
                 } }, // Router
