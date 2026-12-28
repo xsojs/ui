@@ -13,7 +13,7 @@ function Css() {
             { li: { _: 'Tab panes: --bs-tab-pane-transition-property, --bs-tab-pane-transition-duration, and --bs-tab-pane-transition-timing.' } },
         ] } },
         { h4: { _: 'Modifiers' } },
-        { p: { _: 'Nav maps props to .nav-tabs, .nav-pills, .nav-pills-vertical, .nav-underline, .nav-fill, .nav-justified, and .flex-column. Set bar for .navbar-nav and scroll for .navbar-nav-scroll. Nav.Link and Nav.Button map to .nav-link with .active and .disabled states.' } },
+        { p: { _: 'Nav maps props to .nav-tabs, .nav-pills, .nav-pills-vertical, .nav-underline, .nav-fill, .nav-justified, and .flex-column. Set bar for .navbar-nav alongside .nav and scroll for .navbar-nav-scroll. Nav.Link and Nav.Button map to .nav-link with .active and .disabled states. Nav.Item keep adds .nav-overflow-keep and overflow adds .nav-overflow-item for Nav.Overflow.' } },
     ]);
 }
 

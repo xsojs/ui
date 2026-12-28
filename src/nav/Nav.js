@@ -5,6 +5,7 @@ import baseProps from "../utils/baseProps";
 import Item from "./Item";
 import Link from "./Link";
 import Button from "./Button";
+import Overflow from "./Overflow";
 
 const Nav = com(function Nav(props) {
     const {
@@ -20,7 +21,10 @@ const Nav = com(function Nav(props) {
         _
     } = props;
     const tagName = tag || 'ul';
-    let cssClass = bar ? 'navbar-nav' : 'nav';
+    let cssClass = 'nav';
+    if (bar) {
+        cssClass += ' navbar-nav';
+    }
     if (tabs) {
         cssClass += ' nav-tabs';
     }
@@ -56,5 +60,6 @@ const Nav = com(function Nav(props) {
 Nav.Item = Item;
 Nav.Link = Link;
 Nav.Button = Button;
+Nav.Overflow = Overflow;
 
 export default Nav;

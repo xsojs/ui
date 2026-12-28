@@ -44,6 +44,7 @@ import Drawer from "./pages/components/Drawer";
 import ListGroup from "./pages/components/ListGroup";
 import Menu from "./pages/components/Menu";
 import Nav from "./pages/components/Nav";
+import NavOverflowPage from "./pages/components/NavOverflow";
 
 function App() {
     this.view(() => [
@@ -195,6 +196,10 @@ function App() {
                         { [Route]: {
                             path: '/components/nav',
                             component: Nav
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components/nav-overflow',
+                            component: NavOverflowPage
                         } }, // Route
                     ]
                 } }, // Router

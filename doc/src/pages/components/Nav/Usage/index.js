@@ -3,7 +3,7 @@ import {Table} from "@xso/ui";
 
 const navProps = [
     { name: 'tag', type: 'string', default: "'ul'", description: 'Element used for the nav. Use "nav" with direct links or buttons, or "ol" when order matters.' },
-    { name: 'bar', type: 'boolean', default: 'false', description: 'Renders .navbar-nav instead of .nav for use inside Navbar.' },
+    { name: 'bar', type: 'boolean', default: 'false', description: 'Adds .navbar-nav alongside .nav for use inside Navbar.' },
     { name: 'tabs', type: 'boolean', default: 'false', description: 'Adds .nav-tabs for a tabbed interface style.' },
     { name: 'pills', type: 'boolean', default: 'false', description: 'Adds .nav-pills for a themed pill style.' },
     { name: 'underline', type: 'boolean', default: 'false', description: 'Adds .nav-underline for an underlined active indicator.' },
@@ -15,6 +15,8 @@ const navProps = [
 
 const itemProps = [
     { name: 'tag', type: 'string', default: "'li'", description: 'Element used for the nav item.' },
+    { name: 'keep', type: 'boolean', default: 'false', description: 'Adds .nav-overflow-keep to prevent the item from collapsing in Nav.Overflow.' },
+    { name: 'overflow', type: 'boolean', default: 'false', description: 'Adds .nav-overflow-item for a custom overflow toggle item.' },
 ];
 
 const linkProps = [
@@ -69,7 +71,7 @@ function Usage() {
             description,
         ])),
         { h4: { _: 'JavaScript behavior' } },
-        { p: { _: 'Nav styling requires no JavaScript. For interactive tabs, set toggle: "tab" and target on each Nav.Link or Nav.Button and use the Bootstrap Tab plugin with matching tab panes. For drop-down navigation, set menuToggle: true and pair the trigger with Menu.' } },
+        { p: { _: 'Nav styling requires no JavaScript. For interactive tabs, set toggle: "tab" and target on each Nav.Link or Nav.Button and use the Bootstrap Tab plugin with matching tab panes. For drop-down navigation, set menuToggle: true and pair the trigger with Menu. To automatically collapse overflowing items, wrap Nav in Nav.Overflow; see the Nav overflow page.' } },
     ]);
 }
 

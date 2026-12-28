@@ -29,6 +29,8 @@ const Button = com(function Button(props) {
         pauseLabel,
         playLabel,
         menuToggleSplit = false,
+        navLink = false,
+        navOverflowToggle = false,
         active = false,
         styled = false,
         icon = false,
@@ -38,17 +40,17 @@ const Button = com(function Button(props) {
         ariaCurrent,
         _
     } = props;
-    let cssClass = 'btn';
+    let cssClass = navLink ? 'nav-link' : 'btn';
     if (mode) {
         if (mode === 'link') {
-            cssClass = 'btn btn-link';
+            cssClass = navLink ? 'nav-link' : 'btn btn-link';
         } else if (mode === 'base') {
-            cssClass = 'btn';
-        } else {
+            cssClass = navLink ? 'nav-link' : 'btn';
+        } else if (!navLink) {
             cssClass = `btn-${mode}`;
         }
     } else if (icon) {
-        cssClass = 'btn-icon';
+        cssClass = navLink ? 'nav-link btn-icon' : 'btn-icon';
     }
     if (styled) {
         cssClass += ' btn-styled';
@@ -77,6 +79,9 @@ const Button = com(function Button(props) {
     if (menuToggleSplit) {
         cssClass += ' menu-toggle-split';
     }
+    if (navOverflowToggle) {
+        cssClass += ' nav-overflow-toggle';
+    }
     const extraProps = {};
     if (role !== null && role !== undefined) {
         extraProps.role = role;
@@ -104,8 +109,8 @@ const Button = com(function Button(props) {
             disabledProps.disabled = true;
         }
     }
-    if (toggle) {
-        extraProps['data-bs-toggle'] = toggle;
+    if (toggle || navOverflowToggle) {
+        extraProps['data-bs-toggle'] = toggle || (navOverflowToggle ? 'menu' : null);
     }
     if (target) {
         extraProps['data-bs-target'] = target;
@@ -147,6 +152,9 @@ const Button = com(function Button(props) {
         extraProps['aria-expanded'] = 'true';
     }
     if (ariaExpanded === false) {
+        extraProps['aria-expanded'] = 'false';
+    }
+    if (navOverflowToggle && ariaExpanded !== true && ariaExpanded !== false) {
         extraProps['aria-expanded'] = 'false';
     }
     this.view(()=> {
