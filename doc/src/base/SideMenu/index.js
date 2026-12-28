@@ -71,6 +71,7 @@ const categories = [
             { label: 'Button', href: '/components/button' },
             { label: 'Button group', href: '/components/button-group' },
             { label: 'Card', href: '/components/card' },
+            { label: 'Carousel', href: '/components/carousel' },
             { label: 'Menu', href: '/components/menu' },
         ],
     },

@@ -20,6 +20,10 @@ const Button = com(function Button(props) {
         offset,
         reference,
         autoClose,
+        slide,
+        slideTo,
+        pauseLabel,
+        playLabel,
         menuToggleSplit = false,
         active = false,
         styled = false,
@@ -113,6 +117,18 @@ const Button = com(function Button(props) {
     }
     if (autoClose !== undefined && autoClose !== null) {
         extraProps['data-bs-auto-close'] = autoClose === true ? 'true' : autoClose === false ? 'false' : String(autoClose);
+    }
+    if (slide) {
+        extraProps['data-bs-slide'] = slide;
+    }
+    if (slideTo !== undefined && slideTo !== null) {
+        extraProps['data-bs-slide-to'] = String(slideTo);
+    }
+    if (pauseLabel) {
+        extraProps['data-bs-pause-label'] = pauseLabel;
+    }
+    if (playLabel) {
+        extraProps['data-bs-play-label'] = playLabel;
     }
     if (ariaExpanded === true) {
         extraProps['aria-expanded'] = 'true';
