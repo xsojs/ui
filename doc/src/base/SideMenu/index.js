@@ -75,6 +75,8 @@ const categories = [
             { label: 'Chips', href: '/components/chips' },
             { label: 'Close button', href: '/components/close-button' },
             { label: 'Dialog', href: '/components/dialog' },
+            { label: 'Drawer', href: '/components/drawer' },
+            { label: 'List group', href: '/components/list-group' },
             { label: 'Menu', href: '/components/menu' },
         ],
     },

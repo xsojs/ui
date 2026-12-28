@@ -40,6 +40,8 @@ import Carousel from "./pages/components/Carousel";
 import Chips from "./pages/components/Chips";
 import CloseButton from "./pages/components/CloseButton";
 import Dialog from "./pages/components/Dialog";
+import Drawer from "./pages/components/Drawer";
+import ListGroup from "./pages/components/ListGroup";
 import Menu from "./pages/components/Menu";
 
 function App() {
@@ -176,6 +178,14 @@ function App() {
                         { [Route]: {
                             path: '/components/dialog',
                             component: Dialog
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components/drawer',
+                            component: Drawer
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components/list-group',
+                            component: ListGroup
                         } }, // Route
                         { [Route]: {
                             path: '/components/menu',
