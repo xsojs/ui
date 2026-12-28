@@ -17,6 +17,9 @@ const Button = com(function Button(props) {
         disabled = false,
         toggle,
         target,
+        dismiss,
+        commandfor,
+        command,
         placement,
         offset,
         reference,
@@ -106,6 +109,15 @@ const Button = com(function Button(props) {
     }
     if (target) {
         extraProps['data-bs-target'] = target;
+    }
+    if (dismiss) {
+        extraProps['data-bs-dismiss'] = dismiss;
+    }
+    if (commandfor) {
+        extraProps.commandfor = commandfor;
+    }
+    if (command) {
+        extraProps.command = command;
     }
     if (placement) {
         extraProps['data-bs-placement'] = placement;

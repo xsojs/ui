@@ -13,6 +13,8 @@ function Close(props) {
         dark = false,
         theme = null,
         dismiss = null,
+        commandfor = null,
+        command = null,
         ariaLabel = 'Close',
         title = null,
         _
@@ -31,6 +33,12 @@ function Close(props) {
     }
     if (dismiss) {
         extraProps['data-bs-dismiss'] = dismiss;
+    }
+    if (commandfor) {
+        extraProps.commandfor = commandfor;
+    }
+    if (command) {
+        extraProps.command = command;
     }
     let cssClass = 'btn-close';
     if (tag === 'a') {

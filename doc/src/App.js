@@ -39,6 +39,7 @@ import Card from "./pages/components/Card";
 import Carousel from "./pages/components/Carousel";
 import Chips from "./pages/components/Chips";
 import CloseButton from "./pages/components/CloseButton";
+import Dialog from "./pages/components/Dialog";
 import Menu from "./pages/components/Menu";
 
 function App() {
@@ -171,6 +172,10 @@ function App() {
                         { [Route]: {
                             path: '/components/close-button',
                             component: CloseButton
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components/dialog',
+                            component: Dialog
                         } }, // Route
                         { [Route]: {
                             path: '/components/menu',

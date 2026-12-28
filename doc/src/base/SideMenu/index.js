@@ -74,6 +74,7 @@ const categories = [
             { label: 'Carousel', href: '/components/carousel' },
             { label: 'Chips', href: '/components/chips' },
             { label: 'Close button', href: '/components/close-button' },
+            { label: 'Dialog', href: '/components/dialog' },
             { label: 'Menu', href: '/components/menu' },
         ],
     },
