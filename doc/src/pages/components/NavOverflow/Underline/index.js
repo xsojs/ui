@@ -26,12 +26,12 @@ function Underline() {
                     this.view(() => [
                         { [Nav.Overflow]: { _: [
                             { [Nav]: { underline: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Features' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Pricing' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'FAQs' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'About' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Contact' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Features' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Pricing' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'FAQs' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'About' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Contact' } } } },
                             ] } },
                         ] } },
                     ]);

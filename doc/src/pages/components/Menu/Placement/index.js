@@ -100,7 +100,7 @@ function Placement() {
                                 _: 'Bottom start → md:bottom-end',
                             } },
                             { [Menu]: { _: [
-                                { [Menu.Item]: { href: '#', _: 'Action' } },
+                                { [Menu.Item]: { _: 'Action' } },
                             ] } },
                         ] } },
                     ]);

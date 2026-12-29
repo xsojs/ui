@@ -26,15 +26,15 @@ function TextDividers() {
                     this.view(() => [
                         { [Breadcrumb]: { _: [
                             { [Breadcrumb.Item]: {
-                                _: { [Breadcrumb.Link]: { href: '#', _: 'Home' } },
+                                _: { [Breadcrumb.Link]: { _: 'Home' } },
                             } },
                             { [Breadcrumb.Divider]: { _: '/' } },
                             { [Breadcrumb.Item]: {
-                                _: { [Breadcrumb.Link]: { href: '#', _: 'Library' } },
+                                _: { [Breadcrumb.Link]: { _: 'Library' } },
                             } },
                             { [Breadcrumb.Divider]: { _: '/' } },
                             { [Breadcrumb.Item]: { active: true, _: {
-                                [Breadcrumb.Link]: { href: '#', active: true, _: 'Data' },
+                                [Breadcrumb.Link]: { active: true, _: 'Data' },
                             } } },
                         ] } },
                     ]);

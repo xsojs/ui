@@ -6,7 +6,7 @@ function Item(props) {
   const {
     tag = 'a',
     type = 'button',
-    href,
+    href = '#',
     active = false,
     disabled = false,
     selected = false,
@@ -29,6 +29,10 @@ function Item(props) {
     cssClass += ` theme-${variant}`;
   }
   const extraProps = {};
+  const hasClickHandler = typeof props.onClick === 'function' || typeof props.onclick === 'function';
+  if (!hasClickHandler && tag === 'a' && href === '#') {
+    extraProps.onClick = (event) => event.preventDefault();
+  }
   if (disabled) {
     cssClass += ' disabled';
     if (tag === 'a') {

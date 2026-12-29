@@ -56,14 +56,14 @@ function Example() {
                                         ] } },
                                         { [Drawer.Body]: { _: [
                                             { [Navbar.Nav]: { class: 'me-auto', _: [
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                                                 { [Nav.Item]: { _: [
                                                     { [Nav.Button]: { menuToggle: true, ariaExpanded: false, _: 'Menu' } },
                                                     { [Menu]: { _: [
-                                                        { [Menu.Item]: { href: '#', _: 'Action' } },
-                                                        { [Menu.Item]: { href: '#', _: 'Another action' } },
-                                                        { [Menu.Item]: { href: '#', _: 'Something else here' } },
+                                                        { [Menu.Item]: { _: 'Action' } },
+                                                        { [Menu.Item]: { _: 'Another action' } },
+                                                        { [Menu.Item]: { _: 'Something else here' } },
                                                     ] } },
                                                 ] } },
                                                 { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },

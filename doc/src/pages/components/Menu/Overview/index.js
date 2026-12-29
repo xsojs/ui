@@ -36,9 +36,9 @@ function Overview() {
                         } },
                         { [Menu]: {
                             _: [
-                                { [Menu.Item]: { href: '#', _: 'Menu item 1' } },
-                                { [Menu.Item]: { href: '#', _: 'Menu item 2' } },
-                                { [Menu.Item]: { href: '#', _: 'Menu item 3' } },
+                                { [Menu.Item]: { _: 'Menu item 1' } },
+                                { [Menu.Item]: { _: 'Menu item 2' } },
+                                { [Menu.Item]: { _: 'Menu item 3' } },
                             ],
                         } },
                     ]);

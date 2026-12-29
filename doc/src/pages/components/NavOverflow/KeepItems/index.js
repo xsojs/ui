@@ -32,13 +32,13 @@ function KeepItems() {
                     this.view(() => [
                         { [Nav.Overflow]: { _: [
                             { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { keep: true, _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Products' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Services' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'About' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Blog' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Careers' } } } },
-                                { [Nav.Item]: { keep: true, _: { [Nav.Link]: { href: '#', _: 'Contact' } } } },
+                                { [Nav.Item]: { keep: true, _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Products' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Services' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'About' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Blog' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Careers' } } } },
+                                { [Nav.Item]: { keep: true, _: { [Nav.Link]: { _: 'Contact' } } } },
                             ] } },
                         ] } },
                     ]);

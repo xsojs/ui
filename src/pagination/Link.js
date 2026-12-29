@@ -6,7 +6,7 @@ const Link = com(function Link(props) {
     const {
         tag = 'a',
         type = 'button',
-        href = 'javascript: void(0)',
+        href = '#',
         active = false,
         disabled = false,
         ariaCurrent = null,
@@ -24,6 +24,10 @@ const Link = com(function Link(props) {
         cssClass += ' disabled';
     }
     const extraProps = {};
+    const hasClickHandler = typeof props.onClick === 'function' || typeof props.onclick === 'function';
+    if (!hasClickHandler && tagName === 'a' && href === '#') {
+        extraProps.onClick = (event) => event.preventDefault();
+    }
     if (ariaLabel) {
         extraProps['aria-label'] = ariaLabel;
     }

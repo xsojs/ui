@@ -18,10 +18,10 @@ function DarkMenus() {
                         _: 'Menu button',
                     } },
                     { [Menu]: { _: [
-                        { [Menu.Item]: { href: '#', active: true, _: 'Action' } },
+                        { [Menu.Item]: { active: true, _: 'Action' } },
                         ...anchorItems(['Another action', 'Something else here']),
                         { [Menu.Divider]: {} },
-                        { [Menu.Item]: { href: '#', _: 'Separated link' } },
+                        { [Menu.Item]: { _: 'Separated link' } },
                     ] } },
                 ] } },
             ],
@@ -41,8 +41,8 @@ function DarkMenus() {
                                 _: 'Menu button',
                             } },
                             { [Menu]: { _: [
-                                { [Menu.Item]: { href: '#', active: true, _: 'Action' } },
-                                { [Menu.Item]: { href: '#', _: 'Another action' } },
+                                { [Menu.Item]: { active: true, _: 'Action' } },
+                                { [Menu.Item]: { _: 'Another action' } },
                             ] } },
                         ] } },
                     ]);
@@ -103,7 +103,7 @@ function DarkMenus() {
                                                 _: 'Menu',
                                             } },
                                             { [Menu]: { _: [
-                                                { [Menu.Item]: { href: '#', _: 'Action' } },
+                                                { [Menu.Item]: { _: 'Action' } },
                                             ] } },
                                         ] } },
                                     ] } },

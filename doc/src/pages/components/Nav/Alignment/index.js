@@ -21,8 +21,8 @@ function Alignment() {
                 function NavCenteredExample() {
                     this.view(() => [
                         { [Nav]: { class: 'justify-content-center', _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                             { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                         ] } },
                     ]);
@@ -43,8 +43,8 @@ function Alignment() {
                 function NavRightAlignedExample() {
                     this.view(() => [
                         { [Nav]: { class: 'justify-content-end', _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                             { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                         ] } },
                     ]);
@@ -67,8 +67,8 @@ function Alignment() {
                 function NavVerticalExample() {
                     this.view(() => [
                         { [Nav]: { vertical: true, _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                             { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                         ] } },
                     ]);
@@ -90,8 +90,8 @@ function Alignment() {
                 function NavVerticalElementExample() {
                     this.view(() => [
                         { [Nav]: { tag: 'nav', vertical: true, _: [
-                            { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } },
-                            { [Nav.Link]: { href: '#', _: 'Link' } },
+                            { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } },
+                            { [Nav.Link]: { _: 'Link' } },
                             { [Nav.Link]: { disabled: true, _: 'Disabled' } },
                         ] } },
                     ]);

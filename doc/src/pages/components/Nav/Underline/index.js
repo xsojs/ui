@@ -19,9 +19,9 @@ function Underline() {
                 function NavUnderlineExample() {
                     this.view(() => [
                         { [Nav]: { underline: true, _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                             { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                         ] } },
                     ]);

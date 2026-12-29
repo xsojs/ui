@@ -12,9 +12,9 @@ const autoCloseValues = [
 
 function autoCloseMenu() {
     return { [Menu]: { _: [
-        { [Menu.Item]: { href: '#', _: 'Menu item' } },
-        { [Menu.Item]: { href: '#', _: 'Menu item' } },
-        { [Menu.Item]: { href: '#', _: 'Menu item' } },
+        { [Menu.Item]: { _: 'Menu item' } },
+        { [Menu.Item]: { _: 'Menu item' } },
+        { [Menu.Item]: { _: 'Menu item' } },
     ] } };
 }
 
@@ -59,7 +59,7 @@ function MenuOptions() {
                         { [Menu]: { _: [
                             ...anchorItems(),
                             { [Menu.Divider]: {} },
-                            { [Menu.Item]: { href: '#', _: 'Separated link' } },
+                            { [Menu.Item]: { _: 'Separated link' } },
                         ] } },
                     ] } },
                 ] } },
@@ -80,7 +80,7 @@ function MenuOptions() {
                             _: 'Offset',
                         } },
                         { [Menu]: { _: [
-                            { [Menu.Item]: { href: '#', _: 'Action' } },
+                            { [Menu.Item]: { _: 'Action' } },
                         ] } },
                     ]);
                 }
@@ -122,8 +122,8 @@ function MenuOptions() {
                             _: 'Clickable inside',
                         } },
                         { [Menu]: { _: [
-                            { [Menu.Item]: { href: '#', _: 'Menu item' } },
-                            { [Menu.Item]: { href: '#', _: 'Menu item' } },
+                            { [Menu.Item]: { _: 'Menu item' } },
+                            { [Menu.Item]: { _: 'Menu item' } },
                         ] } },
                     ]);
                 }

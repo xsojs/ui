@@ -2,7 +2,7 @@ import {Nav} from "@xso/ui";
 
 export const defaultLabels = ['Home', 'Dashboard', 'Products', 'Services', 'Analytics', 'Reports', 'Settings', 'Help', 'Docs', 'Support'];
 
-export function navLink(label, { active = false, disabled = false, href = '#', ...props } = {}) {
+export function navLink(label, { active = false, disabled = false, href = null, ...props } = {}) {
     const linkProps = { ...props };
     if (active) {
         linkProps.active = true;

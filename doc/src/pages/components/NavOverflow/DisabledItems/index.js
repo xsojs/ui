@@ -32,12 +32,12 @@ function DisabledItems() {
                     this.view(() => [
                         { [Nav.Overflow]: { _: [
                             { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Another link' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Another link' } } } },
                                 { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'More content' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Even more' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'More content' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Even more' } } } },
                             ] } },
                         ] } },
                     ]);

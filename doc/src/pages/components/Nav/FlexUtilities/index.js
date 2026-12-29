@@ -30,9 +30,9 @@ function FlexUtilities() {
                             pills: true,
                             class: 'flex-column sm:flex-row sm:d-flex',
                             _: [
-                                { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', class: 'sm:flex-fill sm:text-center', _: 'Active' } },
-                                { [Nav.Link]: { href: '#', class: 'sm:flex-fill sm:text-center', _: 'Longer nav link' } },
-                                { [Nav.Link]: { href: '#', class: 'sm:flex-fill sm:text-center', _: 'Link' } },
+                                { [Nav.Link]: { active: true, ariaCurrent: 'page', class: 'sm:flex-fill sm:text-center', _: 'Active' } },
+                                { [Nav.Link]: { class: 'sm:flex-fill sm:text-center', _: 'Longer nav link' } },
+                                { [Nav.Link]: { class: 'sm:flex-fill sm:text-center', _: 'Link' } },
                                 { [Nav.Link]: { disabled: true, class: 'sm:flex-fill sm:text-center', _: 'Disabled' } },
                             ],
                         } },

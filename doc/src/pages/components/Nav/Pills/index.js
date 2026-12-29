@@ -19,9 +19,9 @@ function Pills() {
                 function NavPillsExample() {
                     this.view(() => [
                         { [Nav]: { pills: true, _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                             { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                         ] } },
                     ]);
@@ -44,9 +44,9 @@ function Pills() {
                 function NavVerticalPillsExample() {
                     this.view(() => [
                         { [Nav]: { pills: true, vertical: true, _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                             { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                         ] } },
                     ]);

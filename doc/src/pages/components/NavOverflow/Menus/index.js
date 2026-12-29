@@ -5,23 +5,23 @@ import {navItem, navButton} from "../helpers";
 
 function productsMenu() {
     return { [Menu]: { _: [
-        { [Menu.Item]: { href: '#', _: 'Laptops' } },
+        { [Menu.Item]: { _: 'Laptops' } },
         { [Menu.Submenu]: { _: [
             { [Menu.Button]: { _: 'Phones' } },
             { [Menu]: { _: [
-                { [Menu.Item]: { href: '#', _: 'iPhone' } },
-                { [Menu.Item]: { href: '#', _: 'Android' } },
+                { [Menu.Item]: { _: 'iPhone' } },
+                { [Menu.Item]: { _: 'Android' } },
             ] } },
         ] } },
-        { [Menu.Item]: { href: '#', _: 'Tablets' } },
+        { [Menu.Item]: { _: 'Tablets' } },
     ] } };
 }
 
 function companyMenu() {
     return { [Menu]: { _: [
-        { [Menu.Item]: { href: '#', _: 'About' } },
-        { [Menu.Item]: { href: '#', _: 'Careers' } },
-        { [Menu.Item]: { href: '#', _: 'Press' } },
+        { [Menu.Item]: { _: 'About' } },
+        { [Menu.Item]: { _: 'Careers' } },
+        { [Menu.Item]: { _: 'Press' } },
     ] } };
 }
 
@@ -34,14 +34,14 @@ function menuItem(label, menu) {
 
 function Menus() {
     const links = [
-        navItem({ [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } }),
-        navItem({ [Nav.Link]: { href: '#', _: 'Dashboard' } }),
-        navItem({ [Nav.Link]: { href: '#', _: 'Services' } }),
-        navItem({ [Nav.Link]: { href: '#', _: 'Analytics' } }),
+        navItem({ [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } }),
+        navItem({ [Nav.Link]: { _: 'Dashboard' } }),
+        navItem({ [Nav.Link]: { _: 'Services' } }),
+        navItem({ [Nav.Link]: { _: 'Analytics' } }),
         menuItem('Products', productsMenu()),
         menuItem('Company', companyMenu()),
-        navItem({ [Nav.Link]: { href: '#', _: 'Reports' } }),
-        navItem({ [Nav.Link]: { href: '#', _: 'Help' } }),
+        navItem({ [Nav.Link]: { _: 'Reports' } }),
+        navItem({ [Nav.Link]: { _: 'Help' } }),
     ];
     this.view(() => [
         { h3: { _: 'With menus' } },
@@ -61,28 +61,28 @@ function Menus() {
                     this.view(() => [
                         { [Nav.Overflow]: { _: [
                             { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Dashboard' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Dashboard' } } } },
                                 { [Nav.Item]: { _: [
                                     { [Nav.Button]: { menuToggle: true, ariaExpanded: false, _: 'Products' } },
                                     { [Menu]: { _: [
-                                        { [Menu.Item]: { href: '#', _: 'Laptops' } },
+                                        { [Menu.Item]: { _: 'Laptops' } },
                                         { [Menu.Submenu]: { _: [
                                             { [Menu.Button]: { _: 'Phones' } },
                                             { [Menu]: { _: [
-                                                { [Menu.Item]: { href: '#', _: 'iPhone' } },
-                                                { [Menu.Item]: { href: '#', _: 'Android' } },
+                                                { [Menu.Item]: { _: 'iPhone' } },
+                                                { [Menu.Item]: { _: 'Android' } },
                                             ] } },
                                         ] } },
-                                        { [Menu.Item]: { href: '#', _: 'Tablets' } },
+                                        { [Menu.Item]: { _: 'Tablets' } },
                                     ] } },
                                 ] } },
                                 { [Nav.Item]: { _: [
                                     { [Nav.Button]: { menuToggle: true, ariaExpanded: false, _: 'Company' } },
                                     { [Menu]: { _: [
-                                        { [Menu.Item]: { href: '#', _: 'About' } },
-                                        { [Menu.Item]: { href: '#', _: 'Careers' } },
-                                        { [Menu.Item]: { href: '#', _: 'Press' } },
+                                        { [Menu.Item]: { _: 'About' } },
+                                        { [Menu.Item]: { _: 'Careers' } },
+                                        { [Menu.Item]: { _: 'Press' } },
                                     ] } },
                                 ] } },
                             ] } },

@@ -26,13 +26,13 @@ function Tabs() {
                     this.view(() => [
                         { [Nav.Overflow]: { _: [
                             { [Nav]: { tabs: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Overview' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Details' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'History' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Activity' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Comments' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Attachments' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Related' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Overview' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Details' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'History' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Activity' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Comments' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Attachments' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Related' } } } },
                             ] } },
                         ] } },
                     ]);

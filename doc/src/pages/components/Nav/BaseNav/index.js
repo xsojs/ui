@@ -19,9 +19,9 @@ function BaseNav() {
                 function BaseNavExample() {
                     this.view(() => [
                         { [Nav]: { _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                             { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                         ] } },
                     ]);
@@ -44,9 +44,9 @@ function BaseNav() {
                 function NavElementExample() {
                     this.view(() => [
                         { [Nav]: { tag: 'nav', _: [
-                            { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } },
-                            { [Nav.Link]: { href: '#', _: 'Link' } },
-                            { [Nav.Link]: { href: '#', _: 'Link' } },
+                            { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } },
+                            { [Nav.Link]: { _: 'Link' } },
+                            { [Nav.Link]: { _: 'Link' } },
                             { [Nav.Link]: { disabled: true, _: 'Disabled' } },
                         ] } },
                     ]);

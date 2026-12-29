@@ -1,6 +1,6 @@
 import com from '@xso/com';
 import ExampleBlock from "../../../../components/ExampleBlock/index.js";
-import {Container, Navbar} from "@xso/ui";
+import {Container, Navbar, Nav} from "@xso/ui";
 import {navItems} from "../helpers";
 
 const labels = ['Home', 'Features', 'Pricing', 'About', 'Contact', 'Support', 'Docs'];
@@ -34,11 +34,11 @@ function InNavbar() {
                                 { [Navbar.Brand]: { href: '#', _: 'Brand' } },
                                 { [Nav.Overflow]: { _: [
                                     { [Navbar.Nav]: { _: [
-                                        { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                        { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Features' } } } },
-                                        { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Pricing' } } } },
-                                        { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'About' } } } },
-                                        { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Contact' } } } },
+                                        { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                        { [Nav.Item]: { _: { [Nav.Link]: { _: 'Features' } } } },
+                                        { [Nav.Item]: { _: { [Nav.Link]: { _: 'Pricing' } } } },
+                                        { [Nav.Item]: { _: { [Nav.Link]: { _: 'About' } } } },
+                                        { [Nav.Item]: { _: { [Nav.Link]: { _: 'Contact' } } } },
                                     ] } },
                                 ] } },
                             ] } },

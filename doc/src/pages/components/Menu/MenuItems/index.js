@@ -64,9 +64,9 @@ function MenuItems() {
                     this.view(() => [
                         { [Menu]: { show: true, static: true, _: [
                             { [Menu.Text]: { _: 'Menu item text' } },
-                            { [Menu.Item]: { href: '#', _: 'Action' } },
-                            { [Menu.Item]: { href: '#', _: 'Another action' } },
-                            { [Menu.Item]: { href: '#', _: 'Something else here' } },
+                            { [Menu.Item]: { _: 'Action' } },
+                            { [Menu.Item]: { _: 'Another action' } },
+                            { [Menu.Item]: { _: 'Something else here' } },
                         ] } },
                     ]);
                 }
@@ -79,9 +79,9 @@ function MenuItems() {
         { [ExampleBlock]: {
             example: [
                 { [Menu]: { ...staticMenu, _: [
-                    { [Menu.Item]: { href: '#', _: 'Regular link' } },
-                    { [Menu.Item]: { href: '#', active: true, ariaCurrent: true, _: 'Active link' } },
-                    { [Menu.Item]: { href: '#', _: 'Another link' } },
+                    { [Menu.Item]: { _: 'Regular link' } },
+                    { [Menu.Item]: { active: true, ariaCurrent: true, _: 'Active link' } },
+                    { [Menu.Item]: { _: 'Another link' } },
                 ] } },
             ],
             code: `
@@ -92,9 +92,9 @@ function MenuItems() {
                 function ActiveMenuExample() {
                     this.view(() => [
                         { [Menu]: { show: true, static: true, _: [
-                            { [Menu.Item]: { href: '#', _: 'Regular link' } },
-                            { [Menu.Item]: { href: '#', active: true, ariaCurrent: true, _: 'Active link' } },
-                            { [Menu.Item]: { href: '#', _: 'Another link' } },
+                            { [Menu.Item]: { _: 'Regular link' } },
+                            { [Menu.Item]: { active: true, ariaCurrent: true, _: 'Active link' } },
+                            { [Menu.Item]: { _: 'Another link' } },
                         ] } },
                     ]);
                 }
@@ -107,9 +107,9 @@ function MenuItems() {
         { [ExampleBlock]: {
             example: [
                 { [Menu]: { ...staticMenu, _: [
-                    { [Menu.Item]: { href: '#', _: 'Regular link' } },
+                    { [Menu.Item]: { _: 'Regular link' } },
                     { [Menu.Item]: { disabled: true, _: 'Disabled link' } },
-                    { [Menu.Item]: { href: '#', _: 'Another link' } },
+                    { [Menu.Item]: { _: 'Another link' } },
                 ] } },
             ],
             code: `
@@ -120,9 +120,9 @@ function MenuItems() {
                 function DisabledMenuExample() {
                     this.view(() => [
                         { [Menu]: { show: true, static: true, _: [
-                            { [Menu.Item]: { href: '#', _: 'Regular link' } },
+                            { [Menu.Item]: { _: 'Regular link' } },
                             { [Menu.Item]: { disabled: true, _: 'Disabled link' } },
-                            { [Menu.Item]: { href: '#', _: 'Another link' } },
+                            { [Menu.Item]: { _: 'Another link' } },
                         ] } },
                     ]);
                 }
@@ -136,16 +136,16 @@ function MenuItems() {
             example: [
                 { div: { class: 'hstack gap-3', _: [
                     { [Menu]: { ...staticMenu, _: [
-                        { [Menu.Item]: { href: '#', theme: 'primary', _: 'Primary link' } },
-                        { [Menu.Item]: { href: '#', theme: 'secondary', _: 'Secondary link' } },
-                        { [Menu.Item]: { href: '#', theme: 'success', _: 'Success link' } },
-                        { [Menu.Item]: { href: '#', theme: 'danger', _: 'Danger link' } },
+                        { [Menu.Item]: { theme: 'primary', _: 'Primary link' } },
+                        { [Menu.Item]: { theme: 'secondary', _: 'Secondary link' } },
+                        { [Menu.Item]: { theme: 'success', _: 'Success link' } },
+                        { [Menu.Item]: { theme: 'danger', _: 'Danger link' } },
                     ] } },
                     { [Menu]: { ...staticMenu, _: [
-                        { [Menu.Item]: { href: '#', active: true, theme: 'primary', _: 'Primary link' } },
-                        { [Menu.Item]: { href: '#', active: true, theme: 'secondary', _: 'Secondary link' } },
-                        { [Menu.Item]: { href: '#', active: true, theme: 'success', _: 'Success link' } },
-                        { [Menu.Item]: { href: '#', active: true, theme: 'danger', _: 'Danger link' } },
+                        { [Menu.Item]: { active: true, theme: 'primary', _: 'Primary link' } },
+                        { [Menu.Item]: { active: true, theme: 'secondary', _: 'Secondary link' } },
+                        { [Menu.Item]: { active: true, theme: 'success', _: 'Success link' } },
+                        { [Menu.Item]: { active: true, theme: 'danger', _: 'Danger link' } },
                     ] } },
                 ] } },
             ],
@@ -158,10 +158,10 @@ function MenuItems() {
                     this.view(() => [
                         { div: { class: 'hstack gap-3', _: [
                             { [Menu]: { show: true, static: true, _: [
-                                { [Menu.Item]: { href: '#', theme: 'primary', _: 'Primary link' } },
-                                { [Menu.Item]: { href: '#', theme: 'secondary', _: 'Secondary link' } },
-                                { [Menu.Item]: { href: '#', theme: 'success', _: 'Success link' } },
-                                { [Menu.Item]: { href: '#', theme: 'danger', _: 'Danger link' } },
+                                { [Menu.Item]: { theme: 'primary', _: 'Primary link' } },
+                                { [Menu.Item]: { theme: 'secondary', _: 'Secondary link' } },
+                                { [Menu.Item]: { theme: 'success', _: 'Success link' } },
+                                { [Menu.Item]: { theme: 'danger', _: 'Danger link' } },
                             ] } },
                         ] } },
                     ]);

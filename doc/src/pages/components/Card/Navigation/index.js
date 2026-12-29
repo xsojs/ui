@@ -6,9 +6,9 @@ function nav(props = {}) {
     return { [Nav]: {
         ...props,
         _: [
-            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'true', _: 'Active' } } } },
-            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
-            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', disabled: true, _: 'Disabled' } } } },
+            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'true', _: 'Active' } } } },
+            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
+            { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
         ],
     } };
 }
@@ -41,9 +41,9 @@ function Navigation() {
                     this.view(() => [
                         { [Card]: { class: 'text-center', _: [
                             { [Card.Header]: { _: { [Nav]: { tabs: true, class: 'card-header-tabs', _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, _: 'Active' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', disabled: true, _: 'Disabled' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, _: 'Active' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                             ] } } } },
                             { [Card.Body]: { _: [
                                 { [H5]: { _: 'Special title treatment' } },
@@ -73,9 +73,9 @@ function Navigation() {
                     this.view(() => [
                         { [Card]: { class: 'text-center', _: [
                             { [Card.Header]: { _: { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, _: 'Active' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', disabled: true, _: 'Disabled' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, _: 'Active' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                             ] } } } },
                             { [Card.Body]: { _: [
                                 { [H5]: { _: 'Special title treatment' } },

@@ -7,7 +7,7 @@ function Link(props) {
         tag = 'a',
         type = 'button',
         role,
-        href,
+        href = '#',
         active = false,
         disabled = false,
         menuToggle = false,
@@ -27,6 +27,10 @@ function Link(props) {
         cssClass += ' active';
     }
     const extraProps = {};
+    const hasClickHandler = typeof props.onClick === 'function' || typeof props.onclick === 'function';
+    if (!hasClickHandler && tagName === 'a' && href === '#') {
+        extraProps.onClick = (event) => event.preventDefault();
+    }
     if (role) {
         extraProps.role = role;
     }

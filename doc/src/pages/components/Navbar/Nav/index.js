@@ -51,9 +51,9 @@ function NavExample() {
                                         ] } },
                                         { [Drawer.Body]: { _: {
                                             [Navbar.Nav]: { _: [
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Features' } } } },
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Pricing' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Features' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Pricing' } } } },
                                                 { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                                             ] },
                                         } } },
@@ -78,9 +78,9 @@ function NavExample() {
                         drawerNav({
                             id: 'navbarNavAltMarkup',
                             body: { [Navbar.Nav]: { tag: 'nav', pills: true, _: [
-                                { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } },
-                                { [Nav.Link]: { href: '#', _: 'Features' } },
-                                { [Nav.Link]: { href: '#', _: 'Pricing' } },
+                                { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } },
+                                { [Nav.Link]: { _: 'Features' } },
+                                { [Nav.Link]: { _: 'Pricing' } },
                                 { [Nav.Link]: { disabled: true, _: 'Disabled' } },
                             ] } },
                         }),
@@ -109,9 +109,9 @@ function NavExample() {
                                         ] } },
                                         { [Drawer.Body]: { _: {
                                             [Navbar.Nav]: { tag: 'nav', pills: true, _: [
-                                                { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } },
-                                                { [Nav.Link]: { href: '#', _: 'Features' } },
-                                                { [Nav.Link]: { href: '#', _: 'Pricing' } },
+                                                { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } },
+                                                { [Nav.Link]: { _: 'Features' } },
+                                                { [Nav.Link]: { _: 'Pricing' } },
                                                 { [Nav.Link]: { disabled: true, _: 'Disabled' } },
                                             ] },
                                         } } },
@@ -167,15 +167,15 @@ function NavExample() {
                                         ] } },
                                         { [Drawer.Body]: { _: {
                                             [Navbar.Nav]: { _: [
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Features' } } } },
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Pricing' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Features' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Pricing' } } } },
                                                 { [Nav.Item]: { _: [
                                                     { [Nav.Button]: { menuToggle: true, ariaExpanded: false, _: 'Menu link' } },
                                                     { [Menu]: { _: [
-                                                        { [Menu.Item]: { href: '#', _: 'Action' } },
-                                                        { [Menu.Item]: { href: '#', _: 'Another action' } },
-                                                        { [Menu.Item]: { href: '#', _: 'Something else here' } },
+                                                        { [Menu.Item]: { _: 'Action' } },
+                                                        { [Menu.Item]: { _: 'Another action' } },
+                                                        { [Menu.Item]: { _: 'Something else here' } },
                                                     ] } },
                                                 ] } },
                                             ] },

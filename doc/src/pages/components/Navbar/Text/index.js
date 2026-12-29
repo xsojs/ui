@@ -74,9 +74,9 @@ function Text() {
                                         ] } },
                                         { [Drawer.Body]: { _: [
                                             { [Navbar.Nav]: { class: 'me-auto mb-2 md:mb-0', _: [
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Features' } } } },
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Pricing' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Features' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Pricing' } } } },
                                             ] } },
                                             { [Navbar.Text]: { _: 'Navbar text with an inline element' } },
                                         ] } },

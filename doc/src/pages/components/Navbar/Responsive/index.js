@@ -50,9 +50,9 @@ function Responsive() {
                                         ] } },
                                         { [Drawer.Body]: { _: {
                                             [Navbar.Nav]: { _: [
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Features' } } } },
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Pricing' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Features' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Pricing' } } } },
                                                 { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                                             ] },
                                         } } },

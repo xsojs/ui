@@ -18,7 +18,7 @@ const itemProps = [
 const linkProps = [
     { name: 'tag', type: 'string', default: "'a'", description: 'Element used for the page link. Use "span" for non-interactive items or "button" for buttons.' },
     { name: 'type', type: 'string', default: "'button'", description: 'Button type when tag is button.' },
-    { name: 'href', type: 'string', default: "'javascript: void(0)'", description: 'Link destination when tag is a. The default avoids scroll jumps.' },
+    { name: 'href', type: 'string', default: "'#'", description: 'Link destination when tag is a. When no click handler is provided and href is #, default navigation is prevented to avoid scroll jumps.' },
     { name: 'active', type: 'boolean', default: 'false', description: 'Applies the active state and defaults aria-current to "page".' },
     { name: 'disabled', type: 'boolean', default: 'false', description: 'Applies the disabled state. Links receive aria-disabled="true" and tabindex="-1".' },
     { name: 'ariaCurrent', type: 'boolean, string', default: 'null', description: 'Sets aria-current. true maps to "page".' },

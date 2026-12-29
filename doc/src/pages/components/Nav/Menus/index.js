@@ -5,11 +5,11 @@ import {navLink, navItem} from "../helpers";
 
 function menu() {
     return { [Menu]: { _: [
-        { [Menu.Item]: { href: '#', _: 'Action' } },
-        { [Menu.Item]: { href: '#', _: 'Another action' } },
-        { [Menu.Item]: { href: '#', _: 'Something else here' } },
+        { [Menu.Item]: { _: 'Action' } },
+        { [Menu.Item]: { _: 'Another action' } },
+        { [Menu.Item]: { _: 'Something else here' } },
         { [Menu.Divider]: {} },
-        { [Menu.Item]: { href: '#', _: 'Separated link' } },
+        { [Menu.Item]: { _: 'Separated link' } },
     ] } };
 }
 
@@ -42,18 +42,18 @@ function Menus() {
                 function NavTabsWithMenuExample() {
                     this.view(() => [
                         { [Nav]: { tabs: true, _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
                             { [Nav.Item]: { _: [
-                                { [Nav.Link]: { href: '#', role: 'button', menuToggle: true, ariaExpanded: false, _: 'Menu' } },
+                                { [Nav.Link]: { role: 'button', menuToggle: true, ariaExpanded: false, _: 'Menu' } },
                                 { [Menu]: { _: [
-                                    { [Menu.Item]: { href: '#', _: 'Action' } },
-                                    { [Menu.Item]: { href: '#', _: 'Another action' } },
-                                    { [Menu.Item]: { href: '#', _: 'Something else here' } },
+                                    { [Menu.Item]: { _: 'Action' } },
+                                    { [Menu.Item]: { _: 'Another action' } },
+                                    { [Menu.Item]: { _: 'Something else here' } },
                                     { [Menu.Divider]: {} },
-                                    { [Menu.Item]: { href: '#', _: 'Separated link' } },
+                                    { [Menu.Item]: { _: 'Separated link' } },
                                 ] } },
                             ] } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                             { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                         ] } },
                     ]);
@@ -80,18 +80,18 @@ function Menus() {
                 function NavPillsWithMenuExample() {
                     this.view(() => [
                         { [Nav]: { pills: true, _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
                             { [Nav.Item]: { _: [
-                                { [Nav.Link]: { href: '#', role: 'button', menuToggle: true, ariaExpanded: false, _: 'Menu' } },
+                                { [Nav.Link]: { role: 'button', menuToggle: true, ariaExpanded: false, _: 'Menu' } },
                                 { [Menu]: { _: [
-                                    { [Menu.Item]: { href: '#', _: 'Action' } },
-                                    { [Menu.Item]: { href: '#', _: 'Another action' } },
-                                    { [Menu.Item]: { href: '#', _: 'Something else here' } },
+                                    { [Menu.Item]: { _: 'Action' } },
+                                    { [Menu.Item]: { _: 'Another action' } },
+                                    { [Menu.Item]: { _: 'Something else here' } },
                                     { [Menu.Divider]: {} },
-                                    { [Menu.Item]: { href: '#', _: 'Separated link' } },
+                                    { [Menu.Item]: { _: 'Separated link' } },
                                 ] } },
                             ] } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                             { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                         ] } },
                     ]);

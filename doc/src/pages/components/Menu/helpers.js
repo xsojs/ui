@@ -3,7 +3,6 @@ import {Menu} from "@xso/ui";
 export function anchorItems(labels = ['Action', 'Another action', 'Something else here'], props = {}) {
     return labels.map((label) => ({
         [Menu.Item]: {
-            href: '#',
             ...props,
             _: label,
         },

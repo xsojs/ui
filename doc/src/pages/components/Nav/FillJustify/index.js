@@ -22,9 +22,9 @@ function FillJustify() {
                 function NavFillExample() {
                     this.view(() => [
                         { [Nav]: { pills: true, fill: true, _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Much longer nav link' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Much longer nav link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                             { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                         ] } },
                     ]);
@@ -46,9 +46,9 @@ function FillJustify() {
                 function NavFillElementExample() {
                     this.view(() => [
                         { [Nav]: { tag: 'nav', pills: true, fill: true, _: [
-                            { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } },
-                            { [Nav.Link]: { href: '#', _: 'Much longer nav link' } },
-                            { [Nav.Link]: { href: '#', _: 'Link' } },
+                            { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } },
+                            { [Nav.Link]: { _: 'Much longer nav link' } },
+                            { [Nav.Link]: { _: 'Link' } },
                             { [Nav.Link]: { disabled: true, _: 'Disabled' } },
                         ] } },
                     ]);
@@ -70,9 +70,9 @@ function FillJustify() {
                 function NavJustifiedExample() {
                     this.view(() => [
                         { [Nav]: { pills: true, justified: true, _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Much longer nav link' } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Much longer nav link' } } } },
+                            { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                             { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                         ] } },
                     ]);
@@ -93,9 +93,9 @@ function FillJustify() {
                 function NavJustifiedElementExample() {
                     this.view(() => [
                         { [Nav]: { tag: 'nav', pills: true, justified: true, _: [
-                            { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Active' } },
-                            { [Nav.Link]: { href: '#', _: 'Much longer nav link' } },
-                            { [Nav.Link]: { href: '#', _: 'Link' } },
+                            { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Active' } },
+                            { [Nav.Link]: { _: 'Much longer nav link' } },
+                            { [Nav.Link]: { _: 'Link' } },
                             { [Nav.Link]: { disabled: true, _: 'Disabled' } },
                         ] } },
                     ]);

@@ -17,10 +17,10 @@ function TranslucentMenus() {
                     _: 'Menu button',
                 } },
                 { [Menu]: { translucent: true, _: [
-                    { [Menu.Item]: { href: '#', active: true, _: 'Active menu item' } },
+                    { [Menu.Item]: { active: true, _: 'Active menu item' } },
                     ...anchorItems(['Menu item', 'Menu item', 'Menu item', 'Menu item']),
                     { [Menu.Divider]: {} },
-                    { [Menu.Item]: { href: '#', theme: 'danger', _: 'Danger menu item' } },
+                    { [Menu.Item]: { theme: 'danger', _: 'Danger menu item' } },
                 ] } },
             ],
             code: `
@@ -38,10 +38,10 @@ function TranslucentMenus() {
                             _: 'Menu button',
                         } },
                         { [Menu]: { translucent: true, _: [
-                            { [Menu.Item]: { href: '#', active: true, _: 'Active menu item' } },
-                            { [Menu.Item]: { href: '#', _: 'Menu item' } },
+                            { [Menu.Item]: { active: true, _: 'Active menu item' } },
+                            { [Menu.Item]: { _: 'Menu item' } },
                             { [Menu.Divider]: {} },
-                            { [Menu.Item]: { href: '#', theme: 'danger', _: 'Danger menu item' } },
+                            { [Menu.Item]: { theme: 'danger', _: 'Danger menu item' } },
                         ] } },
                     ]);
                 }

@@ -56,8 +56,8 @@ function Toggler() {
                                         ] } },
                                         { [Drawer.Body]: { _: {
                                             [Navbar.Nav]: { _: [
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                                                 { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                                             ] },
                                         } } },
@@ -104,8 +104,8 @@ function Toggler() {
                                         ] } },
                                         { [Drawer.Body]: { _: {
                                             [Navbar.Nav]: { _: [
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link' } } } },
                                                 { [Nav.Item]: { _: { [Nav.Link]: { disabled: true, _: 'Disabled' } } } },
                                             ] },
                                         } } },

@@ -24,11 +24,11 @@ function DefaultDivider() {
                     this.view(() => [
                         { [Breadcrumb]: { _: [
                             { [Breadcrumb.Item]: {
-                                _: { [Breadcrumb.Link]: { href: '#', _: 'Home' } },
+                                _: { [Breadcrumb.Link]: { _: 'Home' } },
                             } },
                             { [Breadcrumb.Divider]: {} },
                             { [Breadcrumb.Item]: { active: true, _: {
-                                [Breadcrumb.Link]: { href: '#', active: true, _: 'Library' },
+                                [Breadcrumb.Link]: { active: true, _: 'Library' },
                             } } },
                         ] } },
                     ]);

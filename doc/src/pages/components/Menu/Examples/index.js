@@ -40,9 +40,9 @@ function Examples() {
                         } },
                         { [Menu]: {
                             _: [
-                                { [Menu.Item]: { href: '#', _: 'Menu item 1' } },
-                                { [Menu.Item]: { href: '#', _: 'Menu item 2' } },
-                                { [Menu.Item]: { href: '#', _: 'Menu item 3' } },
+                                { [Menu.Item]: { _: 'Menu item 1' } },
+                                { [Menu.Item]: { _: 'Menu item 2' } },
+                                { [Menu.Item]: { _: 'Menu item 3' } },
                             ],
                         } },
                     ]);
@@ -80,7 +80,7 @@ function Examples() {
                     { [Menu]: { _: [
                         ...anchorItems(['Action', 'Another action', 'Something else here']),
                         { [Menu.Divider]: {} },
-                        { [Menu.Item]: { href: '#', _: 'Separated link' } },
+                        { [Menu.Item]: { _: 'Separated link' } },
                     ] } },
                 ] } },
             ],
@@ -102,10 +102,10 @@ function Examples() {
                                 _: 'Toggle menu',
                             } },
                             { [Menu]: { _: [
-                                { [Menu.Item]: { href: '#', _: 'Action' } },
-                                { [Menu.Item]: { href: '#', _: 'Another action' } },
+                                { [Menu.Item]: { _: 'Action' } },
+                                { [Menu.Item]: { _: 'Another action' } },
                                 { [Menu.Divider]: {} },
-                                { [Menu.Item]: { href: '#', _: 'Separated link' } },
+                                { [Menu.Item]: { _: 'Separated link' } },
                             ] } },
                         ] } },
                     ]);

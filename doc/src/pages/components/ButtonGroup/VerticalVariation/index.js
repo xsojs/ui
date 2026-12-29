@@ -13,8 +13,8 @@ function menuButton(label, placement = null) {
             _: label,
         } },
         { [Menu]: { _: [
-            { [Menu.Item]: { href: '#', _: 'Menu link' } },
-            { [Menu.Item]: { href: '#', _: 'Menu link' } },
+            { [Menu.Item]: { _: 'Menu link' } },
+            { [Menu.Item]: { _: 'Menu link' } },
         ] } },
     ] } };
 }
@@ -93,7 +93,7 @@ function VerticalVariation() {
                                     _: 'Menu',
                                 } },
                                 { [Menu]: { _: [
-                                    { [Menu.Item]: { href: '#', _: 'Menu link' } },
+                                    { [Menu.Item]: { _: 'Menu link' } },
                                 ] } },
                             ] } },
                             { [Button]: { mode: 'solid', theme: 'primary', _: 'Button' } },

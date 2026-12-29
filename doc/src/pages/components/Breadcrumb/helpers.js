@@ -1,13 +1,16 @@
 import {Breadcrumb} from "@xso/ui";
 
-export function linkItem(label, { href = '#', active = false, ariaCurrent = false, content = null } = {}) {
+export function linkItem(label, { href = null, active = false, ariaCurrent = false, content = null } = {}) {
+    const linkProps = {
+        active,
+        _: content || label,
+    };
+    if (href !== null && href !== undefined) {
+        linkProps.href = href;
+    }
     return { [Breadcrumb.Item]: {
         ...(ariaCurrent ? { active: true } : {}),
-        _: { [Breadcrumb.Link]: {
-            href,
-            active,
-            _: content || label,
-        } },
+        _: { [Breadcrumb.Link]: linkProps },
     } };
 }
 

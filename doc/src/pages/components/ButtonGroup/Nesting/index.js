@@ -20,8 +20,8 @@ function Nesting() {
                             _: 'Menu',
                         } },
                         { [Menu]: { _: [
-                            { [Menu.Item]: { href: '#', _: 'Menu link' } },
-                            { [Menu.Item]: { href: '#', _: 'Menu link' } },
+                            { [Menu.Item]: { _: 'Menu link' } },
+                            { [Menu.Item]: { _: 'Menu link' } },
                         ] } },
                     ] } },
                 ] } },
@@ -45,8 +45,8 @@ function Nesting() {
                                     _: 'Menu',
                                 } },
                                 { [Menu]: { _: [
-                                    { [Menu.Item]: { href: '#', _: 'Menu link' } },
-                                    { [Menu.Item]: { href: '#', _: 'Menu link' } },
+                                    { [Menu.Item]: { _: 'Menu link' } },
+                                    { [Menu.Item]: { _: 'Menu link' } },
                                 ] } },
                             ] } },
                         ] } },

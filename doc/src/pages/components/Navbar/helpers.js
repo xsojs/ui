@@ -1,6 +1,6 @@
 import {Button, Drawer, Icon, Input, Menu, Nav} from "@xso/ui";
 
-export function navLink(label, { active = false, disabled = false, href = '#', ...props } = {}) {
+export function navLink(label, { active = false, disabled = false, href = null, ...props } = {}) {
     const linkProps = { ...props };
     if (active) {
         linkProps.active = true;
@@ -36,7 +36,7 @@ export function menuItem(label, labels = ['Action', 'Another action', 'Something
     return { [Nav.Item]: { _: [
         { [Nav.Button]: { menuToggle: true, ariaExpanded: false, _: label } },
         { [Menu]: { _: labels.map((item) => ({
-            [Menu.Item]: { href: '#', _: item },
+            [Menu.Item]: { _: item },
         })) } },
     ] } };
 }

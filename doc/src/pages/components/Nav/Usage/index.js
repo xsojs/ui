@@ -22,7 +22,7 @@ const itemProps = [
 const linkProps = [
     { name: 'tag', type: 'string', default: "'a'", description: 'Element used for the link. Nav.Button sets tag to button.' },
     { name: 'type', type: 'string', default: "'button'", description: 'Button type when the link renders a button element.' },
-    { name: 'href', type: 'string', default: 'null', description: 'Link destination when the link renders an anchor element.' },
+    { name: 'href', type: 'string', default: "'#'", description: 'Link destination when the link renders an anchor element. When no click handler is provided and href is #, default navigation is prevented to avoid scroll jumps.' },
     { name: 'role', type: 'string', default: 'null', description: 'ARIA role. Use "button" for menu triggers rendered as links.' },
     { name: 'active', type: 'boolean', default: 'false', description: 'Applies the active state to the nav link.' },
     { name: 'disabled', type: 'boolean', default: 'false', description: 'Disables buttons and styles links with .disabled and aria-disabled="true".' },

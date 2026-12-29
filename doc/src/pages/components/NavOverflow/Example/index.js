@@ -24,14 +24,14 @@ function Example() {
                     this.view(() => [
                         { [Nav.Overflow]: { _: [
                             { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Dashboard' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Products' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Services' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Analytics' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Reports' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Settings' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Help' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Dashboard' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Products' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Services' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Analytics' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Reports' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Settings' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Help' } } } },
                             ] } },
                         ] } },
                     ]);

@@ -34,10 +34,10 @@ function Customize() {
                     this.view(() => [
                         { [Nav.Overflow]: { moreText: 'See all', _: [
                             { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Dashboard' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Products' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Services' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Dashboard' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Products' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Services' } } } },
                             ] } },
                         ] } },
                     ]);
@@ -65,10 +65,10 @@ function Customize() {
                     this.view(() => [
                         { [Nav.Overflow]: { moreText: false, moreIcon: chevronIcon, _: [
                             { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Dashboard' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Products' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Services' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Dashboard' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Products' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Services' } } } },
                             ] } },
                         ] } },
                     ]);
@@ -97,10 +97,10 @@ function Customize() {
                     this.view(() => [
                         { [Nav.Overflow]: { _: [
                             { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Dashboard' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Products' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Services' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Dashboard' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Products' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Services' } } } },
                             ] } },
                             { [Icon]: {
                                 overflow: true,
@@ -130,10 +130,10 @@ function Customize() {
                     this.view(() => [
                         { [Nav.Overflow]: { moreText: 'Menu', iconPlacement: 'end', _: [
                             { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Dashboard' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Products' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Services' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Dashboard' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Products' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Services' } } } },
                             ] } },
                         ] } },
                     ]);
@@ -159,10 +159,10 @@ function Customize() {
                     this.view(() => [
                         { [Nav.Overflow]: { threshold: 3, _: [
                             { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Dashboard' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Products' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Services' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Dashboard' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Products' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Services' } } } },
                             ] } },
                         ] } },
                     ]);
@@ -188,10 +188,10 @@ function Customize() {
                     this.view(() => [
                         { [Nav.Overflow]: { collapseBelow: 'md', _: [
                             { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Home' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Dashboard' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Products' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Services' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Home' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Dashboard' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Products' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Services' } } } },
                             ] } },
                         ] } },
                     ]);
@@ -206,9 +206,9 @@ function Customize() {
             example: [
                 { [Nav.Overflow]: { style: { maxWidth: '220px' }, _: [
                     { [Nav]: { pills: true, _: [
-                        { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Link 1' } } } },
-                        { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link 2' } } } },
-                        { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link 3' } } } },
+                        { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Link 1' } } } },
+                        { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link 2' } } } },
+                        { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link 3' } } } },
                         { [Nav.Item]: { overflow: true, _: [
                             { [Button]: {
                                 navLink: true,
@@ -231,9 +231,9 @@ function Customize() {
                     this.view(() => [
                         { [Nav.Overflow]: { _: [
                             { [Nav]: { pills: true, _: [
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', active: true, ariaCurrent: 'page', _: 'Link 1' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link 2' } } } },
-                                { [Nav.Item]: { _: { [Nav.Link]: { href: '#', _: 'Link 3' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { active: true, ariaCurrent: 'page', _: 'Link 1' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link 2' } } } },
+                                { [Nav.Item]: { _: { [Nav.Link]: { _: 'Link 3' } } } },
                                 { [Nav.Item]: { overflow: true, _: [
                                     { [Button]: {
                                         navLink: true,

@@ -30,7 +30,7 @@ function Submenus() {
                         { [Menu]: { _: anchorItems(['Zoom In', 'Zoom Out']) } },
                     ] } },
                     { [Menu.Divider]: {} },
-                    { [Menu.Item]: { href: '#', _: 'Preferences' } },
+                    { [Menu.Item]: { _: 'Preferences' } },
                 ] } },
             ],
             code: `
@@ -51,12 +51,12 @@ function Submenus() {
                             { [Menu.Submenu]: { _: [
                                 { [Menu.Button]: { _: 'File' } },
                                 { [Menu]: { _: [
-                                    { [Menu.Item]: { href: '#', _: 'New' } },
-                                    { [Menu.Item]: { href: '#', _: 'Open' } },
-                                    { [Menu.Item]: { href: '#', _: 'Save' } },
+                                    { [Menu.Item]: { _: 'New' } },
+                                    { [Menu.Item]: { _: 'Open' } },
+                                    { [Menu.Item]: { _: 'Save' } },
                                 ] } },
                             ] } },
-                            { [Menu.Item]: { href: '#', _: 'Preferences' } },
+                            { [Menu.Item]: { _: 'Preferences' } },
                         ] } },
                     ]);
                 }
@@ -76,19 +76,19 @@ function Submenus() {
                     _: 'Multi-level menu',
                 } },
                 { [Menu]: { _: [
-                    { [Menu.Item]: { href: '#', _: 'Level 1 action' } },
+                    { [Menu.Item]: { _: 'Level 1 action' } },
                     { [Menu.Submenu]: { _: [
                         { [Menu.Button]: { _: 'Level 1 submenu' } },
                         { [Menu]: { _: [
-                            { [Menu.Item]: { href: '#', _: 'Level 2 action' } },
+                            { [Menu.Item]: { _: 'Level 2 action' } },
                             { [Menu.Submenu]: { _: [
                                 { [Menu.Button]: { _: 'Level 2 submenu' } },
                                 { [Menu]: { _: anchorItems(['Level 3 action A', 'Level 3 action B']) } },
                             ] } },
-                            { [Menu.Item]: { href: '#', _: 'Another level 2' } },
+                            { [Menu.Item]: { _: 'Another level 2' } },
                         ] } },
                     ] } },
-                    { [Menu.Item]: { href: '#', _: 'Another level 1' } },
+                    { [Menu.Item]: { _: 'Another level 1' } },
                 ] } },
             ],
             code: `
@@ -112,8 +112,8 @@ function Submenus() {
                                     { [Menu.Submenu]: { _: [
                                         { [Menu.Button]: { _: 'Level 2 submenu' } },
                                         { [Menu]: { _: [
-                                            { [Menu.Item]: { href: '#', _: 'Level 3 action A' } },
-                                            { [Menu.Item]: { href: '#', _: 'Level 3 action B' } },
+                                            { [Menu.Item]: { _: 'Level 3 action A' } },
+                                            { [Menu.Item]: { _: 'Level 3 action B' } },
                                         ] } },
                                     ] } },
                                 ] } },
