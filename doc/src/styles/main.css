@@ -1,32 +1,143 @@
-
 #app {
     height: 100vh;
 }
 
+:root {
+    --docs-header-bg: #0E1116;
+    --docs-header-fg: #F2F4F5;
+    --docs-header-muted: #B8C2C7;
+    --docs-header-border: rgba(174, 254, 208, 0.14);
+    --docs-control-bg: #141920;
+    --docs-control-hover: #1E252E;
+    --docs-side-bg: linear-gradient(180deg, #13171D 0%, #0E1116 100%);
+    --docs-side-border: rgba(174, 254, 208, 0.14);
+    --docs-side-shadow-start: 4px 0 18px rgba(0, 0, 0, 0.25);
+    --docs-side-shadow-end: -4px 0 18px rgba(0, 0, 0, 0.25);
+    --docs-side-text: #C6D3D8;
+    --docs-side-sub-text: #9FB0BA;
+    --docs-side-category: #8FA3B0;
+    --docs-side-bullet: #40515C;
+    --docs-side-hover-bg: rgba(25, 209, 181, 0.08);
+    --docs-side-hover-border: rgba(25, 209, 181, 0.18);
+    --docs-side-active-bg: rgba(25, 209, 181, 0.13);
+    --docs-side-active-border: rgba(25, 209, 181, 0.35);
+    --docs-side-active-bullet: #19D1B5;
+    --docs-side-active-glow: rgba(25, 209, 181, 0.55);
+    --docs-theme-active-bg: rgba(25, 209, 181, 0.13);
+    --docs-theme-active-border: rgba(25, 209, 181, 0.35);
+    --docs-scrollbar-size: 8px;
+    --docs-scrollbar-track: #0E1116;
+    --docs-scrollbar-thumb: rgba(25, 209, 181, 0.35);
+    --docs-scrollbar-thumb-hover: rgba(25, 209, 181, 0.55);
+}
+
+[data-bs-theme="light"] {
+    --docs-header-bg: #636363;
+    --docs-header-fg: #FFFFFF;
+    --docs-header-muted: #E4E8EA;
+    --docs-header-border: rgba(255, 255, 255, 0.18);
+    --docs-control-bg: rgba(255, 255, 255, 0.10);
+    --docs-control-hover: rgba(255, 255, 255, 0.18);
+    --docs-side-bg: #636363;
+    --docs-side-border: rgba(255, 255, 255, 0.18);
+    --docs-side-shadow-start: 4px 0 18px rgba(0, 0, 0, 0.16);
+    --docs-side-shadow-end: -4px 0 18px rgba(0, 0, 0, 0.16);
+    --docs-side-text: #F2F4F5;
+    --docs-side-sub-text: #E5E9EB;
+    --docs-side-category: #D8DEE1;
+    --docs-side-bullet: #9AA5AA;
+    --docs-side-hover-bg: rgba(11, 95, 83, 0.35);
+    --docs-side-hover-border: rgba(174, 254, 208, 0.28);
+    --docs-side-active-bg: #0B5F53;
+    --docs-side-active-border: rgba(174, 254, 208, 0.55);
+    --docs-side-active-bullet: #AEFED0;
+    --docs-side-active-glow: rgba(174, 254, 208, 0.55);
+    --docs-theme-active-bg: #0B5F53;
+    --docs-theme-active-border: rgba(174, 254, 208, 0.55);
+    --docs-scrollbar-track: #636363;
+    --docs-scrollbar-thumb: rgba(8, 78, 68, 0.78);
+    --docs-scrollbar-thumb-hover: rgba(5, 58, 50, 0.92);
+}
+
+:root[data-bs-theme="light"] {
+    color-scheme: light;
+}
+
+:root[data-bs-theme="dark"] {
+    color-scheme: dark;
+}
+
+* {
+    scrollbar-color: var(--docs-scrollbar-thumb) var(--docs-scrollbar-track);
+}
+
 html,
-body {
+body,
+aside {
     scrollbar-width: thin;
-    scrollbar-color: rgba(25, 209, 181, 0.35) transparent;
 }
 
-html::-webkit-scrollbar,
-body::-webkit-scrollbar {
-    width: 8px;
-    height: 8px;
+
+*::-webkit-scrollbar {
+    width: var(--docs-scrollbar-size);
+    height: var(--docs-scrollbar-size);
 }
 
-html::-webkit-scrollbar-track,
-body::-webkit-scrollbar-track {
-    background: transparent;
+*::-webkit-scrollbar-track {
+    background: var(--docs-scrollbar-track);
 }
 
-html::-webkit-scrollbar-thumb,
-body::-webkit-scrollbar-thumb {
-    background-color: rgba(25, 209, 181, 0.35);
+*::-webkit-scrollbar-thumb {
+    background-color: var(--docs-scrollbar-thumb);
     border-radius: 999px;
 }
 
-html::-webkit-scrollbar-thumb:hover,
-body::-webkit-scrollbar-thumb:hover {
-    background-color: rgba(25, 209, 181, 0.55);
+*::-webkit-scrollbar-thumb:hover {
+    background-color: var(--docs-scrollbar-thumb-hover);
+}
+
+*::-webkit-scrollbar-corner {
+    background: var(--docs-scrollbar-track);
+}
+
+.docs-menu-backdrop {
+    display: none;
+}
+
+@media only screen and (max-width: 767.98px) {
+    #docsSideMenu {
+        max-width: 82vw;
+        z-index: 990;
+        transform: translateX(-100%);
+        visibility: hidden;
+        transition: transform 0.2s ease, visibility 0.2s ease;
+    }
+
+    html.docs-menu-open #docsSideMenu {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .docs-menu-backdrop {
+        display: block;
+        position: fixed;
+        top: 75px;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 980;
+        background: rgba(0, 0, 0, 0.45);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.2s ease;
+    }
+
+    html.docs-menu-open .docs-menu-backdrop {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    html.docs-menu-open body {
+        overflow: hidden;
+    }
 }

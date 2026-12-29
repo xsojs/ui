@@ -7,6 +7,12 @@ const style = {
         marginLeft: vars.aside.width,
         marginRight: vars.aside.width,
         ...vars.footer,
+        '@media only screen and (max-width: 1023.98px)': {
+            marginRight: '0',
+        },
+        '@media only screen and (max-width: 767.98px)': {
+            marginLeft: '0',
+        },
     }
 }
 

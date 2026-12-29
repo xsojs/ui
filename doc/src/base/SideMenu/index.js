@@ -3,6 +3,8 @@ import css from "@xso/css";
 import { navigateTo, Router } from "@xso/router";
 import { Nav, Icon } from "@xso/ui";
 
+import { closeMobileMenu } from "../mobileMenu.js";
+
 import style from "./style.js";
 
 function paths(...ds) {
@@ -109,6 +111,7 @@ function SideMenu() {
 
     const navLinkClick = (e, link) => {
         e.preventDefault();
+        closeMobileMenu();
         window.scrollTo({
             top: 0,
             left: 0,
@@ -118,6 +121,7 @@ function SideMenu() {
 
     this.view(() => [
         { aside: {
+            id: 'docsSideMenu',
             class: css(style.container),
             _: { [Nav]: {
                 class: 'flex-column ' + css(style.nav),
@@ -153,6 +157,10 @@ function SideMenu() {
                     }),
                 ]),
             } },
+        } },
+        { div: {
+            class: 'docs-menu-backdrop',
+            onClick: closeMobileMenu,
         } },
     ]);
 }

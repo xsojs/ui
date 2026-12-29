@@ -8,6 +8,13 @@ const style = {
         paddingLeft: `calc(${vars.aside.width} + 10px)`,
         paddingRight: `calc(${vars.aside.width} + 10px)`,
         minHeight: `100vh`,
+        '@media only screen and (max-width: 1023.98px)': {
+            paddingRight: '20px',
+        },
+        '@media only screen and (max-width: 767.98px)': {
+            paddingLeft: '20px',
+            paddingRight: '20px',
+        },
     }
 };
 

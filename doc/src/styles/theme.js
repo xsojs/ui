@@ -1,5 +1,5 @@
 import css from "@xso/css";
-import "highlight.js/styles/github-dark.css";
+import "highlight.js/styles/github-adaptive.css";
 import vars from "./vars";
 
 css.def('*', {
@@ -40,8 +40,9 @@ const theme = {
             padding: '0 5px',
             margin: '0 3px',
             fontFamily: 'Roboto Mono',
-            background: vars.backgroundDark,
-            border: `1px solid ${vars.tertiary}`,
+            background: 'var(--bs-bg-2)',
+            border: '1px solid var(--bs-border-color)',
+            borderRadius: '0.25rem',
         }
     },
     footer: {
