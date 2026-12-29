@@ -51,6 +51,7 @@ import PlaceholderPage from "./pages/components/Placeholder";
 import PopoverPage from "./pages/components/Popover";
 import ScrollspyPage from "./pages/components/Scrollspy";
 import SpinnerPage from "./pages/components/Spinner";
+import StepperPage from "./pages/components/Stepper";
 
 function App() {
     this.view(() => [
@@ -230,6 +231,10 @@ function App() {
                         { [Route]: {
                             path: '/components/spinner',
                             component: SpinnerPage
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components/stepper',
+                            component: StepperPage
                         } }, // Route
                     ]
                 } }, // Router
