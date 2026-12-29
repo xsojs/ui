@@ -5,6 +5,7 @@ import Footer from "./base/Footer";
 import Main from "./base/Main";
 import {Route, Router} from "../../../router/src/main.js";
 import Home from "./pages/Home";
+import Components from "./pages/components/Overview";
 
 // LAYOUT
 import Containers from "./pages/layout/Containers";
@@ -67,6 +68,10 @@ function App() {
                         { [Route]: {
                             path: '/',
                             component: Home
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components',
+                            component: Components
                         } }, // Route
 
                         /**

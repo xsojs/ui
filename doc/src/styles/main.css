@@ -25,6 +25,11 @@
     --docs-side-active-glow: rgba(25, 209, 181, 0.55);
     --docs-theme-active-bg: rgba(25, 209, 181, 0.13);
     --docs-theme-active-border: rgba(25, 209, 181, 0.35);
+    --docs-item-text: #C6D3D8;
+    --docs-item-bullet: #40515C;
+    --docs-item-hover-fg: #AEFED0;
+    --docs-item-hover-bg: rgba(25, 209, 181, 0.08);
+    --docs-item-hover-border: rgba(25, 209, 181, 0.18);
     --docs-scrollbar-size: 8px;
     --docs-scrollbar-track: #0E1116;
     --docs-scrollbar-thumb: rgba(25, 209, 181, 0.35);
@@ -54,6 +59,11 @@
     --docs-side-active-glow: rgba(174, 254, 208, 0.55);
     --docs-theme-active-bg: #0B5F53;
     --docs-theme-active-border: rgba(174, 254, 208, 0.55);
+    --docs-item-text: #343A3D;
+    --docs-item-bullet: #8A9499;
+    --docs-item-hover-fg: #0B5F53;
+    --docs-item-hover-bg: rgba(11, 95, 83, 0.10);
+    --docs-item-hover-border: rgba(11, 95, 83, 0.35);
     --docs-scrollbar-track: #636363;
     --docs-scrollbar-thumb: rgba(8, 78, 68, 0.78);
     --docs-scrollbar-thumb-hover: rgba(5, 58, 50, 0.92);
