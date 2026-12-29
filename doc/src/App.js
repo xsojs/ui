@@ -48,6 +48,7 @@ import NavOverflowPage from "./pages/components/NavOverflow";
 import NavbarPage from "./pages/components/Navbar";
 import PaginationPage from "./pages/components/Pagination";
 import PlaceholderPage from "./pages/components/Placeholder";
+import PopoverPage from "./pages/components/Popover";
 
 function App() {
     this.view(() => [
@@ -215,6 +216,10 @@ function App() {
                         { [Route]: {
                             path: '/components/placeholder',
                             component: PlaceholderPage
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components/popover',
+                            component: PopoverPage
                         } }, // Route
                     ]
                 } }, // Router
