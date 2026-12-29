@@ -81,6 +81,7 @@ const categories = [
             { label: 'Nav', href: '/components/nav' },
             { label: 'Nav overflow', href: '/components/nav-overflow' },
             { label: 'Navbar', href: '/components/navbar' },
+            { label: 'Pagination', href: '/components/pagination' },
         ],
     },
 ];
