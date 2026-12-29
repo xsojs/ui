@@ -20,7 +20,7 @@ function colorNavbar(props, brand) {
 
 function ColorSchemes() {
     const codeNavbar = (props, brand) => `
-                { [Navbar]: { expand: 'md', ${props}, _: [
+                { [Navbar]: { expand: 'md'${Object.keys(props).reduce((a, k)=> a + ', '+ k +': '+ (typeof(props[k]) === 'string' ? '\''+ props[k] +'\'' : props[k]), '')}, _: [
                     { [Container]: { fluid: true, _: [
                         { [Navbar.Brand]: { href: '#', _: '${brand}' } },
                         { [Navbar.Nav]: { _: [
