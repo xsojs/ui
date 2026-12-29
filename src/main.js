@@ -24,6 +24,7 @@ export { default as Table } from "./table/Table";
 export { default as Tab } from "./tab/Tab";
 export { default as Toast } from "./toast/Toast";
 export { default as Toggler } from "./toggler/Toggler";
+export { default as Tooltip } from "./tooltip/Tooltip";
 
 export { default as Field } from "./form/Field";
 export { default as Label } from "./form/Label";
