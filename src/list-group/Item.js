@@ -12,6 +12,10 @@ function Item(props) {
         active = false,
         disabled = false,
         action = null,
+        role = null,
+        toggle = null,
+        ariaControls = null,
+        ariaSelected = null,
         theme = null,
         mode = null,
         ariaCurrent = null,
@@ -33,6 +37,18 @@ function Item(props) {
         cssClass += ` theme-${variant}`;
     }
     const extraProps = {};
+    if (role) {
+        extraProps.role = role;
+    }
+    if (toggle) {
+        extraProps['data-bs-toggle'] = toggle;
+    }
+    if (ariaControls) {
+        extraProps['aria-controls'] = ariaControls;
+    }
+    if (ariaSelected !== undefined && ariaSelected !== null) {
+        extraProps['aria-selected'] = ariaSelected === true ? 'true' : ariaSelected === false ? 'false' : String(ariaSelected);
+    }
     if (ariaCurrent !== undefined && ariaCurrent !== null) {
         extraProps['aria-current'] = ariaCurrent === true ? 'true' : ariaCurrent === false ? 'false' : String(ariaCurrent);
     }

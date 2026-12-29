@@ -1,7 +1,7 @@
 import com from '@xso/com';
 import ExampleBlock from "../../../../components/ExampleBlock/index.js";
-import {Nav} from "@xso/ui";
-import {navLink, navItem} from "../helpers";
+import {Nav, Tab} from "@xso/ui";
+import {navButton, navItem} from "../helpers";
 
 const tabs = [
     { id: 'navTabHome', label: 'Home', text: 'This is the Home tab pane. Click another tab above to switch panes.' },
@@ -12,20 +12,23 @@ const tabs = [
 function TabPlugin() {
     this.view(() => [
         { h3: { _: 'Tab JavaScript plugin' } },
-        { p: { _: 'Nav provides the tab styling, while the Bootstrap Tab plugin handles switching panes. Set toggle to "tab" and target to the pane selector on each Nav.Link or Nav.Button, and render matching .tab-pane elements inside .tab-content.' } },
+        { p: { _: 'Nav provides the tab styling, while the Tab component and Bootstrap Tab plugin handle switching panes. Set toggle to "tab" and target to the pane selector on each Nav.Link or Nav.Button, and render matching Tab.Pane elements inside Tab.' } },
         { [ExampleBlock]: {
             example: [
-                { [Nav]: { tabs: true, _: tabs.map((tab, index) => navItem(navLink(tab.label, {
-                    href: `#${tab.id}`,
+                { [Nav]: { tabs: true, id: 'navTabList', role: 'tablist', _: tabs.map((tab, index) => navItem(navButton(tab.label, {
+                    id: `${tab.id}-tab`,
                     toggle: 'tab',
                     target: `#${tab.id}`,
+                    role: 'tab',
+                    ariaControls: tab.id,
+                    ariaSelected: index === 0,
                     active: index === 0,
-                    ariaCurrent: false,
                 }))) } },
-                { div: { class: 'tab-content mt-3', _: tabs.map((tab, index) => ({
-                    div: {
+                { [Tab]: { id: 'navTabContent', _: tabs.map((tab, index) => ({
+                    [Tab.Pane]: {
                         id: tab.id,
-                        class: index === 0 ? 'tab-pane active' : 'tab-pane',
+                        active: index === 0,
+                        ariaLabelledBy: `${tab.id}-tab`,
                         _: { p: { _: tab.text } },
                     },
                 })) } },
@@ -33,35 +36,57 @@ function TabPlugin() {
             code: `
                 import com from "@xso/com";
 
-                import {Nav} from "@xso/ui";
+                import {Nav, Tab} from "@xso/ui";
 
                 function NavTabsPluginExample() {
                     this.view(() => [
-                        { [Nav]: { tabs: true, _: [
-                            { [Nav.Item]: { _: { [Nav.Link]: {
-                                href: '#navHome',
+                        { [Nav]: { tabs: true, id: 'navTabList', role: 'tablist', _: [
+                            { [Nav.Item]: { _: { [Nav.Button]: {
+                                id: 'navTabHome-tab',
                                 toggle: 'tab',
-                                target: '#navHome',
+                                target: '#navTabHome',
+                                role: 'tab',
+                                ariaControls: 'navTabHome',
+                                ariaSelected: true,
                                 active: true,
                                 _: 'Home',
                             } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: {
-                                href: '#navProfile',
+                            { [Nav.Item]: { _: { [Nav.Button]: {
+                                id: 'navTabProfile-tab',
                                 toggle: 'tab',
-                                target: '#navProfile',
+                                target: '#navTabProfile',
+                                role: 'tab',
+                                ariaControls: 'navTabProfile',
+                                ariaSelected: false,
                                 _: 'Profile',
                             } } } },
-                            { [Nav.Item]: { _: { [Nav.Link]: {
-                                href: '#navContact',
+                            { [Nav.Item]: { _: { [Nav.Button]: {
+                                id: 'navTabContact-tab',
                                 toggle: 'tab',
-                                target: '#navContact',
+                                target: '#navTabContact',
+                                role: 'tab',
+                                ariaControls: 'navTabContact',
+                                ariaSelected: false,
                                 _: 'Contact',
                             } } } },
                         ] } },
-                        { div: { class: 'tab-content mt-3', _: [
-                            { div: { id: 'navHome', class: 'tab-pane active', _: { p: { _: 'This is the Home tab pane.' } } } },
-                            { div: { id: 'navProfile', class: 'tab-pane', _: { p: { _: 'This is the Profile tab pane.' } } } },
-                            { div: { id: 'navContact', class: 'tab-pane', _: { p: { _: 'This is the Contact tab pane.' } } } },
+                        { [Tab]: { id: 'navTabContent', _: [
+                            { [Tab.Pane]: {
+                                id: 'navTabHome',
+                                active: true,
+                                ariaLabelledBy: 'navTabHome-tab',
+                                _: { p: { _: 'This is the Home tab pane.' } },
+                            } },
+                            { [Tab.Pane]: {
+                                id: 'navTabProfile',
+                                ariaLabelledBy: 'navTabProfile-tab',
+                                _: { p: { _: 'This is the Profile tab pane.' } },
+                            } },
+                            { [Tab.Pane]: {
+                                id: 'navTabContact',
+                                ariaLabelledBy: 'navTabContact-tab',
+                                _: { p: { _: 'This is the Contact tab pane.' } },
+                            } },
                         ] } },
                     ]);
                 }

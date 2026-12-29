@@ -18,6 +18,8 @@ const Nav = com(function Nav(props) {
         justified = false,
         vertical = false,
         scroll = false,
+        role = null,
+        ariaOrientation = null,
         _
     } = props;
     const tagName = tag || 'ul';
@@ -49,8 +51,16 @@ const Nav = com(function Nav(props) {
     if (bar && scroll) {
         cssClass += ' navbar-nav-scroll';
     }
+    const extraProps = {};
+    if (role) {
+        extraProps.role = role;
+    }
+    if (ariaOrientation) {
+        extraProps['aria-orientation'] = ariaOrientation;
+    }
     this.view(()=> [
         { [tagName]: {
+            ...extraProps,
             ...baseProps(props, { class: cssClass }),
             _
         } }

@@ -11,6 +11,8 @@ const navProps = [
     { name: 'justified', type: 'boolean', default: 'false', description: 'Adds .nav-justified so every item has equal width.' },
     { name: 'vertical', type: 'boolean', default: 'false', description: 'Adds .flex-column, and .nav-pills-vertical when pills is true.' },
     { name: 'scroll', type: 'boolean', default: 'false', description: 'Adds .navbar-nav-scroll when bar is true.' },
+    { name: 'role', type: 'string', default: 'null', description: 'Sets an ARIA role, such as "tablist" for tab navigation.' },
+    { name: 'ariaOrientation', type: 'string', default: 'null', description: 'Sets aria-orientation, such as "vertical" for vertical tabs.' },
 ];
 
 const itemProps = [
@@ -71,7 +73,7 @@ function Usage() {
             description,
         ])),
         { h4: { _: 'JavaScript behavior' } },
-        { p: { _: 'Nav styling requires no JavaScript. For interactive tabs, set toggle: "tab" and target on each Nav.Link or Nav.Button and use the Bootstrap Tab plugin with matching tab panes. For drop-down navigation, set menuToggle: true and pair the trigger with Menu. To automatically collapse overflowing items, wrap Nav in Nav.Overflow; see the Nav overflow page.' } },
+        { p: { _: 'Nav styling requires no JavaScript. For interactive tabs, set toggle: "tab" and target on each Nav.Link or Nav.Button and use the Tab component with matching Tab.Pane elements. For drop-down navigation, set menuToggle: true and pair the trigger with Menu. To automatically collapse overflowing items, wrap Nav in Nav.Overflow; see the Nav overflow page.' } },
     ]);
 }
 

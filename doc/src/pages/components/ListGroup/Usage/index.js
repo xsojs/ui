@@ -6,6 +6,8 @@ const groupProps = [
     { name: 'flush', type: 'boolean', default: 'false', description: 'Removes borders and rounded corners for edge-to-edge items.' },
     { name: 'numbered', type: 'boolean', default: 'false', description: 'Adds list-group-numbered and CSS-generated numbers.' },
     { name: 'horizontal', type: 'boolean, string', default: 'false', description: 'Makes the list horizontal with true, or from a container breakpoint such as sm, md, lg, xl, or 2xl.' },
+    { name: 'role', type: 'string', default: 'null', description: 'Sets an ARIA role, such as "tablist" for tab navigation.' },
+    { name: 'ariaLabel', type: 'string', default: 'null', description: 'Accessible label for the list group.' },
     { name: 'theme', type: 'string', default: 'null', description: 'Applies a contextual theme class to the whole list group. mode is accepted as an alias.' },
 ];
 
@@ -20,6 +22,10 @@ const itemProps = [
     { name: 'action', type: 'boolean', default: 'null', description: 'Adds list-group-item-action. Defaults to true for anchor and button items.' },
     { name: 'theme', type: 'string', default: 'null', description: 'Applies a contextual theme class. mode is accepted as an alias.' },
     { name: 'ariaCurrent', type: 'boolean, string', default: 'null', description: 'Sets aria-current for the selected item.' },
+    { name: 'role', type: 'string', default: 'null', description: 'Sets an ARIA role, such as "tab" for tab triggers.' },
+    { name: 'toggle', type: 'string', default: 'null', description: 'Sets data-bs-toggle for Bootstrap plugins such as tab.' },
+    { name: 'ariaControls', type: 'string', default: 'null', description: 'Sets aria-controls for the controlled tab pane.' },
+    { name: 'ariaSelected', type: 'boolean', default: 'null', description: 'Sets aria-selected for dynamic tab triggers.' },
 ];
 
 function table(headers, rows) {
@@ -64,7 +70,7 @@ function Usage() {
             '}',
         ].join('\n') } } } },
         { h4: { _: 'JavaScript behavior' } },
-        { p: { _: 'ListGroup is CSS-only and has no JavaScript plugin of its own. It requires no data attributes or initialization. Bootstrap’s Tab plugin can also use list group items as tab triggers when building tabbable panes.' } },
+        { p: { _: 'ListGroup is CSS-only and has no JavaScript plugin of its own. It requires no data attributes or initialization. Bootstrap’s Tab plugin can also use list group items as tab triggers when building tabbable panes with the Tab component.' } },
     ]);
 }
 

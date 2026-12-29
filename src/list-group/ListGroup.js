@@ -60,6 +60,8 @@ const ListGroup = com(function ListGroup(props) {
         flush = false,
         numbered = false,
         horizontal = false,
+        role = null,
+        ariaLabel = null,
         theme = null,
         mode = null,
         _
@@ -79,8 +81,16 @@ const ListGroup = com(function ListGroup(props) {
     if (variant) {
         cssClass += ` theme-${variant}`;
     }
+    const extraProps = {};
+    if (role) {
+        extraProps.role = role;
+    }
+    if (ariaLabel) {
+        extraProps['aria-label'] = ariaLabel;
+    }
     this.view(()=> [
         { [tagName]: {
+            ...extraProps,
             ...baseProps(props, { class: cssClass }),
             _
         } }

@@ -21,6 +21,7 @@ export { default as Kbd } from "./code/Kbd";
 export { default as Var } from "./code/Var";
 
 export { default as Table } from "./table/Table";
+export { default as Tab } from "./tab/Tab";
 
 export { default as Field } from "./form/Field";
 export { default as Label } from "./form/Label";
