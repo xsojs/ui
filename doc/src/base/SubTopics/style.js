@@ -49,7 +49,7 @@ const style = {
     },
     link: {
         display: "flex",
-        alignItems: "flex-start",
+        alignItems: "center",
         justifyContent: "flex-start",
         gap: "0.6rem",
         width: "100%",
@@ -76,9 +76,8 @@ const style = {
         },
     },
     linkBullet: {
-        width: "0.35rem",
-        height: "0.35rem",
-        marginTop: "0.38rem",
+        width: "0.38rem",
+        height: "0.38rem",
         flexShrink: "0",
         borderRadius: "50%",
         backgroundColor: "var(--docs-side-bullet)",
@@ -86,7 +85,7 @@ const style = {
     },
     linkBulletActive: {
         backgroundColor: "var(--docs-side-active-bullet)",
-        boxShadow: "0 0 6px var(--docs-side-active-glow)",
+        boxShadow: "0 0 8px var(--docs-side-active-glow), 0 0 14px var(--docs-side-active-glow)",
     },
     linkLabel: {
         display: "block",

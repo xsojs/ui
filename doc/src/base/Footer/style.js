@@ -77,9 +77,9 @@ const style = {
         whiteSpace: 'nowrap',
         transition: 'color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease',
         ':hover': {
-            color: 'var(--docs-header-fg)',
-            backgroundColor: 'var(--docs-control-hover)',
-            borderColor: 'var(--docs-header-border)',
+            color: vars.secondary,
+            backgroundColor: 'var(--docs-side-hover-bg)',
+            borderColor: 'var(--docs-side-hover-border)',
         },
         ':focus-visible': {
             outline: 'var(--bs-focus-ring)',
@@ -102,12 +102,11 @@ const style = {
         border: '1px solid var(--docs-header-border)',
         borderRadius: '0.55rem',
         textDecoration: 'none',
-        transition: 'color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease',
+        transition: 'color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease',
         ':hover': {
-            color: 'var(--docs-header-fg)',
-            backgroundColor: 'var(--docs-control-hover)',
-            borderColor: 'var(--docs-header-border)',
-            transform: 'translateY(-1px)',
+            color: vars.secondary,
+            backgroundColor: 'var(--docs-side-hover-bg)',
+            borderColor: 'var(--docs-side-hover-border)',
         },
         ':focus-visible': {
             outline: 'var(--bs-focus-ring)',

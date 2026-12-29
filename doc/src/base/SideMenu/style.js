@@ -84,7 +84,7 @@ const style = {
     },
     linkBulletActive: {
         backgroundColor: "var(--docs-side-active-bullet)",
-        boxShadow: "0 0 6px var(--docs-side-active-glow)",
+        boxShadow: "0 0 8px var(--docs-side-active-glow), 0 0 14px var(--docs-side-active-glow)",
     },
     linkLabel: {
         display: "block",

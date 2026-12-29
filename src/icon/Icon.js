@@ -1,7 +1,7 @@
 import com from "@xso/com";
 
 const Icon = com(function Icon(props) {
-  const { key, role, size = 16, ariaLabel, overflow = false, fill = 'currentColor', stroke = null, strokeWidth = null, strokeLinecap = null, strokeLinejoin = null, _ } = props;
+  const { key, role, size = 16, viewBox = '0 0 16 16', ariaLabel, overflow = false, fill = 'currentColor', stroke = null, strokeWidth = null, strokeLinecap = null, strokeLinejoin = null, _ } = props;
   const className = props.class ? `bi ${props.class}` : 'bi';
   const extraProps = {'aria-hidden': 'true'};
   if (ariaLabel) {
@@ -16,7 +16,7 @@ const Icon = com(function Icon(props) {
   const svgProps = {
     class: className,
     ...extraProps,
-    viewBox: '0 0 '+ size +' '+ size,
+    viewBox,
     width: size,
     height: size,
     fill,

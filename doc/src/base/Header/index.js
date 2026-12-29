@@ -230,7 +230,7 @@ function Header() {
                                     ariaLabel: `${label} theme`,
                                     onClick: () => setMode(value),
                                     _: [
-                                        iconSvg(iconPaths[icon], 15),
+                                        iconSvg(iconPaths[icon], 14),
                                         { span: { class: css(style.themeLabel), _: label } },
                                     ],
                                 } };
