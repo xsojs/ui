@@ -1,5 +1,5 @@
 import com from "@xso/com";
-
+import {isArray} from "@xso/utils";
 import baseProps from "../../utils/baseProps";
 import generateID from "../../utils/generateID";
 
@@ -11,7 +11,7 @@ const Select = com(function Select(props) {
         size = null, selectSize = null,
         multiple = false, disabled = false, required = false,
         ariaLabel = null, ariaDescribedBy = null,
-        _
+        value, _
     } = props;
     let cssClass = 'form-control';
     if (size === 'lg' || size === 'large') {
@@ -41,12 +41,50 @@ const Select = com(function Select(props) {
     if (ariaDescribedBy) {
         extraProps['aria-describedby'] = ariaDescribedBy;
     }
+    const ref = this.ref();
+    this.value = function() {
+        if (arguments.length > 0) {
+            const newValue = arguments[0];
+            const event = new Event('change');
+            if (multiple) {
+                for (let i = 0; i < ref.current.length; i++) {
+                    if (isArray(newValue) && newValue.find(v => v == ref.current[i].value)) {
+                        ref.current[i].selected = true;
+                    } else {
+                        ref.current[i].selected = false;
+                    }
+                }
+                ref.current.dispatchEvent(event);
+                return;
+            }
+            if (newValue) {
+                ref.current.value = newValue;
+            } else {
+                ref.current.selectedIndex = 0;
+            }
+            ref.current.dispatchEvent(event);
+            return;
+        };
+        if (!ref.current) {
+            return value;
+        }
+        if (multiple) {
+            const values = [];
+            for (let i = 0; i < ref.current.length; i++) {
+                if (ref.current[i].selected) {
+                    values.push(ref.current[i].value);
+                }
+            }
+            return values;
+        }
+        return ref.current.value;
+    };
     this.view(()=> [
-        { select: {
+        ref.set({ select: {
             ...extraProps,
             ...baseProps(props, { class: cssClass }),
             _
-        } }
+        } })
     ]);
 });
 

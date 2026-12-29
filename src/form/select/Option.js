@@ -1,5 +1,5 @@
 import com from "@xso/com";
-
+import {isArray} from "@xso/utils";
 import baseProps from "../../utils/baseProps";
 
 const Option = com(function Option(props) {
@@ -13,7 +13,9 @@ const Option = com(function Option(props) {
     if (value !== undefined && value !== null) {
         extraProps.value = value;
     }
-    if (selected) {
+    if (selected || (this.parent.props().value && (
+        (isArray(this.parent.props().value) && this.parent.props().value.find((v) => v == value))
+        || this.parent.props().value == value))) {
         extraProps.selected = true;
     }
     if (disabled) {
