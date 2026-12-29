@@ -49,6 +49,7 @@ import NavbarPage from "./pages/components/Navbar";
 import PaginationPage from "./pages/components/Pagination";
 import PlaceholderPage from "./pages/components/Placeholder";
 import PopoverPage from "./pages/components/Popover";
+import ScrollspyPage from "./pages/components/Scrollspy";
 
 function App() {
     this.view(() => [
@@ -220,6 +221,10 @@ function App() {
                         { [Route]: {
                             path: '/components/popover',
                             component: PopoverPage
+                        } }, // Route
+                        { [Route]: {
+                            path: '/components/scrollspy',
+                            component: ScrollspyPage
                         } }, // Route
                     ]
                 } }, // Router

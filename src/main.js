@@ -56,6 +56,7 @@ export { default as Nav } from "./nav/Nav";
 export { default as Pagination } from "./pagination/Pagination";
 export { default as Placeholder } from "./placeholder/Placeholder";
 export { default as Popover } from "./popover/Popover";
+export { default as Scrollspy } from "./scrollspy/Scrollspy";
 
 export { default as Menu } from "./menu/Menu";
 

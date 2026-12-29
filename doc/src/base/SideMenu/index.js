@@ -84,6 +84,7 @@ const categories = [
             { label: 'Pagination', href: '/components/pagination' },
             { label: 'Placeholder', href: '/components/placeholder' },
             { label: 'Popover', href: '/components/popover' },
+            { label: 'Scrollspy', href: '/components/scrollspy' },
         ],
     },
 ];
