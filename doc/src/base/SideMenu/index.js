@@ -89,6 +89,7 @@ const categories = [
             { label: 'Stepper', href: '/components/stepper' },
             { label: 'Tab', href: '/components/tab' },
             { label: 'Toast', href: '/components/toast' },
+            { label: 'Toggler', href: '/components/toggler' },
         ],
     },
 ];
